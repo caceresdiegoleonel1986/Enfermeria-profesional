@@ -2,7 +2,7 @@
 
 ## Antes de recomendarla a otras personas
 - [ ] Que un docente o un profesional de enfermería revise el contenido. Hoy no lo revisó nadie.
-- [ ] Completar el cotejo de las clases: las 111 ya citan una fuente (28/12/2026), pero casi todas en parte. Cada una dice qué quedó afuera.
+- [ ] Completar el cotejo de las clases: las 117 ya citan una fuente (28/12/2026), pero casi todas en parte. Cada una dice qué quedó afuera.
 - [ ] Reemplazar fuentes de otros países por argentinas: muchas clases de ciencias básicas y clínica citan OpenStax, en inglés. Las 9 de Morfofisiología ya se cotejaron también con el Tortora, en español.
 - [ ] Buscar una tabla argentina de signos vitales por edad: no apareció. El pulso se comparó con MedlinePlus; la respiración sigue sin cotejar.
 - [ ] Conseguir el anexo de la Resolución 134/2016. Los colores se compararon con un procedimiento nacional de 2020 y un manual de Mendoza.
@@ -20,8 +20,8 @@
 
 ## Límites conocidos
 - Las láminas y los mapas para tocar son esquemas propios, sin escala.
-- Los simuladores son modelos simples: sirven para entender relaciones, no para decidir sobre una persona. La presión media supone que 5,25 l/min con resistencia normal dan 93 mmHg.
-- Hay ocho clases de Morfofisiología hechas con el Tortora (28/12/2026). El libro no va en el repositorio: solo datos citados, con textos y dibujos propios.
+- Los simuladores son modelos simples: sirven para entender relaciones, no para decidir sobre una persona. La presión media supone que 5,25 l/min con resistencia normal dan 93 mmHg. Las curvas del ciclo menstrual muestran la forma, no valores reales.
+- Hay catorce clases de Morfofisiología hechas con el Tortora (28/12/2026). El libro no va en el repositorio: solo datos citados, con textos y dibujos propios.
 - El calendario de vacunas es el de 2026: actualizarlo cada año.
 - El progreso queda en cada navegador. Para pasarlo a otro se usa «Guardar una copia».
 - Teología no está incluida.

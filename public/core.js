@@ -132,7 +132,15 @@ function acidoBase({ co, hc }) {
   return alto || bajo || mas || menos ? r('pH normal, valores alterados', 'Puede ser un trastorno compensado o la suma de dos: mirá los dos valores, no solo el pH.') : r('Normal', 'Pulmón y riñón están en equilibrio.');
 }
 
-globalThis.Core = { circulacion, filtrado, ventila, acidoBase, DIAS, baraja, dia, pct, repaso, toca, elegir, cuota, plano, huella, leer, red, goteo, enMl, imc, pam, nf, numero, acierta, CUENTAS, cuenta, rangoImc, parto, news, controles, alterados, vacio, une, racha };
+/* Antígenos de la bolsa de glóbulos rojos que la persona no tiene. Los grupos se escriben «AB negativo». */
+const antigenos = (g) => [...g.split(' ')[0].replace('O', ''), ...(g.endsWith('positivo') ? ['Rh'] : [])];
+const sobran = (persona, bolsa) => antigenos(bolsa).filter((x) => !antigenos(persona).includes(x));
+const ciclo = (d) => d <= 5 ? { f: 'Menstrual', o: 'Empiezan a crecer folículos', u: 'Se desprende el endometrio', l: 'El día 1 es el primer día de sangrado: es la fecha que se pregunta en la valoración.' }
+  : d <= 13 ? { f: 'Preovulatoria', o: 'Madura un folículo', u: 'El endometrio crece', l: 'Suben los estrógenos. Es la fase que más cambia: hace que un ciclo sea corto o largo.' }
+  : d === 14 ? { f: 'Ovulación', o: 'Sale el ovocito', u: 'Endometrio en crecimiento', l: 'El ovocito puede ser fecundado durante unas 24 horas.' }
+  : d <= 23 ? { f: 'Posovulatoria', o: 'Trabaja el cuerpo lúteo', u: 'Listo para un embarazo', l: 'La progesterona prepara el endometrio.' }
+  : { f: 'Final del ciclo', o: 'El cuerpo lúteo se achica', u: 'Se prepara para desprenderse', l: 'Si no hay embarazo, bajan la progesterona y los estrógenos. Si lo hay, la hCG mantiene el cuerpo lúteo.' };
+globalThis.Core = { sobran, ciclo, circulacion, filtrado, ventila, acidoBase, DIAS, baraja, dia, pct, repaso, toca, elegir, cuota, plano, huella, leer, red, goteo, enMl, imc, pam, nf, numero, acierta, CUENTAS, cuenta, rangoImc, parto, news, controles, alterados, vacio, une, racha };
 globalThis.MATERIAS = []; globalThis.CLASES = [];
 /* Lo llaman los archivos de contenido/ */
 globalThis.materia = (id, n, anio, texto) => { if (!MATERIAS.some((x) => x.id === id)) MATERIAS.push({ id, n, anio }); CLASES.push(...leer(id, texto)); };

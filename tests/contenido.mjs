@@ -26,6 +26,10 @@ const clases = new Set(CLASES.map((c) => c.id)); for (const [n, l] of Object.ent
 for (const m of MAPAS) { ve(clases.has(m.clase), `${m.id}: clase ${m.clase}`); unicos(m.z.map((z) => z[0]), m.id); unicos(m.z.map((z) => z[1]), m.id); for (const z of m.z) ve(z.length === 4 && z[2] && z[3].startsWith('<'), `${m.id}: ${z[0]}`); }
 for (const r of RECORRIDOS) { unicos([...r.p.map((p) => p[0]), ...(r.x || [])], r.id); ve(r.p.length >= 5 && r.p.every((p) => p[0] && p[1]), r.id); }
 for (const s of SEPARAR) { ve(s.i.length >= 8, s.id); unicos(s.i.map((i) => i[0]), s.id); for (const i of s.i) ve(s.g[i[1]] && i[2], `${s.id}: ${i[0]}`); s.g.forEach((_, g) => ve(s.i.some((i) => i[1] === g), `${s.id}: grupo vacío ${g}`)); }
+// Compatibilidad de glóbulos rojos contra la tabla ABO y Rh escrita a mano.
+const RECIBE = { O: ['O'], A: ['A', 'O'], B: ['B', 'O'], AB: ['A', 'B', 'AB', 'O'] }; let pares = 0;
+for (const r in RECIBE) for (const d in RECIBE) for (const a of ['negativo', 'positivo']) for (const b of ['negativo', 'positivo']) { pares++; const bien = RECIBE[r].includes(d) && !(a === 'negativo' && b === 'positivo'), i = SEPARAR.find((s) => s.id === 'grupos').i.find((x) => x[0] === `Persona ${r} ${a}. Bolsa ${d} ${b}.`); ve(i && i[1] === (bien ? 0 : 1), `compatibilidad: ${r} ${a} con ${d} ${b}`); }
+ve(pares === 64, 'faltan pares de grupos'); for (const x of [...RECORRIDOS, ...SEPARAR]) ve(!x.clase || clases.has(x.clase), `${x.id}: clase ${x.clase}`);
 // Cada reto empieza sin resolver y tiene solución moviendo los controles.
 for (const s of SIMULADORES) { ve(clases.has(s.clase), `${s.id}: clase`); const ejes = s.c.map(([k, , a, b, p]) => [k, Array.from({ length: Math.floor((b - a) / p) + 1 }, (_, i) => a + i * p)]);
   let combos = [{}]; for (const [k, vs] of ejes) combos = combos.flatMap((c) => vs.map((v) => ({ ...c, [k]: v }))); for (const c of combos) ve(!/NaN|undefined|Infinity/.test(JSON.stringify([s.s(c), s.l(c)])) && s.l(c), `${s.id}: sin lectura`);

@@ -42,7 +42,7 @@ async function recorre(nombre, viewport, colorScheme, parte) {
   for (const x of await p.evaluate(() => SEPARAR.map((r) => r.id))) { await va(`separar/${x}`); for (let i = 0; i < 8; i++) { const g = await p.evaluate((x) => SEPARAR.find((s) => s.id === x).i.find((i) => i[0] === document.querySelector('h1').innerText)[1], x); await p.locator('.opciones button').nth(g).click(); assert.equal(await p.locator('.explica h2').innerText(), 'Bien'); if (!i) await foto(`separar-${x}`); await p.keyboard.press('Enter'); } assert.match(await h1(), /^8 de 8/); }
   const mueve = (k, v) => p.locator(`[name=${k}]`).evaluate((e, v) => { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); }, v);
   await va('simula/circulacion'); await p.click('[data-a=reto]'); assert.equal(await p.locator('.explica').count(), 0); await mueve('fc', 120); assert.match(await p.locator('.explica h2').innerText(), /lograste/); await foto('simula-circulacion');
-  for (const x of ['ph', 'filtrado', 'ventilacion']) { await va(`simula/${x}`); await foto(`simula-${x}`); } await va('cuerpo'); assert.match(await p.locator('main').innerText(), /1\/3/); await foto('cuerpo');
+  for (const x of ['ph', 'filtrado', 'ventilacion', 'ciclo']) { await va(`simula/${x}`); await foto(`simula-${x}`); } await va('cuerpo'); assert.match(await p.locator('main').innerText(), /1\/3/); await foto('cuerpo');
   }
   if (parte === 2) {
   await va('escala/glasgow'); for (let i = 0; i < 3; i++) await p.locator(`[name=i${i}]`).first().check(); assert.match(await p.locator('#total').innerText(), /^15/); await foto('escala');

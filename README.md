@@ -4,7 +4,7 @@ App para estudiar enfermería. Funciona en el teléfono y en la computadora, tam
 
 - **Clases:** materias de los tres años, más nefrología y diálisis, con preguntas y repaso espaciado.
 - **Práctica:** exámenes simulados, cálculos paso a paso, casos con decisiones, procedimientos para ordenar, lectura de signos vitales y láminas.
-- **Cuerpo interactivo:** mapas para tocar y ubicar, simuladores con retos (circulación, ácido-base, filtrado y ventilación), recorridos para armar y juegos de clasificar.
+- **Cuerpo interactivo:** mapas para tocar y ubicar, simuladores con retos (circulación, ácido-base, filtrado, ventilación y ciclo menstrual), recorridos para armar y juegos de clasificar.
 - **Consulta:** medicamentos, análisis, vacunas 2026, escalas, glosario y siglas, con buscador.
 
 Es material de estudio. **No lo revisó un docente** y no reemplaza las normas de una institución ni una indicación profesional. Cada clase dice con qué fuente se cotejó y qué parte quedó sin cotejar.
