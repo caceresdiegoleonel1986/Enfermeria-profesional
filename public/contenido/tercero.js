@@ -42,7 +42,7 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 
 # preoperatorio | Cuidados perioperatorios
 @ omscirugia, ayuno, anestesia, nicesitio, fuller11, osevisceracion, bueheridas
-~ Se compararon el ayuno, el antibiótico, las tres pausas, el baño y el vello. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
+~ Se compararon el ayuno, el antibiótico, las tres pausas, el baño y el vello. Qué mirar en la piel, no usar cremas y por qué alergias preguntar son contenido general. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
 **Pre** (hasta el quirófano), **intra** y **pos**operatorio.
 ## Antes
 Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes).
