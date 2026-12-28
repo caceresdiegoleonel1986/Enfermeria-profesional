@@ -1,5 +1,6 @@
 materia('morfo', 'Morfofisiología', 1, `
 # celula | Célula, tejidos y planos del cuerpo
+@ oscelula
 La célula es la unidad de la vida. Se agrupa en tejidos, los tejidos forman órganos y los órganos, sistemas.
 | Parte | Función |
 | Membrana | Deja pasar sustancias de forma selectiva |
@@ -42,6 +43,8 @@ Homeostasis: mantener estable el medio interno aunque cambie el de afuera.
 ! Tiene células dentro de una matriz líquida, el plasma.
 
 # locomotor | Huesos, músculos y piel
+@ oscolumna, ospiel
+~ La cantidad de huesos y los tipos de articulación son contenido general.
 El esqueleto adulto tiene unos **206 huesos**. Sostiene, protege, mueve, guarda calcio y fabrica células de la sangre en la médula ósea roja.
 - **Columna:** 7 cervicales, 12 dorsales, 5 lumbares, sacro (5 fusionadas) y coxis.
 - **Hueso más largo:** fémur.
@@ -77,9 +80,11 @@ Epidermis (sin vasos), dermis (vasos, nervios, glándulas) e hipodermis (grasa).
 ! El liso es involuntario, pero no estriado.
 
 # sangre | Sangre e inmunidad
+@ osgrupos, rojos
+~ La inmunidad es contenido general.
 Un adulto tiene cerca de 5 litros de sangre. El 55 % es plasma y el 45 %, células.
 | Célula | Función | Valor orientativo |
-| Glóbulos rojos | Llevan oxígeno con la hemoglobina | 4–5,5 millones/mm³ |
+| Glóbulos rojos | Llevan oxígeno con la hemoglobina | Mujeres 3,8–5,1 y varones 4,2–5,7 millones/mm³ |
 | Glóbulos blancos | Defensa | 4.000–10.000/mm³ |
 | Plaquetas | Coagulación | 150.000–400.000/mm³ |
 Los rojos viven unos 120 días. La **eritropoyetina**, hormona del riñón, estimula su producción: por eso hay anemia en la enfermedad renal.
@@ -116,6 +121,7 @@ Los rojos viven unos 120 días. La **eritropoyetina**, hormona del riñón, esti
 ! Después actúan los factores de la coagulación.
 
 # cardio | Corazón y circulación
+@ oscorazon
 El corazón tiene cuatro cavidades: dos aurículas que reciben y dos ventrículos que expulsan.
 ## Recorrido
 Venas cavas → aurícula derecha → **tricúspide** → ventrículo derecho → arteria pulmonar → pulmones → venas pulmonares → aurícula izquierda → **mitral** → ventrículo izquierdo → aorta → cuerpo.
@@ -159,6 +165,7 @@ En el electrocardiograma: **P** aurículas, **QRS** ventrículos, **T** repolari
 ! 80 × 70 = 5.600 ml por minuto.
 
 # respiratorio | Aparato respiratorio
+@ ospulmon
 Nariz → faringe → laringe → tráquea → bronquios → bronquiolos → **alvéolos**, donde se hace el intercambio de gases por difusión.
 - Pulmón derecho: 3 lóbulos. Izquierdo: 2, para dejar lugar al corazón.
 - El bronquio derecho es más ancho y vertical: ahí van más los cuerpos extraños.
@@ -195,6 +202,7 @@ Volumen corriente: unos 500 ml por respiración.
 ! Baja la tensión superficial.
 
 # digestivo | Aparato digestivo
+@ osintestino
 Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyuno, íleon) → intestino grueso → recto → ano.
 | Órgano | Qué hace |
 | Boca | La amilasa inicia la digestión del almidón |
@@ -232,6 +240,8 @@ Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyu
 ! La insulina la baja.
 
 # urinario | Riñón y medio interno
+@ osrinon, osacido
+~ La acción de cada hormona en el túbulo es contenido general.
 Los riñones filtran unos 180 litros por día y eliminan entre 1 y 2 litros de orina. La unidad funcional es la **nefrona**.
 ## La nefrona
 1. **Glomérulo:** filtra. No deberían pasar proteínas ni células. 2. **Túbulo proximal:** recupera agua, glucosa y sodio. 3. **Asa de Henle:** concentra. 4. **Túbulo distal y colector:** ajuste final con aldosterona y hormona antidiurética.
@@ -269,6 +279,8 @@ pH arterial normal: **7,35 a 7,45**. PaCO2 35–45 mmHg (la maneja el pulmón, r
 ! Actúa en el túbulo colector.
 
 # nervioso | Sistema nervioso y sentidos
+@ osauto
+~ Se comparó el sistema autónomo. Las funciones de cada lóbulo son contenido general.
 **Central:** encéfalo y médula. **Periférico:** 12 pares craneales y 31 pares de nervios espinales.
 | Zona | Función |
 | Lóbulo frontal | Movimiento voluntario, conducta, habla (Broca) |
@@ -308,6 +320,7 @@ La neurona recibe por las **dendritas** y envía por el **axón**. En la sinapsi
 ! Por eso una lesión del tronco puede causar un paro respiratorio.
 
 # endocrino | Sistema endocrino y reproductor
+@ oshipof, osovario
 Las hormonas son mensajeros que viajan por la sangre. La **hipófisis**, dirigida por el hipotálamo, ordena a otras glándulas. Muchas se regulan por retroalimentación negativa: si hay suficiente, se frena.
 | Glándula | Hormona | Efecto |
 | Tiroides | T3, T4 | Aceleran el metabolismo |
@@ -346,6 +359,7 @@ Menstruación, fase folicular (estrógeno), **ovulación** cerca del día 14 por
 
 materia('micro', 'Microbiología y parasitología', 1, `
 # intro | Microorganismos y defensa
+@ osmicrob, oscadena
 | Grupo | Qué es | Ejemplo |
 | Bacterias | Células procariotas, sin núcleo | *Escherichia coli* |
 | Virus | Material genético con cubierta; necesitan una célula | Influenza |
@@ -384,6 +398,8 @@ Agente → reservorio → puerta de salida → transmisión → puerta de entrad
 ! Encontrar bacterias allí siempre es importante.
 
 # bacterias | Bacterias y tinción de Gram
+@ osgram, osesporas
+~ Los ejemplos de bacterias y toxinas son contenido general.
 ## Gram
 - **Positivas:** pared gruesa, se ven **violetas**. *Staphylococcus*, *Streptococcus*, *Clostridium*.
 - **Negativas:** pared fina con membrana externa, se ven **rosadas**. *E. coli*, *Klebsiella*, *Pseudomonas*, *Neisseria*.
@@ -391,7 +407,7 @@ Pasos: cristal violeta, lugol, alcohol-acetona, safranina. El bacilo de la tuber
 ## Formas
 Cocos (redondos), bacilos (bastones), espirilos y espiroquetas. En racimo: estafilococo. En cadena: estreptococo.
 ## Esporas
-Formas de resistencia (*Clostridium*, *Bacillus*). Sobreviven al alcohol y a la ebullición; se eliminan con esterilización.
+Formas de resistencia (*Clostridium*, *Bacillus*). Resisten el alcohol, el calor extremo y la falta de agua, así que hervir no alcanza: se eliminan con esterilización.
 ## Toxinas
 - **Exotoxina:** la libera la bacteria (tétanos, difteria).
 - **Endotoxina:** parte de la pared de las gramnegativas; puede causar fiebre y shock.
@@ -462,6 +478,8 @@ Antibiograma: indica a qué antibióticos es sensible (S), intermedia (I) o resi
 ! Rotular después es causa de confusión de pacientes.
 
 # infecciones | Infecciones frecuentes
+@ osurinaria, osmening, oscadena
+~ Las 48 horas y los gérmenes de cada sitio, salvo orina y meninges, son contenido general.
 | Sitio | Causa frecuente | Pistas |
 | Piel | *S. aureus*, estreptococo A | Impétigo, forúnculo, celulitis, erisipela |
 | Respiratorio alto | Virus | Resfrío, faringitis |
@@ -500,6 +518,8 @@ SAMR, BLEE, KPC, VRE son siglas de bacterias resistentes. Se previene usando bie
 ! El corte habitual son 48 horas desde el ingreso.
 
 # parasitos | Parásitos y hongos
+@ chagas, hidatidosis, oxiuros, toxoplasma
+~ Giardiasis, paludismo y hongos son contenido general.
 ## Protozoos
 - **Chagas** (*Trypanosoma cruzi*): lo transmite la vinchuca por sus heces; también de madre a hijo, por transfusión o alimentos. Fase aguda con pocos síntomas; años después puede dañar corazón e intestino.
 - **Toxoplasmosis:** heces de gato, carne cruda, verduras mal lavadas. Riesgo en el embarazo.
@@ -538,7 +558,8 @@ Superficiales (tiñas, uñas), candidiasis (muguet, vaginal, del pañal) y sist�
 ! La infección en el embarazo puede afectar al bebé.
 
 # dengue | Dengue, zika, chikungunya y otras de la región
-~ Las definiciones de caso y la vacunación contra el dengue cambian según la situación epidemiológica: consultar el boletín vigente.
+@ dengue, hanta, lepto
+~ Zika y chikungunya no se compararon. La definición de caso y la vacuna del dengue cambian: consultá el boletín vigente.
 El mosquito ***Aedes aegypti*** pica de día y se cría en agua limpia quieta. La prevención más efectiva es **eliminar recipientes con agua**.
 ## Dengue
 Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. Hay cuatro serotipos; una segunda infección con otro puede ser más grave.
@@ -547,7 +568,7 @@ Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. H
 ## Otras
 - **Zika:** riesgo de malformaciones en el embarazo; también se transmite por vía sexual.
 - **Chikungunya:** dolor articular intenso y a veces prolongado.
-- **Hantavirus:** por orina y heces de roedores. Ventilar 30 minutos y humedecer con agua y lavandina antes de limpiar un lugar cerrado.
+- **Hantavirus:** por orina y heces de roedores. Ventilar al menos 30 minutos antes de entrar a un lugar cerrado. Mojar todo con **una parte de lavandina en nueve de agua**, esperar 30 minutos y recién entonces limpiar.
 - **Leptospirosis:** agua contaminada con orina de animales.
 ? Una persona con dengue pide algo para el dolor. ¿Qué medicamento es el adecuado, según indicación?
 + Paracetamol
@@ -577,6 +598,8 @@ Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. H
 
 materia('comunitaria', 'Enfermería de la comunidad', 1, `
 # aps | Atención primaria de la salud
+@ omsaps, mopece6
+~ El 70–80 % que resuelve el primer nivel es una cifra muy repetida que no pudimos confirmar.
 La salud no es solo falta de enfermedad: depende de la vivienda, el trabajo, la educación, el agua y los vínculos. En 1978 la declaración de **Alma-Ata** impulsó la atención primaria: cercana, accesible, con participación y a un costo que la comunidad pueda sostener.
 ## Niveles de atención
 1. **Primero:** centros de salud. Resuelve la mayoría de los problemas (70–80 %). 2. **Segundo:** hospital general. 3. **Tercero:** alta complejidad.
@@ -614,6 +637,8 @@ Referencia y contrarreferencia: ida y vuelta de información entre niveles.
 ! La Carta de Ottawa (1986) es de promoción de la salud.
 
 # epidemio | Epidemiología básica
+@ mopece
+~ La lista de enfermedades de notificación obligatoria no se comparó con la norma.
 Estudia cómo se distribuyen y por qué aparecen los problemas de salud en las poblaciones.
 | Término | Qué es |
 | Endemia | Presencia habitual en un lugar |
@@ -700,15 +725,16 @@ Anafilaxia a una dosis previa o a un componente. Las vacunas vivas (triple viral
 ! Es una vacuna con virus vivos atenuados.
 
 # frio | Cadena de frío y vacunación segura
-~ Basada en los apuntes de la carrera; el rango de 2 a 8 °C es un estándar internacional.
+@ frio, vph2024
+~ El manejo de una vacuna concreta depende de su prospecto y de tu vacunatorio.
 Las vacunas se guardan entre **2 y 8 °C**. Muchas se dañan si se congelan y otras con el calor o la luz.
 ## Heladera
 - Uso exclusivo: ni comida ni muestras.
 - Temperatura controlada y anotada **dos veces por día**.
-- A 15–20 cm de la pared, con botellas de agua en la parte baja para dar estabilidad.
+- Con al menos **25 cm libres** alrededor y botellas de agua en la parte baja para dar estabilidad.
 - Nada en la puerta ni contra el congelador.
 ## No congelar
-Triple y doble bacteriana, hepatitis B, VPH, neumococo, quíntuple. Si hay duda, prueba de **agitación**: la vacuna que se congeló forma grumos y sedimenta rápido.
+Triple y doble bacteriana, quíntuple, hepatitis A y B, VPH, neumococo, antigripal, Salk y rotavirus. En cambio, BCG, triple viral, varicela, fiebre amarilla y fiebre hemorrágica argentina no se dañan si se congelan por accidente. Si hay duda, prueba de **agitación**: la vacuna que se congeló forma grumos y sedimenta rápido.
 ## Al vacunar
 Revisar carné, edad, intervalo y contraindicaciones; sitio y vía correctos; registrar vacuna, lote y fecha; observar 15 a 30 minutos. Tener adrenalina a mano.
 Un evento adverso se notifica como **ESAVI**.
@@ -739,6 +765,8 @@ Un evento adverso se notifica como **ESAVI**.
 ! La anafilaxia suele aparecer enseguida.
 
 # educacion | Educación para la salud y visita domiciliaria
+@ osensenar, osfamilia, monoxido
+~ La visita domiciliaria es contenido general.
 ## Enseñar no es dar un folleto
 1. Preguntá qué sabe y qué le preocupa. 2. Elegí una o dos ideas. 3. Usá palabras simples y mostrá. 4. Pedí que lo cuente o lo haga (**devolución**): «¿cómo se lo explicaría a su familia?». 5. Volvé a evaluar.
 Aprender incluye saber (cognitivo), querer (afectivo) y poder hacer (psicomotor).
@@ -778,9 +806,10 @@ El **genograma** muestra integrantes y vínculos; el **ecomapa**, su relación c
 ! Requiere apoyo concreto y relevo.
 
 # saneamiento | Ambiente, agua y alimentos seguros
-~ Las dosis de lavandina dependen de la concentración del producto.
+@ alimentos, suh, senasa, botulismo
+~ Los 5 y 60 °C de la heladera y la cocción no se compararon. La dosis de lavandina depende del producto: mirá el envase.
 ## Agua
-Hervir 2 a 3 minutos desde que rompe el hervor, o agregar **2 gotas de lavandina** de uso doméstico sin perfume por litro y esperar 30 minutos.
+Hervir 2 a 3 minutos (el SENASA indica 5), o agregar **2 gotas de lavandina** de uso doméstico sin perfume por litro y esperar 30 minutos.
 ## Cinco claves de los alimentos (OMS)
 1. Limpieza. 2. Separar crudos de cocidos. 3. Cocinar completamente. 4. Mantener a temperatura segura: menos de 5 °C o más de 60 °C. 5. Agua e ingredientes seguros.
 > **Síndrome urémico hemolítico:** lo causa la *E. coli* productora de toxina Shiga (carne picada poco cocida, agua, contacto entre personas). Afecta sobre todo a menores de 5 años: diarrea con sangre, palidez y poca orina. Es una urgencia.

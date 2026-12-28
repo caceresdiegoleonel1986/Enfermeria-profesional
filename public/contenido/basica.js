@@ -1,10 +1,12 @@
 materia('basica', 'Enfermería básica', 1, `
 # cuidado | El cuidado y la historia de la profesión
+@ oshist, grierson, osteorias, ley24004
+~ El cuidado humanizado es contenido general.
 Cuidar es la razón de ser de la enfermería. No es solo hacer técnicas: es conocer a la persona, acompañarla y ayudarla a recuperar su independencia.
 ## Una línea de tiempo corta
 - Durante siglos cuidaron las familias, sobre todo las mujeres, y las órdenes religiosas.
 - **Florence Nightingale** (1820–1910) marcó el paso a la profesión: en la guerra de Crimea mejoró la higiene, la ventilación y la alimentación, registró los datos y mostró con estadística que las muertes bajaban. En 1860 abrió una escuela en Londres.
-- En la Argentina, **Cecilia Grierson**, primera médica del país, fundó a fines del siglo XIX la primera escuela de enfermería.
+- En la Argentina, **Cecilia Grierson**, primera médica del país, fundó en **1886** la primera escuela de enfermería.
 - Hoy la profesión se regula por la Ley 24.004 en el ámbito nacional y por leyes provinciales.
 ## Cuidado humanizado
 Jean Watson describe el cuidado como un encuentro entre dos personas. Mirar a los ojos, llamar por el nombre, explicar antes de tocar y respetar la intimidad también son parte del tratamiento.
@@ -19,7 +21,7 @@ Jean Watson describe el cuidado como un encuentro entre dos personas. Mirar a lo
 - Virginia Henderson
 - Florence Nightingale
 - Jean Watson
-! Cecilia Grierson, primera médica argentina, la creó a fines del siglo XIX.
+! Cecilia Grierson, primera médica argentina, la creó en 1886.
 ? Entrás a la habitación para controlar signos vitales. ¿Cuál es la conducta más coherente con el cuidado humanizado?
 + Presentarte, llamar a la persona por su nombre y explicarle qué vas a hacer
 - Hacer el control en silencio para no cansarla con explicaciones
@@ -34,6 +36,8 @@ Jean Watson describe el cuidado como un encuentro entre dos personas. Mirar a lo
 ! Orem trabaja el autocuidado, Roy la adaptación y Nightingale el entorno.
 
 # modelos | Modelos y teorías de enfermería
+@ osteorias
+~ La lista de las 14 necesidades está resumida y los tres sistemas de Orem no se compararon.
 Un modelo es un par de anteojos: ordena qué mirar en la persona, qué es la salud y qué hace la enfermería. Todos trabajan sobre cuatro conceptos: **persona, salud, entorno y cuidado**.
 | Autora | Idea central | En la práctica |
 | Nightingale | El entorno favorece o frena la curación | Aire, luz, limpieza, silencio, alimentación |
@@ -71,6 +75,8 @@ Respirar, comer y beber, eliminar, moverse, dormir, vestirse, mantener la temper
 ! La última opción mezcla etapas del proceso de atención, no conceptos del modelo.
 
 # pae | Proceso de atención de enfermería
+@ ospae
+~ Se compararon los tipos de datos, el diagnóstico de riesgo y los objetivos medibles. Los ejemplos son propios.
 El PAE es el método científico aplicado al cuidado. Tiene cinco etapas que se repiten: **valoración, diagnóstico, planificación, ejecución y evaluación**.
 ## 1. Valoración
 - Datos **subjetivos**: lo que la persona cuenta («me duele»).
@@ -116,6 +122,8 @@ Se hacen y registran los cuidados, y se compara el resultado con el objetivo. Si
 ! La evaluación reinicia el ciclo.
 
 # valoracion | Valoración física y entrevista
+@ osabdomen
+~ Se comparó el orden del examen del abdomen. OpenStax palpa antes de percutir; otros textos, al revés. La regla ALICIA y la escala de edema son contenido general.
 ## Las cuatro técnicas
 - **Inspección:** mirar con buena luz: color, simetría, movimientos.
 - **Palpación:** tocar: temperatura, pulsos, dolor, edema.
@@ -154,7 +162,8 @@ Presioná unos segundos sobre la tibia. Si queda una marca (fóvea), hay edema. 
 ! Las otras son intensidad, irradiación y alivio.
 
 # temperatura | Temperatura corporal
-~ Los rangos cambian unas décimas según el libro y el sitio de medición; estos son los de los apuntes de la carrera.
+@ ostemp
+~ Se compararon la fiebre desde 38 °C, la hipotermia por debajo de 35 °C y las formas de perder calor. Los rangos axilares, las curvas y las fases son de los apuntes de la carrera.
 La temperatura es el equilibrio entre el calor que el cuerpo produce y el que pierde. La regula el **hipotálamo**.
 | Término | Valor de referencia (axilar) |
 | Hipotermia | menos de 35 °C (central) |
@@ -207,6 +216,8 @@ Radiación (al ambiente), conducción (contacto), convección (aire que se mueve
 ! No es fiebre: los antitérmicos no actúan y es una emergencia.
 
 # pulso | Pulso y respiración
+@ ospulso, osresp
+~ El objetivo de saturación en EPOC y el déficit de pulso son contenido general.
 ## Pulso
 Es la onda que se palpa cuando el corazón expulsa sangre. En el adulto en reposo: **60 a 100 por minuto**.
 - **Taquicardia:** más de 100. **Bradicardia:** menos de 60 (puede ser normal en deportistas).
@@ -393,6 +404,8 @@ Lavar con agua y jabón sin exprimir ni usar lavandina, avisar enseguida, regist
 ! Llenarlo del todo es una causa frecuente de pinchazos.
 
 # asepsia | Asepsia, antisepsia y esterilización
+@ osspau, osesteril
+~ Las contraindicaciones de cada antiséptico no se compararon: seguí el prospecto.
 | Término | Qué es |
 | Limpieza | Quita la suciedad visible; siempre va primero |
 | Desinfección | Elimina microorganismos de **objetos**; puede dejar esporas |
@@ -434,7 +447,8 @@ Lo estéril toca solo lo estéril. El campo mojado está contaminado, no se le d
 ! La materia orgánica protege a los microorganismos.
 
 # higiene | Higiene, confort y movilización
-~ Rutinas institucionales variables.
+@ favaloro
+~ Ese manual pone la semi-Fowler por debajo de 30°; otros usan 30°. La mecánica corporal es contenido general.
 ## Baño en cama
 Ambiente templado, privacidad y agua tibia. Se lava de lo más limpio a lo más sucio: cara, brazos, tórax, abdomen, piernas, espalda y genitales. Se destapa solo la zona que se lava y se cambia el agua cuando se ensucia.
 - Ojos: de adentro hacia afuera, sin jabón, una gasa por ojo.
@@ -532,6 +546,8 @@ Cambios de posición con un plan individual (en general cada 2 a 4 horas), talon
 ! Al estar sentada, el peso cae sobre los isquiones.
 
 # heridas | Heridas y curaciones
+@ osheridas
+~ Se compararon las fases, los tejidos, los exudados y la solución fisiológica. El orden entre heridas es contenido general.
 ## Fases de la cicatrización
 1. Hemostasia (se forma el coágulo). 2. Inflamación (rojo, calor, hinchazón: es esperable los primeros días). 3. Proliferación (granulación y epitelización). 4. Maduración (la cicatriz se fortalece durante meses).
 ## Tipos de cierre
@@ -812,12 +828,14 @@ Sentado. Con aerosol y aerocámara: agitar, un disparo por vez, respirar lento y
 ! El resto de corticoide en la boca favorece los hongos.
 
 # eliminacion | Eliminación y balance de líquidos
+@ osorina, melena, favaloro
+~ Los límites de oliguria, anuria y poliuria cambian según el libro. Los centímetros del enema no se compararon.
 ## Orina
 Diuresis esperable en el adulto: alrededor de 0,5 a 1 ml/kg por hora.
 | Término | Qué es |
 | Oliguria | menos de 400 ml/día |
-| Anuria | menos de 100 ml/día |
-| Poliuria | más de 3.000 ml/día |
+| Anuria | menos de 50 a 100 ml/día, según el libro |
+| Poliuria | más de 2.500 a 3.000 ml/día, según el libro |
 | Disuria | dolor o ardor al orinar |
 | Hematuria | sangre en la orina |
 | Nicturia | levantarse a orinar de noche |
@@ -855,15 +873,16 @@ Ingresos (oral, endovenoso, sonda) menos egresos (orina, heces, vómitos, drenaj
 ! Los cambios rápidos de peso son líquido.
 
 # dolor | Dolor, descanso y confort
-~ Cotejada en parte: la escala de 0 a 10 y los escalones figuran en guías oncológicas de otros países.
+@ osdolor, dolorped
+~ Se compararon las escalas y sus edades, los tipos de dolor y la naloxona. El corte de frecuencia respiratoria y PAINAD no se compararon.
 El dolor es lo que la persona dice que siente. Se evalúa igual que un signo vital y se vuelve a medir después de tratarlo.
 ## Escalas
-- **EVA o numérica (0–10):** 1–3 leve, 4–6 moderado, 7–10 intenso.
+- **EVA o numérica (0–10):** 1–3 leve, 4–6 moderado, 7–10 intenso. Algunas guías corren los cortes un punto: usá los de tu servicio.
 - **Caras de Wong-Baker:** niños desde los 3 años.
-- **FLACC:** bebés y personas que no hablan (cara, piernas, actividad, llanto, consuelo).
+- **FLACC:** desde el mes hasta los 3 años, y personas que no hablan (cara, piernas, actividad, llanto, consuelo).
 - **PAINAD:** demencia avanzada.
 ## Tipos
-- Agudo o crónico (más de 3 meses).
+- Agudo o crónico (más de 3 meses; algunos libros dicen 6).
 - **Nociceptivo** (somático o visceral) y **neuropático** (quemazón, descargas).
 ## Escalera analgésica
 1. No opioides (paracetamol, antiinflamatorios). 2. Opioides débiles (tramadol, codeína). 3. Opioides fuertes (morfina). En todos los escalones pueden sumarse coadyuvantes.

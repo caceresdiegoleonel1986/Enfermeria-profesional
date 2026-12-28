@@ -754,6 +754,8 @@ Alimentos de todos los grupos y al menos 30 minutos diarios de actividad física
 ! Es uno de los diez mensajes principales.
 
 # vitaminas | Vitaminas y minerales
+@ osvitaminas, b12, omssal
+~ Lo que mejora o frena la absorción del hierro es contenido general.
 | Vitamina | Sirve para | Si falta |
 | A | Vista, piel | Ceguera nocturna |
 | D | Calcio y hueso | Raquitismo, osteomalacia |
@@ -797,6 +799,8 @@ La B12 está solo en alimentos de origen animal: quien sigue una dieta vegana ne
 ! Se da tiamina antes o junto con la glucosa.
 
 # dietas | Dietas hospitalarias y terapéuticas
+@ celiaca
+~ La avena se excluye en la Argentina aunque otros países la discuten. Disfagia y dieta en diálisis no se compararon acá.
 | Dieta | Para quién |
 | Líquida clara | Posoperatorio inicial, preparación de estudios |
 | Blanda | Problemas digestivos |
@@ -837,10 +841,12 @@ Tos al tragar, voz húmeda, babeo. Sentado a 90°, bocados chicos, espesante seg
 ! Pierde aminoácidos en cada sesión.
 
 # soporte | Valoración nutricional y soporte
+@ imc, peso
+~ La nutrición por sonda y por vena, la cintura y la realimentación son contenido general.
 ## Índice de masa corporal
 Peso (kg) ÷ talla² (m). Bajo peso <18,5; normal 18,5–24,9; sobrepeso 25–29,9; obesidad desde 30. No distingue músculo de grasa.
 Perímetro de cintura de mayor riesgo: más de 102 cm en varones y 88 cm en mujeres (valores muy usados).
-Pérdida de peso sin buscarla: más de 5 % en 3 meses o 10 % en 6 meses es alarma.
+Pérdida de peso sin buscarla: desde el 5 % en 6 a 12 meses hay que estudiarla. Cuanto más rápida, más preocupa.
 ## Nutrición enteral
 Por sonda u ostomía, si el intestino funciona.
 - Cabecera a **30–45°**, comprobar la posición, lavar con agua, fórmula a temperatura ambiente.
@@ -921,6 +927,8 @@ Preguntá: ¿qué cree que causó su problema?, ¿qué hizo para aliviarlo?, ¿h
 
 materia('ingles', 'Inglés técnico', 2, `
 # lectura | Leer inglés de salud
+@ prefijos, siglas
+~ NPO y las palabras engañosas son contenido general.
 No hace falta traducir palabra por palabra. Primero mirá título, resumen, tablas y palabras parecidas al español.
 ## Palabras engañosas
 | Inglés | Parece | Significa |

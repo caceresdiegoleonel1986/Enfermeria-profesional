@@ -6,7 +6,7 @@ App para estudiar enfermería. Funciona en el teléfono y en la computadora, tam
 - **Práctica:** exámenes simulados, cálculos paso a paso, casos con decisiones, procedimientos para ordenar, lectura de signos vitales y láminas.
 - **Consulta:** medicamentos, análisis, vacunas 2026, escalas, glosario y siglas, con buscador.
 
-Es material de estudio. **No lo revisó un docente** y no reemplaza las normas de una institución ni una indicación profesional. Cada clase dice con qué fuente se cotejó o si está «sin cotejar».
+Es material de estudio. **No lo revisó un docente** y no reemplaza las normas de una institución ni una indicación profesional. Cada clase dice con qué fuente se cotejó y qué parte quedó sin cotejar.
 
 ## Usarla en la computadora
 

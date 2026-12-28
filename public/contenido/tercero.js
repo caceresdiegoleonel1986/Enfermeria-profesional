@@ -1,5 +1,7 @@
 materia('adulto', 'Adulto y anciano', 3, `
 # anciano | Envejecimiento y valoración geriátrica
+@ osdelirium, barthel
+~ El corte de polifarmacia y la escala de Lawton son contenido general.
 Envejecer no es enfermar. Hay menos reserva: el cuerpo funciona bien en reposo, pero se recupera más lento.
 - Baja la función del riñón y del hígado: los medicamentos duran más.
 - Menos sed, menos masa muscular, piel fina, peor visión y audición.
@@ -39,10 +41,12 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 ! Orientar y movilizar temprano también previene.
 
 # preoperatorio | Cuidados perioperatorios
+@ omscirugia, ayuno, anestesia
+~ Se compararon el ayuno, el antibiótico y las tres pausas. Las complicaciones y la evisceración son contenido general.
 **Pre** (hasta el quirófano), **intra** y **pos**operatorio.
 ## Antes
 Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes). Si hace falta quitar vello: máquina, no afeitadora.
-Ayuno habitual en cirugía programada: 2 horas líquidos claros, 4 leche materna, 6 comida liviana, 8 comida grasa.
+Ayuno habitual en cirugía programada: 2 horas líquidos claros, 4 leche materna, 6 comida liviana, 8 comida grasa. La guía argentina de anestesia ya acepta 3 horas para la leche materna: seguí la indicación del servicio.
 ## Durante: tres pausas de la OMS
 1. **Entrada**, antes de la anestesia. 2. **Pausa**, antes de cortar. 3. **Salida**, antes de irse: recuento de gasas e instrumental.
 ## Después
@@ -80,6 +84,8 @@ Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, or
 ! Con buen control del dolor respira y tose mejor.
 
 # tiroides | Tiroides, paratiroides y suprarrenal
+@ ostiroides, ossuprarrenal, levotiroxina
+~ Los cuidados de la tiroidectomía se compararon en parte.
 | Cuadro | Signos | Cuidado |
 | Hipotiroidismo | Frío, cansancio, peso, pulso lento, constipación | Levotiroxina en ayunas, 30–60 min antes de comer |
 | Hipertiroidismo | Calor, nervios, baja de peso, pulso rápido, ojos salidos | Ambiente fresco, más calorías, cuidar ojos |
@@ -165,6 +171,8 @@ Mirarlo todos los días, lavar y secar entre los dedos, sin bolsas de agua calie
 ! La pérdida de sensibilidad oculta heridas.
 
 # digestivo | Problemas digestivos
+@ apendicitis, pancreatitis, oshigado, vac2026
+~ La diferencia entre úlcera gástrica y duodenal, la obstrucción y el alivio repentino en la apendicitis son contenido general.
 | Cuadro | Pista | Cuidado |
 | Úlcera gástrica | Dolor que empeora al comer | *H. pylori*, antiinflamatorios |
 | Úlcera duodenal | Dolor que mejora al comer, de noche | Igual |
@@ -249,6 +257,8 @@ Albuminuria: A1 menos de 30 mg/g, A2 30–300, A3 más de 300.
 ! La fiebre indica que la infección subió al riñón.
 
 # coronario | Enfermedad coronaria e infarto
+@ esc2023, infarto
+~ No encontramos el consenso argentino de infarto: la guía es europea.
 Las coronarias se estrechan por placas de grasa. Factores: tabaco, presión, colesterol, diabetes, sedentarismo, edad, antecedentes.
 - **Angina estable:** con el esfuerzo, cede en minutos con reposo.
 - **Angina inestable:** en reposo, nueva o cada vez peor.
@@ -284,11 +294,13 @@ Vigilar arritmias, dolor, sangrado y pulso del miembro si hubo cateterismo. Reha
 ! La neuropatía puede ocultar el dolor.
 
 # insuficiencia | Insuficiencia cardíaca y arritmias
+@ iccasa, osarritmias
+~ La posición y los medicamentos del edema agudo de pulmón son contenido general.
 | Izquierda (pulmón) | Derecha (cuerpo) |
 | Disnea, ortopnea | Edema de piernas |
 | Crepitantes, tos | Yugulares marcadas |
 | Cansancio | Hígado grande, ascitis |
-Cuidados: **peso diario** a la misma hora, balance, menos sal, semisentado. Consultar si sube más de 2 kg en 2–3 días.
+Cuidados: **peso diario** a la misma hora, balance, menos sal, semisentado. Consultar si sube más de **1 kg en un día o 2 kg en una semana**.
 > **Edema agudo de pulmón:** disnea intensa, espuma rosada. Sentar con piernas colgando, oxígeno, vía, furosemida según indicación.
 ## Ritmos
 | Ritmo | Qué se ve |
@@ -323,6 +335,8 @@ Cuidados: **peso diario** a la misma hora, balance, menos sal, semisentado. Cons
 ! La sangre se acumula en el cuerpo.
 
 # respiratorio | Problemas respiratorios
+@ osneumotorax, embolia
+~ El objetivo de saturación en EPOC, la percusión, el silencio en el asma y la desconexión del drenaje son contenido general.
 | Cuadro | Claves |
 | Asma | Silbidos, reversible. Rescate y corticoide inhalado |
 | EPOC | Tabaco, progresiva. Objetivo de saturación 88–92 % según indicación |
@@ -362,6 +376,8 @@ Frasco por debajo del pecho. Oscila con la respiración. **Burbujeo continuo** e
 ! La inmovilidad favorece la trombosis.
 
 # trauma | Traumatología y amputación
+@ compartimental, cadera, fantasma
+~ Las fracturas expuestas, el yeso, la tracción y el vendaje del muñón son contenido general.
 - **Esguince:** lesión del ligamento. **Luxación:** el hueso se sale de la articulación. **Fractura:** rotura del hueso; expuesta si se comunica con el exterior.
 ## Primeros cuidados
 Inmovilizar **como está**, incluyendo las articulaciones de arriba y abajo, controlar pulso, color, temperatura, sensibilidad y movimiento antes y después, frío envuelto, elevar.
@@ -446,7 +462,8 @@ Ojos (4) + verbal (5) + motor (6): de **3 a 15**. Leve 13–15, moderado 9–12,
 ! Es rápido y se corrige.
 
 # oncologia | Cuidados en oncología
-~ Módulo general, no figura completo en los apuntes.
+@ osoncologia, mamografia, colon, plancancer
+~ La extravasación, la radiodermitis y los cuidados con plaquetas bajas no se compararon. Las edades de detección cambian según la provincia y la sociedad médica.
 Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden combinarse.
 | Problema | Cuidado |
 | Neutropenia | Higiene de manos, sin flores ni alimentos crudos según norma, evitar vía rectal |
@@ -458,7 +475,7 @@ Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden com
 > **Neutropenia febril:** 38 °C o más con neutrófilos menores de 500 (o en descenso). Cultivos y antibiótico cuanto antes: es una emergencia.
 Citostáticos: preparación en cabina, guantes adecuados, camisolín y kit de derrame. Si se extravasa: cortar, no retirar la aguja, aspirar y seguir el protocolo.
 ## Detección
-Cuello de útero (test de VPH o Papanicolaou), mama (mamografía desde los 50 y antes si hay riesgo, según el programa), colon (desde los 50 con sangre oculta).
+Sin síntomas ni antecedentes: **mama**, mamografía cada 2 años entre los 50 y los 69; **colon**, sangre oculta en materia fecal cada 2 años entre los 50 y los 75; **cuello de útero**, test de VPH o Papanicolaou, en general entre los 30 y los 64. Con antecedentes se empieza antes. Algunas provincias y sociedades médicas indican la mamografía desde los 40.
 ? Una persona en quimioterapia llama porque tiene 38,2 °C. ¿Qué le indicás?
 + Que vaya enseguida a la guardia
 - Que tome paracetamol y llame el lunes
@@ -736,6 +753,8 @@ Se dice «persona con esquizofrenia», no «esquizofrénico».
 ! Es un recurso terapéutico restrictivo.
 
 # relacion | Relación terapéutica y comunicación
+@ osteorias, osrelacion
+~ La desescalada y los ejemplos de respuesta son contenido general.
 Se diferencia de una amistad: tiene un objetivo, un tiempo y límites, y está centrada en la persona.
 **Fases (Peplau):** orientación, identificación, aprovechamiento y resolución.
 | Ayuda | Traba |
@@ -775,6 +794,8 @@ Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
 ! La sujeción es el último recurso.
 
 # trastornos | Trastornos frecuentes y su cuidado
+@ osesquizo, osansiedad
+~ Depresión, manía, trastornos de la alimentación y trastorno límite no se compararon.
 | Cuadro | Claves | Cuidado |
 | Ansiedad, pánico | Palpitaciones, falta de aire, miedo a morir | Quedarse, respirar lento, ambiente tranquilo |
 | Depresión | Tristeza o falta de interés 2 semanas o más | Riesgo suicida, rutina, metas chicas |
@@ -810,7 +831,8 @@ Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
 ! Gasta mucha energía y se distrae con facilidad.
 
 # suicidio | Riesgo suicida
-~ Lineamientos generales; seguir el protocolo de la institución.
+@ linea0800, omssuicidio, ossuicidio
+~ Las señales de aviso y las frases son contenido general. Seguí el protocolo de la institución.
 **Preguntar directamente no da la idea**: alivia y permite ayudar. «A veces, cuando alguien sufre tanto, piensa en morir. ¿Te está pasando?».
 ## Qué valorar
 Idea, plan, medio disponible, intentos previos (el factor más importante), consumo, pérdidas recientes, soledad. También lo que protege: vínculos, proyectos, tratamiento.
@@ -847,7 +869,8 @@ En la Argentina, el **0800-999-0091** es la línea nacional de urgencias de salu
 ! Puede haber tomado una decisión.
 
 # consumo | Consumo problemático
-~ Contenido general.
+@ abstinencia, tremens, osopioides, ley26657
+~ La abstinencia de opioides y la reducción de daños son contenido general.
 **Uso, abuso y dependencia** no son lo mismo. Se pregunta sin juzgar, como cualquier otro dato.
 - **Tolerancia:** hace falta más para el mismo efecto. **Abstinencia:** malestar al dejar.
 ## Abstinencia de alcohol
@@ -888,6 +911,8 @@ Tratamiento médico con benzodiazepinas, líquidos y **tiamina**. Es una urgenci
 
 materia('investigacion', 'Investigación y bioestadística', 3, `
 # metodo | Diseño de una investigación
+@ mopece, osmuestreo
+~ El enfoque cualitativo y PICO son contenido general.
 Idea → pregunta → marco teórico → objetivos → diseño → muestra → datos → análisis → conclusiones.
 | Cuantitativa | Cualitativa |
 | Mide, cuenta | Comprende experiencias |
@@ -930,6 +955,8 @@ Probabilístico (simple, sistemático, estratificado, por conglomerados) o no pr
 ! Usa un intervalo fijo desde un comienzo al azar.
 
 # estadistica | Bioestadística
+@ oscentro, osnormal
+~ Sensibilidad, especificidad y elección de gráficos son contenido general.
 ## Medidas de posición
 - **Media:** promedio. **Mediana:** valor del medio, ordenados. **Moda:** el que más se repite.
 Con un valor extremo, la mediana representa mejor que la media.
@@ -970,7 +997,8 @@ Gráficos: barras (categorías), histograma (continua), torta (partes de un todo
 
 materia('gestion', 'Organización y gestión', 3, `
 # sistema | Sistema de salud y gestión de servicios
-~ Basada en los apuntes de la carrera.
+@ sistemasalud
+~ Administración, modelos de asignación, dotación y FODA son de los apuntes de la carrera.
 ## Tres subsistemas en la Argentina
 - **Público:** nacional, provincial y municipal, para toda la población.
 - **Seguridad social:** obras sociales y PAMI, con aportes del trabajo.
@@ -1012,6 +1040,8 @@ FODA: fortalezas y debilidades (de adentro), oportunidades y amenazas (de afuera
 ! Eficacia es solo lograr el objetivo.
 
 # liderazgo | Liderazgo, equipo y conflicto
+@ oslider, osdelegar
+~ El manejo de conflictos es contenido general. Lo que se puede delegar lo fija la ley de cada provincia.
 | Estilo | Rasgo | Útil |
 | Autoritario | Decide solo | Emergencias |
 | Democrático | Decide con el equipo | Trabajo diario |
