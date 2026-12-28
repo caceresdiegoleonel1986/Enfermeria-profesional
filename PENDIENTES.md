@@ -3,11 +3,12 @@
 ## Antes de recomendarla a otras personas
 - [ ] Que un docente o un profesional de enfermería revise el contenido. Hoy no lo revisó nadie.
 - [ ] Cotejar con bibliografía las clases «sin cotejar». Medicación, urgencias, transfusión, materno infantil y diálisis ya se cotejaron en parte (28/12/2026): cada clase dice qué quedó afuera.
-- [ ] Cotejar los valores de laboratorio y los 18 procedimientos.
+- [ ] Completar el laboratorio: colesterol total y troponina siguen sin cotejar. El resto se comparó con MedlinePlus (28/12/2026).
+- [ ] Completar los procedimientos: los 18 ya citan una fuente (28/12/2026); cada uno dice qué quedó afuera. Varias fuentes son de España.
 - [ ] Terminar la lista de 50 medicamentos: se revisó con fichas técnicas españolas, pero faltan ampicilina, diclofenac y nitroglicerina, y consejos como el pulso antes de la digoxina o la dipirona endovenosa lenta.
 - [ ] Buscar una guía más nueva de hipertensión en el embarazo: la que se usó pide una diuresis mayor de 100 ml/h con sulfato de magnesio, más alta que otros protocolos.
 - [ ] Buscar una tabla argentina de signos vitales y desarrollo por edad.
-- [ ] Cotejar las escalas Norton, Morse, Apgar, Silverman, Barthel, flebitis y NEWS2 con sus publicaciones.
+- [ ] Cotejar los cortes de Silverman-Andersen (leve, moderada, grave) y los nombres de los grupos bajos de Apgar. Las demás escalas ya tienen fuente (28/12/2026).
 - [ ] Confirmar los colores de los residuos en el anexo de la Resolución 134/2016.
 
 ## Límites conocidos

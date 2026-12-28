@@ -770,6 +770,8 @@ Anotar cantidad, color y aspecto. En el drenaje de tórax, el frasco va por deba
 ! Lo normal es rojo o rosado y húmedo.
 
 # oxigeno | Oxigenoterapia y vía aérea
+@ favaloro
+~ Solo se cotejó la aspiración de secreciones. Falta cotejar los dispositivos y sus flujos.
 El oxígeno es un medicamento: tiene indicación, dosis y efectos adversos.
 | Dispositivo | Flujo | FiO2 aproximada |
 | Cánula nasal | 1–6 l/min | 24–44 % |
@@ -781,7 +783,7 @@ El oxígeno es un medicamento: tiene indicación, dosis y efectos adversos.
 - Reservorio: la bolsa debe quedar inflada.
 - Prohibido fumar, y sin aceites ni grasas cerca.
 ## Aspiración de secreciones
-Oxigenar antes, técnica estéril en la tráquea, introducir sin aspirar, aspirar al retirar con movimiento giratorio y no más de 10–15 segundos por vez.
+Oxigenar antes, técnica estéril en la tráquea, introducir sin aspirar, aspirar al retirar con movimiento giratorio y no más de 10 segundos por vez en la tráquea.
 ## Nebulización y aerosoles
 Sentado. Con aerosol y aerocámara: agitar, un disparo por vez, respirar lento y sostener. Enjuagar la boca después de un corticoide inhalado.
 ? ¿Qué dispositivo entrega una concentración de oxígeno más exacta?
@@ -791,7 +793,7 @@ Sentado. Con aerosol y aerocámara: agitar, un disparo por vez, respirar lento y
 - Carpa de oxígeno
 ! Por eso se prefiere en algunas personas con EPOC.
 ? ¿Cuánto debe durar como máximo cada aspiración traqueal?
-+ De 10 a 15 segundos
++ 10 segundos
 - De 30 a 40 segundos
 - Un minuto
 - Hasta que no salgan más secreciones
@@ -930,7 +932,8 @@ Lo que no está escrito no se puede demostrar. Según la Ley 26.529, las planill
 ! Es el pedido concreto que cierra el mensaje.
 
 # seguridad | Seguridad del paciente y caídas
-~ La escala de Morse tiene cortes distintos según la institución.
+@ morse
+~ Solo se cotejó la escala de Morse, que tiene cortes distintos según la institución. El resto, no.
 ## Seis metas internacionales
 1. Identificar bien. 2. Comunicarse con claridad. 3. Cuidar los medicamentos de alto riesgo. 4. Cirugía segura: persona, sitio y procedimiento correctos. 5. Prevenir infecciones. 6. Prevenir caídas.
 ## Caídas
@@ -947,7 +950,7 @@ No la levantes de golpe. Valorá conciencia, dolor, deformidad y golpe en la cab
 - Buscar la planilla de incidentes
 - Preguntarle por qué se levantó sola
 ! Moverla sin valorar puede agravar una fractura.
-? ¿Cuál es el factor que más puntúa en la escala de Morse junto con la marcha?
+? ¿Cuál de estos factores suma puntos en la escala de Morse?
 + Haberse caído antes
 - El color de la habitación
 - La hora de la cena

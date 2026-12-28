@@ -423,7 +423,7 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 ! Pueden ser signos de preeclampsia grave.
 
 # complicaciones | Complicaciones del embarazo
-@ hta, cima
+@ htaemb, cima
 ~ Se cotejaron la preeclampsia, la eclampsia y el sulfato de magnesio; los otros cuadros son contenido general. La guía nacional es de una edición anterior a 2016 y pide una diuresis alta; otros protocolos aceptan menos: seguí el de tu institución.
 | Cuadro | Claves |
 | Preeclampsia | Presión ≥140/90 después de la semana 20 con proteinuria o daño de órganos |

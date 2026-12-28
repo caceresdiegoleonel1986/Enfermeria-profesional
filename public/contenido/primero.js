@@ -421,6 +421,8 @@ Formas de resistencia (*Clostridium*, *Bacillus*). Sobreviven al alcohol y a la 
 ! El estreptococo forma cadenas.
 
 # muestras | Toma de muestras y cultivos
+@ hemocge, orinamed
+~ Solo se cotejaron el urocultivo y el hemocultivo.
 Una muestra mal tomada lleva a un tratamiento equivocado.
 ## Reglas
 Antes del antibiótico, técnica aséptica, recipiente estéril, rótulo con dos datos en el momento y envío rápido.
