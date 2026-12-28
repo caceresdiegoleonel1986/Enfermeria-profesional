@@ -681,6 +681,66 @@ En el piso, de costado, nada en la boca, aflojar la ropa, medir el tiempo. Si du
 - A los 3 años
 ! Lo duplica a los 5 o 6 meses.
 
+# operado | El niño que se opera
+@ fuller34, anestesia, preescolar, diacirugia, sapamigdalas, medamigdalas, healthychildren
+~ Se compararon el ayuno, la preparación y el posoperatorio de amígdalas. El manejo del frío sale del Fuller. No figuran dosis. Tragar seguido como señal de sangrado es contenido general.
+Un niño no es un adulto chico: se enfría antes, se deshidrata antes y le baja el oxígeno más rápido. Además, se opera la familia entera.
+## Antes: explicar según la edad
+| Edad | Qué ayuda |
+| Lactante | Que esté con su mamá, papá o cuidador; chupete o manta |
+| 2 a 5 años | Explicar poco antes, 10 a 15 minutos, jugando con un muñeco |
+| 6 a 11 años | Dibujos, dejar preguntar y elegir algo, como en qué brazo va la vía |
+| Adolescente | Hablarle directo, cuidar su intimidad |
+Decir la verdad: «puede doler un poco y te vamos a ayudar». Está bien llorar. Aclarar que **no es un castigo**. Puede llevar su juguete preferido.
+## Ayuno en cirugía programada
+| Qué | Hasta cuándo |
+| Líquidos claros: agua, jugo sin pulpa | 1 hora antes |
+| Leche materna | 3 horas antes |
+| Otras leches y fórmulas | 4 horas antes |
+| Comida liviana | 6 horas antes |
+| Comida con grasa | 8 horas antes |
+Es lo que recomienda la guía argentina de anestesia. Algunos servicios piden 2 horas para los líquidos: manda la indicación. No conviene alargar el ayuno, porque el niño se deshidrata.
+## Antes de bajar
+**Peso actual en kilos**, porque las dosis salen de ahí. Alergias, pulsera de identidad, autorización firmada por quien corresponde, dientes flojos. Avisar si tiene fiebre, tos o mocos: pueden postergar la cirugía.
+## Al volver
+- Vía aérea, respiración, color y saturación primero.
+- **Temperatura:** los bebés casi no tiemblan aunque tengan frío. Gorro, manta y ambiente tibio.
+- Dolor con una escala para su edad. No siempre lo dice: mirar la cara, el llanto y cómo se mueve.
+- Líquidos, vómitos y orina. Puede comer si quiere; no hace falta obligarlo a tomar.
+- La familia cerca. Puede despertar llorando o confundido: primero descartar falta de oxígeno y dolor.
+> **Después de amígdalas:** si traga muy seguido, escupe sangre roja o vomita sangre, puede estar sangrando. Sentarlo, que escupa, y avisar ya. También puede sangrar días después, en la casa.
+Para la casa: líquidos frescos, comida blanda, calmantes como los indicaron y qué signos obligan a volver.
+? Un niño de 4 años va a cirugía programada. Según la guía argentina, ¿hasta cuándo puede tomar agua?
++ Hasta 1 hora antes
+- Hasta 6 horas antes
+- Hasta 8 horas antes
+- Desde la medianoche, nada
+! Alargar el ayuno lo deshidrata. Si el servicio indica otra cosa, se sigue esa indicación.
+? Volvió de operarse de las amígdalas, está dormido y traga a cada rato. ¿Qué sospechás?
++ Está sangrando y se traga la sangre
+- Está soñando con comida
+- Tiene sed por el ayuno
+- Es lo normal con la garganta seca
+! Mirar la garganta con luz, controlar pulso y avisar.
+? ¿Por qué se pesa al niño antes de la cirugía?
++ Las dosis y los líquidos se calculan por kilo
+- Para elegir la cama y la ropa de su tamaño
+- Para saber si tiene hambre
+- Para calcular la altura de adulto
+! Un peso mal anotado termina en una dosis equivocada.
+? Una nena de 4 años pregunta si la operan porque se portó mal. ¿Qué le decís?
++ Que no es un castigo, y se lo explicás
+- Que si llora la van a operar igual
+- Que no pregunte más y se quede quieta
+- Que no va a sentir nada de nada
+! A esa edad pueden creer que el dolor es un castigo.
+? Un bebé vuelve del quirófano con la piel fría, pero no tiembla. ¿Qué pensás?
++ Puede tener hipotermia igual
+- Si no tiembla, no tiene frío
+- Es el color normal de la piel
+- Tiene fiebre que está subiendo
+! Los bebés casi no tiemblan: gastan oxígeno y glucosa para calentarse.
+
 # adolescencia | Adolescencia, salud sexual y violencia
 @ ley25673, ley26061, ccc, anticon
 ~ De los métodos se cotejaron el preservativo y la anticoncepción de emergencia. Las señales de maltrato son contenido general.

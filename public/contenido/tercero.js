@@ -41,12 +41,20 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 ! Orientar y movilizar temprano también previene.
 
 # preoperatorio | Cuidados perioperatorios
-@ omscirugia, ayuno, anestesia, osevisceracion, bueheridas
-~ Se compararon el ayuno, el antibiótico y las tres pausas. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
+@ omscirugia, ayuno, anestesia, nicesitio, fuller11, osevisceracion, bueheridas
+~ Se compararon el ayuno, el antibiótico, las tres pausas, el baño y el vello. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
 **Pre** (hasta el quirófano), **intra** y **pos**operatorio.
 ## Antes
-Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes). Si hace falta quitar vello: máquina, no afeitadora.
-Ayuno habitual en cirugía programada: 2 horas líquidos claros, 4 leche materna, 6 comida liviana, 8 comida grasa. La guía argentina de anestesia ya acepta 3 horas para la leche materna: seguí la indicación del servicio.
+Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes).
+Ayuno habitual en cirugía programada: 2 horas líquidos claros, 4 leche materna, 6 comida liviana, 8 comida grasa. La guía argentina de anestesia ya acepta 3 horas para la leche materna: seguí la indicación del servicio. En los niños los tiempos son otros.
+## Preparar la piel en la sala
+- **Baño o ducha con jabón** el día anterior o el mismo día. Si no puede solo, baño en cama. Ropa y sábanas limpias.
+- **El vello no se saca de rutina.** Si molesta, con máquina de cortar y el mismo día. La afeitadora deja cortes chiquitos por donde entran gérmenes. Las cejas no se tocan.
+- Mirar bien la zona: heridas, granitos, hongos, piel roja o caliente. **Avisar antes de que baje:** puede cambiar la cirugía.
+- Ombligo y pliegues limpios. Sin crema, talco, perfume ni maquillaje.
+- Preguntar por alergia al yodo, a la clorhexidina, a la cinta y al látex.
+- No borrar la marca del sitio.
+En el quirófano se pinta con antiséptico. Si tiene alcohol, tiene que **secarse solo** antes de cortar: puede prenderse fuego.
 ## Durante: tres pausas de la OMS
 1. **Entrada**, antes de la anestesia. 2. **Pausa**, antes de cortar. 3. **Salida**, antes de irse: recuento de gasas e instrumental.
 ## Después
@@ -76,6 +84,18 @@ Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, or
 - Lo cubrís con algodón seco
 - Le das agua y lo sentás a 90 grados
 ! La humedad evita que se seque; reintroducirlo es del cirujano.
+? La zona a operar tiene mucho vello y molesta. ¿Cómo se saca?
++ Con máquina de cortar, el mismo día
+- Con afeitadora, la noche anterior
+- Con afeitadora y agua caliente, al ingresar
+- Con cera, dos días antes
+! La afeitadora lastima la piel y aumenta el riesgo de infección.
+? Al bañarlo antes de la cirugía ves un forúnculo cerca de la zona a operar. ¿Qué hacés?
++ Avisás antes de que baje al quirófano
+- Lo tapás con una gasa y no decís nada
+- Lo apretás para que drene
+- Lo anotás para el control del alta
+! Una infección cercana puede hacer postergar la cirugía.
 ? ¿Qué ayuda más a prevenir la atelectasia?
 + Respirar profundo y movilizarse temprano
 - Reposo absoluto durante una semana
@@ -415,6 +435,68 @@ Manos limpias y técnica aséptica, sin tocar la herida. Hasta las 48 horas se l
 - Alcohol puro
 - Crema con antibiótico de rutina
 ! Es lo recomendado durante las primeras 48 horas.
+
+# estudios | Estudios diagnósticos: preparar y cuidar
+@ fuller20, medtc, medrm, medcolono, medendoscopia, medlumbar, medcateterismo, medbronco
+~ Las horas de ayuno cambian según el estudio y el lugar: seguí la indicación. Se compararon la preparación y los riesgos. Los controles de enfermería y cuándo avisar son en parte contenido general.
+Enfermería prepara a la persona, la acompaña y detecta temprano las complicaciones. Un estudio mal preparado muchas veces se suspende o hay que repetirlo.
+## Antes de cualquier estudio
+- Identidad, estudio pedido y consentimiento, si es invasivo.
+- **Alergias**, sobre todo una reacción anterior a un contraste.
+- Posible embarazo, si hay rayos X.
+- Anticoagulantes, aspirina, metformina e insulina: preguntar qué se hace con cada uno. No suspender por cuenta propia.
+- Enfermedad del riñón, si lleva contraste.
+- Ayuno indicado, vía permeable y signos vitales de base.
+## Imágenes
+| Estudio | Preparar | Después |
+| Radiografía | Sacar metales de la zona | Sin cuidados especiales |
+| Ecografía | Ayuno o vejiga llena, según la zona | Sin cuidados especiales |
+| Tomografía | Sacar joyas; preguntar por contraste, riñón y metformina | Vigilar reacción y zona de la vía |
+| Resonancia | **Nada de metal.** Preguntar por marcapasos, clips e implantes | Vigilar si hubo sedación o contraste |
+> **Resonancia:** el imán está siempre encendido. Un tubo de oxígeno, una tijera o una silla de ruedas común pueden salir volando. Ante un marcapasos o un implante, frenar y avisar antes de entrar.
+> **Reacción al contraste:** ronchas, picazón, hinchazón de cara, falta de aire o presión baja. Parar, pedir ayuda y no dejar sola a la persona.
+## Estudios invasivos
+| Estudio | Preparar | Vigilar después |
+| Endoscopia alta | Ayuno; sacar la prótesis dental | **Nada por boca hasta que trague bien** |
+| Colonoscopia | Dieta y laxante indicados; la materia fecal debe salir clara | Dolor, sangrado, efecto de la sedación |
+| Broncoscopia | Ayuno; sacar la prótesis dental | Nada por boca hasta que vuelva la tos; saturación |
+| Punción lumbar | De costado, hecho un ovillo, o sentado inclinado; quieto | Dolor de cabeza, fiebre, piernas |
+| Cateterismo | Ayuno, alergias, marcar los pulsos | Sangrado, pulso y color del miembro; reposo indicado |
+## Cuándo avisar enseguida
+- Falta de aire, saturación baja o mucha somnolencia.
+- Dolor de abdomen fuerte, abdomen duro o sangrado, después de una endoscopia.
+- Pierna o brazo frío, pálido o sin pulso, después de un cateterismo. Si sangra el sitio: comprimir y pedir ayuda.
+- Fiebre, vómitos, confusión o debilidad en las piernas, después de una punción lumbar.
+? Terminó una endoscopia con anestesia en la garganta y pide agua. ¿Qué hacés?
++ Esperás a que vuelva el reflejo y trague bien
+- Le das un vaso chico, porque está despierto
+- Le das hielo para que se le pase
+- Le das agua con un sorbete, sentado
+! Con la garganta dormida, el agua puede ir al pulmón.
+? Antes de una resonancia te cuenta que tiene marcapasos. ¿Qué hacés?
++ Frenás y avisás antes de que entre
+- Lo tapás con una manta y entra
+- Lo anotás para después del estudio
+- Le pedís que no respire hondo
+! El imán puede alterar el aparato. El equipo confirma si es compatible.
+? A los minutos del contraste aparecen ronchas y le cuesta respirar. ¿Qué pensás?
++ Reacción alérgica grave: pedir ayuda
+- Nervios por estar en un lugar cerrado
+- Calor normal por el contraste
+- Hambre por el ayuno
+! El calor pasajero es común; la falta de aire no.
+? Después de un cateterismo por la ingle, el pie está frío y sin pulso. ¿Qué hacés?
++ Avisás enseguida
+- Lo abrigás y volvés en una hora
+- Lo hacés caminar para que circule
+- Le ponés una bolsa de agua caliente
+! Puede haberse tapado la arteria.
+? Toma un anticoagulante y mañana tiene una colonoscopia. ¿Qué corresponde?
++ Consultar qué indicó el médico
+- Decirle que lo suspenda hoy
+- Decirle que tome el doble después
+- No mencionarlo, porque es de rutina
+! Suspenderlo sin indicación puede provocar un coágulo; seguirlo puede hacer sangrar.
 
 # tiroides | Tiroides, paratiroides y suprarrenal
 @ ostiroides, ossuprarrenal, levotiroxina
