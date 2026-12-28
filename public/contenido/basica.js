@@ -745,8 +745,8 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! Tiene una concentración parecida a la del plasma.
 
 # sondas | Sondas, drenajes y ostomías
-@ cauti
-~ La parte de sonda vesical está cotejada con la guía del CDC; el resto, no.
+@ cauti, osostomia, msdsonda, sondaire
+~ Se compararon la sonda vesical, el color del estoma, cuándo vaciar la bolsa y la radiografía de la sonda nasogástrica. Sobre soplar aire las fuentes difieren: una revisión lo desaconseja y el Manual MSD todavía lo usa como ayuda. El resto es contenido general.
 ## Sonda vesical
 - Se coloca con técnica **estéril** y solo si hace falta. El mejor cuidado es retirarla pronto.
 - Mantener el circuito **cerrado**; bolsa siempre por debajo de la vejiga y sin tocar el piso.
@@ -829,8 +829,8 @@ Sentado. Con aerosol y aerocámara: agitar, un disparo por vez, respirar lento y
 ! El resto de corticoide en la boca favorece los hongos.
 
 # eliminacion | Eliminación y balance de líquidos
-@ osorina, melena, favaloro
-~ Los límites de oliguria, anuria y poliuria cambian según el libro. Los centímetros del enema no se compararon.
+@ osorina, melena, favaloro, enemaub
+~ Los límites de oliguria, anuria y poliuria cambian según el libro.
 ## Orina
 Diuresis esperable en el adulto: alrededor de 0,5 a 1 ml/kg por hora.
 | Término | Qué es |

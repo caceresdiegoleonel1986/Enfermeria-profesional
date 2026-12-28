@@ -19,7 +19,7 @@
 - Ampicilina, diclofenac, nitroglicerina y dipirona endovenosa.
 - Guía bonaerense de hipertensión en el embarazo, más nueva que la nacional.
 - Pautas del desarrollo, con el instrumento del Ministerio de Salud.
-- Cortes de Silverman-Andersen. Los nombres de los grupos bajos de Apgar se sacaron porque no se encontró fuente.
+- Cortes de Silverman-Andersen. Los rangos de Apgar ya se compararon con el Manual MSD.
 - Preguntas en las que la correcta se delataba por larga: de 108 a ninguna. La prueba de contenido lo controla.
 
 ## Límites conocidos

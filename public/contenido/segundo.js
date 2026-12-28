@@ -465,8 +465,8 @@ En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar durac
 ! Puede causar una hemorragia interna grave.
 
 # parto | Parto y parto respetado
-@ ley25929
-~ Lo cotejado son los derechos; los tiempos del parto varían según la guía.
+@ ley25929, cordonfasgo
+~ Se compararon los derechos y las maniobras del prolapso de cordón; los tiempos del parto varían según la guía.
 ## Períodos
 1. **Dilatación:** hasta 10 cm. Fase activa desde los 5 cm según la OMS. 2. **Expulsivo:** hasta que nace. 3. **Alumbramiento:** sale la placenta, en general antes de 30 minutos. 4. **Primeras dos horas:** máximo riesgo de sangrado.
 El **partograma** registra dilatación, descenso, contracciones y latidos fetales.
@@ -539,10 +539,10 @@ Tristeza leve los primeros días es común. Si dura **más de dos semanas** o ha
 ! Pasadas las dos semanas ya no es una tristeza pasajera.
 
 # recien | Recién nacido
-@ vac2026, rnnqn, rnoms, apgar
-~ La profilaxis ocular, la luminoterapia y la habitación compartida son contenido general. Los valores de referencia cambian un poco según la guía.
+@ vac2026, rnnqn, rnoms, apgar, apgarmsd, medluz
+~ La profilaxis ocular y la habitación compartida son contenido general. Los valores de referencia cambian un poco según la guía.
 ## Apgar, al minuto y a los 5 minutos
-**A**specto (color), **P**ulso, **G**esto (irritabilidad), **A**ctividad (tono) y **R**espiración: 0 a 2 cada uno. De 7 a 10, bien. La reanimación **no espera** al Apgar.
+**A**specto (color), **P**ulso, **G**esto (irritabilidad), **A**ctividad (tono) y **R**espiración: 0 a 2 cada uno. De 7 a 10, normal; de 4 a 6, intermedio; de 0 a 3, bajo. La reanimación **no espera** al Apgar.
 ## Valores
 | Peso | 2.500–4.000 g |
 | Talla | 48–52 cm |
@@ -682,8 +682,8 @@ En el piso, de costado, nada en la boca, aflojar la ropa, medir el tiempo. Si du
 ! Lo duplica a los 5 o 6 meses.
 
 # operado | El niño que se opera
-@ fuller34, anestesia, preescolar, diacirugia, sapamigdalas, medamigdalas, healthychildren
-~ Se compararon el ayuno, la preparación y el posoperatorio de amígdalas. El manejo del frío sale del Fuller. No figuran dosis. Tragar seguido como señal de sangrado es contenido general.
+@ fuller34, anestesia, preescolar, diacirugia, sapamigdalas, medamigdalas, healthychildren, rchamigdalas
+~ Se compararon el ayuno, la preparación y el posoperatorio de amígdalas. El manejo del frío sale del Fuller. No figuran dosis. Tragar seguido como señal de sangrado sale de un hospital pediátrico de Australia.
 Un niño no es un adulto chico: se enfría antes, se deshidrata antes y le baja el oxígeno más rápido. Además, se opera la familia entera.
 ## Antes: explicar según la edad
 | Edad | Qué ayuda |

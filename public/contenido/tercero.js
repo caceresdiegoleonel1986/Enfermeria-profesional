@@ -41,8 +41,8 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 ! Orientar y movilizar temprano también previene.
 
 # preoperatorio | Cuidados perioperatorios
-@ omscirugia, ayuno, anestesia, nicesitio, fuller11, osevisceracion, bueheridas
-~ Se compararon el ayuno, el antibiótico, las tres pausas, el baño y el vello. Qué mirar en la piel, no usar cremas y por qué alergias preguntar son contenido general. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
+@ omscirugia, ayuno, anestesia, nicesitio, fuller11, osevisceracion, bueheridas, medpreop
+~ Se compararon el ayuno, el antibiótico, las tres pausas, el baño y el vello. No usar cremas sale de MedlinePlus. Qué mirar en la piel y por qué alergias preguntar son contenido general. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
 **Pre** (hasta el quirófano), **intra** y **pos**operatorio.
 ## Antes
 Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes).
@@ -379,7 +379,7 @@ Suma de 0 a 2 puntos en cinco aspectos: **movimiento, respiración, circulación
 ! El pase es importante, pero el paso del aire va primero.
 
 # heridaquir | Herida quirúrgica, suturas y drenajes
-@ fuller17, nicesitio, osdrenajes, meddrenaje, medsuturas
+@ fuller17, nicesitio, osdrenajes, meddrenaje, medsuturas, mskdrenaje
 ~ Los porcentajes de infección del libro no figuran porque son antiguos. Las fechas para retirar puntos las indica cirugía.
 Una herida quirúrgica limpia y suturada cierra por primera intención. El trabajo es protegerla y descubrir temprano si algo va mal.
 ## Clasificación
@@ -1169,8 +1169,8 @@ Se dice «persona con esquizofrenia», no «esquizofrénico».
 ! Es un recurso terapéutico restrictivo.
 
 # relacion | Relación terapéutica y comunicación
-@ osteorias, osrelacion
-~ La desescalada y los ejemplos de respuesta son contenido general.
+@ osteorias, osrelacion, agitmza, desescalada
+~ Los ejemplos de respuesta son contenido general.
 Se diferencia de una amistad: tiene un objetivo, un tiempo y límites, y está centrada en la persona.
 **Fases (Peplau):** orientación, identificación, aprovechamiento y resolución.
 | Ayuda | Traba |
@@ -1247,15 +1247,16 @@ Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
 ! Gasta mucha energía y se distrae con facilidad.
 
 # suicidio | Riesgo suicida
-@ linea0800, omssuicidio, ossuicidio
-~ Las señales de aviso y las frases son contenido general. Seguí el protocolo de la institución.
+@ linea0800, omssuicidio, ossuicidio, suicidio3976, medsuicidio
+~ Las frases de ejemplo son contenido general. La guía nacional nombra la amenaza de suicidio entre los motivos para revelar un secreto, en la parte sobre adolescentes. Seguí el protocolo de la institución.
 **Preguntar directamente no da la idea**: alivia y permite ayudar. «A veces, cuando alguien sufre tanto, piensa en morir. ¿Te está pasando?».
 ## Qué valorar
 Idea, plan, medio disponible, intentos previos (el factor más importante), consumo, pérdidas recientes, soledad. También lo que protege: vínculos, proyectos, tratamiento.
 > Señales: despedirse, regalar cosas queridas, calma repentina tras una depresión grave.
 ## Qué hacer
 - No dejarla sola. Retirar medios (medicamentos, cordones, cortantes).
-- Escuchar sin juzgar, **no prometer secreto**, avisar al equipo y registrar.
+- Escuchar sin juzgar, avisar al equipo y registrar.
+- **Confidencialidad:** se cuida, pero no se promete silencio. Decirle que, si su vida corre peligro, lo vas a hablar con el equipo.
 - Observación según indicación y pase de guardia claro.
 - Cuando mejora un antidepresivo puede volver la energía antes que el ánimo: vigilar.
 En la Argentina, el **0800-999-0091** es la línea nacional de urgencias de salud mental: gratuita y las 24 horas. No reemplaza a una guardia. Ante peligro inmediato: 107 o 911.
@@ -1456,8 +1457,8 @@ FODA: fortalezas y debilidades (de adentro), oportunidades y amenazas (de afuera
 ! Eficacia es solo lograr el objetivo.
 
 # liderazgo | Liderazgo, equipo y conflicto
-@ oslider, osdelegar
-~ El manejo de conflictos es contenido general. Lo que se puede delegar lo fija la ley de cada provincia.
+@ oslider, osdelegar, dec2497
+~ El manejo de conflictos es contenido general. El decreto nacional permite asignar tareas según la preparación del personal; que no se delega la valoración sale de fuentes de Estados Unidos. Cada provincia tiene su ley.
 | Estilo | Rasgo | Útil |
 | Autoritario | Decide solo | Emergencias |
 | Democrático | Decide con el equipo | Trabajo diario |

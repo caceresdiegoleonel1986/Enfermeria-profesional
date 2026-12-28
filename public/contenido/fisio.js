@@ -1,7 +1,7 @@
 materia('morfo', 'Morfofisiología', 1, `
 # hemostasia | Cómo se frena una hemorragia
-@ tohemostasia
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ tohemostasia, medwarfarina
+~ Los datos del cuerpo salen del libro. Qué vigilar con anticoagulantes sale de MedlinePlus.
 La **hemostasia** es la serie de pasos que detiene un sangrado. No es lo mismo que homeostasis, el equilibrio del medio interno.
 ## Tres mecanismos
 - **Vasoespasmo:** el vaso lesionado se contrae.
@@ -89,12 +89,12 @@ Aparece si sale más líquido del capilar del que vuelve: más presión en el ca
 ! Además estimula la aldosterona, que retiene sodio y agua.
 
 # liquidos | Agua y electrolitos
-@ toliquidos
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ toliquidos, medsodio
+~ El rango del sodio sale de MedlinePlus: el libro usa 136–148, y cada laboratorio informa el suyo. Lo demás sale del libro. Los cuidados son contenido general de enfermería.
 El agua es entre el 55 y el 60 % del peso de un adulto delgado y cerca del 75 % en el recién nacido. Dos tercios están **dentro** de las células y un tercio, afuera: entre las células y en el plasma.
 Un adulto gana y pierde unos **2.500 ml por día**. La pérdida se ajusta con la orina; la ganancia, con la sed.
-| Ion | Rango del libro | Para qué | Si se altera |
-| Sodio | 136–148 mEq/l | Reparte el agua | Bajo: confusión, convulsiones, coma |
+| Ion | Rango | Para qué | Si se altera |
+| Sodio | 135–145 mEq/l | Reparte el agua | Bajo: confusión, convulsiones, coma |
 | Potasio | 3,5–5 mEq/l | Nervios, músculo y corazón | Alto: fibrilación ventricular. Bajo: debilidad y onda T aplanada |
 | Bicarbonato | 22–26 mEq/l | Regula la acidez | Bajo: acidosis metabólica |
 | Calcio libre | 4,5–5,5 mEq/l | Huesos, coagulación, músculo | Bajo: calambres y tetania |
@@ -131,8 +131,8 @@ Si se pierde agua y sal por vómitos, diarrea o sudor y se repone solo agua, el 
 ! La produce la corteza suprarrenal.
 
 # oxigeno | Cómo viaja el oxígeno
-@ tooxigeno, monoxido
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ tooxigeno, monoxido, coargentina, coguia
+~ Los datos del cuerpo salen del libro. Qué hacer ante el monóxido sale del Ministerio de Salud.
 El oxígeno pasa del alvéolo a la sangre y de la sangre a los tejidos porque va de donde hay más a donde hay menos.
 - **Oxígeno:** el 98,5 % viaja unido a la **hemoglobina** y el resto, disuelto en el plasma.
 - **Dióxido de carbono:** el 70 % viaja como bicarbonato, el 23 % unido a la hemoglobina y el 7 % disuelto.
@@ -148,7 +148,7 @@ Volumen por minuto = frecuencia × volumen de cada respiración: 12 × 500 ml = 
 | Histotóxica | La célula no puede usarlo | Cianuro |
 ## Monóxido de carbono
 No tiene color ni olor. Se une a la hemoglobina unas 200 veces más fuerte que el oxígeno.
-> El saturómetro común puede marcar normal en una intoxicación por monóxido. Ante la sospecha: sacar a la persona del lugar, dar oxígeno según indicación y pedir ayuda.
+> El saturómetro común puede marcar normal en una intoxicación por monóxido. Ante la sospecha: abrir puertas y ventanas, sacar a la persona al aire fresco, pedir ayuda y dar oxígeno según indicación. Tiene que ir al hospital aunque se recupere.
 ? ¿Cómo viaja casi todo el oxígeno en la sangre?
 + Unido a la hemoglobina
 - Disuelto en el plasma
@@ -175,8 +175,8 @@ No tiene color ni olor. Se une a la hemoglobina unas 200 veces más fuerte que e
 ! En cada respiración se pierden unos 150 ml en el espacio muerto.
 
 # sentidos | Vista y oído
-@ tosentidos
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ tosentidos, medoir
+~ Los datos del cuerpo salen del libro. Cómo hablarle a quien oye poco sale de MedlinePlus. Revisar audífonos y anteojos es contenido general.
 ## El ojo
 La luz atraviesa la **córnea**, la pupila y el **cristalino**, y llega a la **retina**. El nervio óptico lleva la señal al encéfalo.
 - **Iris:** regula cuánta luz entra.
@@ -220,8 +220,8 @@ La sordera por ruido empieza por los sonidos agudos. La **presbiacusia** es la p
 ! Por ahí puede llegar una infección al oído.
 
 # reflejos | Médula, reflejos y pares craneales
-@ toreflejos
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ toreflejos, medpupilas
+~ Los datos del cuerpo salen del libro. El aviso por pupilas distintas se comparó con MedlinePlus.
 La médula espinal lleva mensajes entre el cuerpo y el encéfalo y resuelve los **reflejos**. Termina cerca de la segunda vértebra lumbar: por eso la punción lumbar se hace más abajo, donde ya no hay médula.
 ## Arco reflejo
 Receptor → neurona sensitiva → centro integrador → neurona motora → efector (músculo o glándula).
@@ -310,8 +310,8 @@ Consolida lento porque el calcio se deposita de a poco y porque puede haberse co
 ! Se forma por exceso de tejido cicatrizal.
 
 # edad | Qué cambia con la edad en cada sistema
-@ toedad
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ toedad, meddelirio
+~ Los datos del cuerpo salen del libro. La confusión repentina se comparó con MedlinePlus. Los demás cuidados son contenido general.
 Envejecer no es una enfermedad, pero deja menos reserva. Conocer los cambios esperables ayuda a cuidar y a no confundirlos con un problema nuevo.
 | Sistema | Qué cambia | Qué cuidar |
 | Piel | Menos colágeno, más seca y frágil | Hidratar, no arrastrar, mirar los apoyos |
@@ -353,8 +353,8 @@ La **sed disminuye** con la edad: aumenta el riesgo de deshidratación.
 
 materia('morfo', 'Morfofisiología', 1, `
 # defensas | Sistema linfático y defensas
-@ todefensas
-~ Los datos del cuerpo salen del libro. Los cuidados son contenido general de enfermería.
+@ todefensas, medganglios, mskbrazo
+~ Los datos del cuerpo salen del libro. Cuándo consultar por un ganglio sale de MedlinePlus. Sobre qué brazo usar hay normas distintas: seguí la de la institución.
 El líquido que queda entre las células entra en los vasos linfáticos y pasa a llamarse **linfa**. Vuelve a la sangre por venas cercanas a la base del cuello.
 ## Para qué sirve el sistema linfático
 - **Drena** el exceso de líquido de los tejidos.
@@ -400,8 +400,8 @@ La segunda vez que aparece el mismo germen, la respuesta es más rápida e inten
 ! Son la base de la respuesta a las vacunas.
 
 # grupos | Grupos sanguíneos y compatibilidad
-@ togrupos
-~ Los datos salen del libro. Las pruebas y los controles antes de transfundir dependen de la norma de cada servicio y están en la clase de transfusión.
+@ togrupos, medgrupos
+~ Los datos salen del libro y la compatibilidad se comparó con MedlinePlus. Las pruebas y los controles antes de transfundir dependen de la norma de cada servicio y están en la clase de transfusión.
 En la superficie de los glóbulos rojos hay **antígenos**. El plasma tiene **anticuerpos** contra los antígenos A y B que la persona no tiene.
 | Grupo | Antígenos | Anticuerpos en el plasma | Glóbulos rojos que puede recibir |
 | A | A | Anti-B | A y O |
@@ -441,8 +441,8 @@ Si la madre es Rh negativo y el feto es positivo, ella puede formar anticuerpos,
 ! Evita que forme anticuerpos contra un feto Rh positivo.
 
 # dolores | Dolor referido: duele en otro lado
-@ todolor
-~ Las zonas salen del libro. Los cuidados son contenido general de enfermería.
+@ todolor, infarto
+~ Las zonas salen del libro. Los signos de infarto se compararon con MedlinePlus. Los demás cuidados son contenido general.
 El **dolor referido** se siente en la piel, lejos del órgano que lo causa. Pasa porque ese órgano y esa zona de piel llegan al mismo segmento de la médula.
 ## Tipos de dolor
 - **Rápido:** punzante y bien localizado, como un pinchazo.
@@ -484,8 +484,8 @@ Dónde duele, hacia dónde va, cuándo empezó, cómo es, cuánto duele, qué lo
 ! Los órganos duelen al estirarse o cuando les falta sangre.
 
 # abdomen | Regiones del abdomen
-@ toregiones
-~ Los datos salen del libro. Los cuidados son contenido general de enfermería.
+@ toregiones, msdabdomen
+~ Las regiones salen del libro. El orden para valorar y los signos de alarma se compararon con el Manual MSD.
 Decir «le duele la panza» no alcanza. Dividir el abdomen permite registrar dónde está un dolor, un bulto o una herida, y que todos entiendan lo mismo.
 ## Cuatro cuadrantes
 Una línea vertical y otra horizontal se cruzan en el ombligo. Es la forma más usada en la clínica.
@@ -528,8 +528,8 @@ Primero mirar, después escuchar y recién entonces palpar: tocar antes puede ca
 ! Palpar primero puede modificar los ruidos del intestino.
 
 # reproductor | Aparato reproductor y ciclo menstrual
-@ toreproductor
-~ Los datos salen del libro. Para el embarazo cuenta desde 2 días antes de ovular; otras fuentes cuentan hasta 5. La consulta ante cambios es contenido general.
+@ toreproductor, medtesticulo, medmama, medrx
+~ Los datos salen del libro. Para el embarazo cuenta desde 2 días antes de ovular; otras fuentes cuentan hasta 5. La consulta por bultos y avisar un embarazo antes de una radiografía salen de MedlinePlus.
 ## Ovarios y útero
 Los **ovarios** producen ovocitos, estrógenos y progesterona. La fecundación suele ocurrir en la **trompa** y el embarazo se desarrolla en el **útero**.
 | Fase, en un ciclo de 28 días | Qué pasa |
@@ -570,8 +570,8 @@ La **próstata** rodea la uretra. Si crece, aparecen chorro débil, goteo, urgen
 ! Rodea la uretra y puede apretarla.
 
 # sinapsis | Cómo una orden llega al músculo
-@ tosinapsis
-~ Los datos salen del libro. Los cuidados son contenido general de enfermería.
+@ tosinapsis, msdrelajantes
+~ Los datos salen del libro. Que el relajante no reemplaza a la sedación sale del Manual MSD. Los demás cuidados son contenido general.
 La **neurona** lleva señales eléctricas. Entre una neurona y la siguiente hay un espacio mínimo, la **sinapsis**, que se cruza con mensajeros químicos: los **neurotransmisores**.
 ## La orden paso a paso
 1. El impulso llega al final de la neurona motora y entra calcio. 2. Se libera **acetilcolina**. 3. La acetilcolina se une a sus receptores en el músculo. 4. Dentro del músculo sale calcio de su depósito. 5. La **actina** y la **miosina** se deslizan y el músculo se acorta.
