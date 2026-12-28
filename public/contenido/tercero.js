@@ -485,19 +485,23 @@ Cuello de útero (test de VPH o Papanicolaou), mama (mamografía desde los 50 y 
 ! Por esa aguja puede aspirarse el resto y seguir el protocolo.
 
 # transfusion | Transfusión de sangre
-~ Tiempos según norma institucional.
+@ res536, transfenf
+~ La norma nacional no fija los 15 ni los 30 minutos: salen de una guía hospitalaria de enfermería de España. El doble control entre dos personas y el equipo nuevo ante una reacción dependen de cada institución.
 ## Antes
-Indicación, consentimiento, grupo y factor, compatibilidad. **Dos personas** verifican identidad y unidad al lado de la cama. Signos vitales basales.
+Indicación, consentimiento, grupo y factor, compatibilidad. Comparar nombre, apellido y número de identificación con la etiqueta de la bolsa **delante de la persona**; muchas instituciones piden que lo hagan dos. Mirar vencimiento, coágulos, color y que la bolsa esté sana. Signos vitales basales. Si ya tiene fiebre, consultar antes de empezar.
 ## Durante
-- Vía 18–20 G, equipo con filtro, **solo** con solución fisiológica. Nunca con dextrosa ni medicamentos.
-- Lento los primeros **15 minutos**, sin dejar sola a la persona.
-- Glóbulos rojos: empezar antes de los 30 minutos de retirados y terminar en **no más de 4 horas**.
+- Vía 18–20 G en adultos, equipo con filtro. Por esa vía, **solo** cloruro de sodio al 0,9 % (la norma también admite albúmina al 5 %). Nunca dextrosa, Ringer ni medicamentos.
+- Lento los primeros **15 minutos**, sin dejar sola a la persona. Después, controlar signos vitales y ajustar la velocidad.
+- Glóbulos rojos: empezar antes de los 30 minutos de recibidos y terminar en **no más de 4 horas** desde el inicio.
+- La bolsa no se calienta con agua ni microondas: si hace falta, con un calentador habilitado.
+## Después
+Signos vitales al terminar y observación, al menos 30 minutos. Registrar número de unidad, hora de inicio y fin, volumen, quién transfundió y cualquier reacción.
 | Reacción | Signos |
 | Hemolítica aguda | Fiebre, dolor lumbar, orina roja, shock |
 | Alérgica | Ronchas, picazón; anafilaxia |
 | Febril | Fiebre, escalofríos |
 | Sobrecarga | Disnea, presión alta |
-> Ante cualquier reacción: **parar**, mantener la vía con solución fisiológica en un equipo nuevo, valorar, avisar, verificar identidad y guardar la bolsa para hemoterapia.
+> Ante cualquier reacción: **parar**, mantener la vía con solución fisiológica en un equipo nuevo, valorar, avisar, verificar identidad y mandar a hemoterapia la bolsa con las soluciones que se pasaron. Hemoterapia toma muestras nuevas.
 ? A los 10 minutos de empezar tiene escalofríos y dolor lumbar. ¿Qué hacés primero?
 + Parar la transfusión
 - Bajar la velocidad
@@ -509,7 +513,7 @@ Indicación, consentimiento, grupo y factor, compatibilidad. **Dos personas** ve
 - Dextrosa 5 %
 - Ringer lactato con calcio
 - Cualquiera, si se pasa rápido
-! La dextrosa rompe los glóbulos rojos y el calcio puede coagular.
+! Es la que admite la norma argentina, junto con la albúmina al 5 %. La dextrosa rompe los glóbulos rojos y el calcio puede coagular la sangre.
 ? ¿Cuál es el tiempo máximo habitual para pasar una unidad de glóbulos rojos?
 + 4 horas
 - 1 hora
@@ -517,11 +521,11 @@ Indicación, consentimiento, grupo y factor, compatibilidad. **Dos personas** ve
 - 12 horas
 ! Después crece el riesgo de contaminación.
 ? ¿Dónde se hace la última verificación de identidad?
-+ Al lado de la persona, entre dos
++ Al lado de la persona, antes de conectar
 - En el banco de sangre
 - En el office de enfermería
 - En la puerta de la sala
-! Los errores de identificación son la causa más grave y evitable.
+! Una transfusión con grupo ABO incompatible casi siempre viene de un error humano, y se puede evitar.
 `);
 
 materia('urgencias', 'Urgencias y primeros auxilios', 3, `
@@ -572,17 +576,19 @@ Un tercio de la profundidad del tórax (unos 5 cm en niños y 4 cm en lactantes)
 ! Es mejor que no hacer nada, y más simple.
 
 # auxilios | Primeros auxilios
-~ Contenido general; hacer un curso práctico certificado.
+@ erc2025, medline, msdquem
+~ La convulsión, las compresiones en el tórax en embarazadas, los porcentajes de la regla de los nueves y la conducta PAS son contenido general. El tiempo de agua en una quemadura cambia según la fuente. Hacé un curso práctico certificado.
 Conducta **PAS**: Proteger, Avisar, Socorrer.
 | Situación | Hacer | No hacer |
 | Atragantamiento que tose | Animar a toser | Golpear si tose bien |
-| No puede toser | 5 golpes en la espalda y 5 compresiones abdominales | Barrer con el dedo a ciegas |
-| Hemorragia | Presión directa; torniquete en un miembro si no cede | Aflojar el torniquete |
+| No puede toser | Hasta 5 golpes en la espalda; si no alcanza, hasta 5 compresiones abdominales, y alternar | Barrer con el dedo a ciegas |
+| Hemorragia | Presión directa; si no cede y es en un miembro, torniquete con la **hora anotada** | Aflojar el torniquete |
 | Quemadura | Agua fresca 20 minutos, cubrir limpio | Hielo, pasta dental, romper ampollas |
 | Convulsión | Proteger la cabeza, de costado, tomar el tiempo | Sujetar, poner algo en la boca |
-| Desmayo | Acostar | Sentar enseguida |
-| Hemorragia nasal | Cabeza hacia adelante y apretar 10 minutos | Cabeza hacia atrás |
-En embarazadas y menores de 1 año, las compresiones son en el **tórax**, no en el abdomen.
+| Desmayo | Acostar y levantar los pies | Sentar enseguida |
+| Hemorragia nasal | Sentar, cabeza hacia adelante y apretar 10 minutos seguidos | Cabeza hacia atrás |
+En embarazadas y menores de 1 año, las compresiones son en el **tórax**, no en el abdomen. Si pierde la conciencia, empezar RCP. A quien recibió compresiones lo tiene que revisar un profesional, aunque haya mejorado.
+Sangrado de nariz: a la guardia si no para en 20 minutos, si fue por un golpe en la cabeza o si toma anticoagulantes.
 Convulsión: llamar si dura más de 5 minutos, se repite, es la primera o hay embarazo o golpe.
 ## Quemaduras
 Primer grado: roja. Segundo: ampollas y dolor. Tercero: blanca o negra, sin dolor. **Regla de los nueve** en adultos: cabeza 9 %, cada brazo 9 %, cada pierna 18 %, tronco adelante 18 % y atrás 18 %, genitales 1 %.
@@ -652,7 +658,8 @@ Infección con respuesta que daña los órganos.
 ! Lo ideal es antes de la primera dosis.
 
 # triage | Triage y trauma
-~ Los tiempos por color corresponden al sistema de Mánchester; cada guardia usa el suyo.
+@ triaje, start
+~ Los tiempos son los del sistema de Mánchester, leídos en un manual de Venezuela basado en él; otras publicaciones dan tiempos distintos y cada guardia usa el suyo. El ABCDE es contenido general.
 | Color | Prioridad | Tiempo orientativo |
 | Rojo | Inmediata | 0 min |
 | Naranja | Muy urgente | 10 min |
@@ -663,7 +670,7 @@ Infección con respuesta que daña los órganos.
 **A** vía aérea con control cervical, **B** respiración, **C** circulación y hemorragias, **D** déficit neurológico, **E** exposición y abrigo. En hemorragia masiva, primero se frena el sangrado (**X**ABCDE).
 No se pasa a la letra siguiente sin resolver la anterior.
 ## Muchas víctimas (START)
-Camina: verde. No respira tras abrir la vía aérea: negro. Respira más de 30 veces, sin pulso radial o no obedece: rojo. El resto: amarillo.
+Camina: verde. No respira: abrir la vía aérea; si vuelve a respirar, rojo, y si no, negro. Respira más de 30 veces por minuto, no tiene pulso radial o no obedece: rojo. El resto: amarillo. Está pensado para adultos.
 Se movilizan en bloque la cabeza, el cuello y el tronco.
 ? En trauma, ¿qué significa la C?
 + Circulación y control de hemorragias

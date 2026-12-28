@@ -1,5 +1,7 @@
 materia('farmaco', 'Farmacología y toxicología', 2, `
 # basico | Qué le pasa al medicamento en el cuerpo
+@ osfarma
+~ El cálculo del índice terapéutico, la dosis de carga y la clasificación de efectos son contenido general.
 ## Farmacocinética: lo que el cuerpo le hace al medicamento
 **A**bsorción, **D**istribución, **M**etabolismo (sobre todo en el hígado) y **E**xcreción (sobre todo por el riñón).
 - **Biodisponibilidad:** la parte que llega a la sangre. Por vena es 100 %.
@@ -44,22 +46,24 @@ Adverso (daño no buscado con dosis normal), tóxico (exceso), alérgico (inmuni
 ! La naloxona, por ejemplo, bloquea los receptores de opioides.
 
 # antibioticos | Antibióticos
+@ cima, erc2025
+~ Se cotejó un medicamento por familia, no todos. La gripe y el uso correcto son contenido general.
 Tratan **bacterias**, no virus. **Bactericida** mata; **bacteriostático** frena.
 | Familia | Ejemplos | A vigilar |
 | Penicilinas | Amoxicilina, ampicilina | Alergia, diarrea |
 | Cefalosporinas | Cefalexina, ceftriaxona | Alergia cruzada posible con penicilina |
 | Carbapenemes | Meropenem | Convulsiones |
 | Aminoglucósidos | Gentamicina, amikacina | Daño de oído y riñón |
-| Glucopéptidos | Vancomicina | Pasar lento (al menos 60 min): enrojecimiento |
+| Glucopéptidos | Vancomicina | Pasar lento: al menos 60 min y no más de 10 mg por minuto. Rápida: enrojecimiento |
 | Macrólidos | Azitromicina, claritromicina | Molestias digestivas, arritmia |
 | Tetraciclinas | Doxiciclina | Fotosensibilidad, manchas en dientes |
-| Quinolonas | Ciprofloxacina | Tendinitis, arritmia |
+| Quinolonas | Ciprofloxacina | Tendinitis y rotura de tendón, arritmia |
 | Lincosamidas | Clindamicina | Colitis por *C. difficile* |
-| Nitroimidazoles | Metronidazol | No mezclar con alcohol, gusto metálico |
+| Nitroimidazoles | Metronidazol | Sin alcohol durante el tratamiento y hasta 48 h después, gusto metálico |
 ## Cuidados
 Preguntar por alergias siempre, tomar cultivos antes si se puede, respetar horarios y completar el tratamiento indicado.
 > La ceftriaxona no se mezcla con soluciones con calcio en la misma vía, y está contraindicada junto con calcio endovenoso en recién nacidos.
-> **Anafilaxia:** ronchas, falta de aire, silbidos, presión baja. Cortar el medicamento, pedir ayuda, adrenalina **intramuscular** en el muslo, acostar con piernas elevadas si tolera, oxígeno.
+> **Anafilaxia:** ronchas, falta de aire, silbidos, presión baja. Cortar el medicamento, pedir ayuda, adrenalina **intramuscular** en la cara externa del muslo, oxígeno. Acostada, o sentada si le cuesta respirar; que no se pare. Si no mejora en **5 minutos**, se repite la adrenalina.
 ? A los 5 minutos de una dosis de penicilina la persona tiene ronchas, silbidos y TA 80/40. ¿Cuál es el medicamento de primera línea?
 + Adrenalina intramuscular
 - Difenhidramina oral
@@ -92,8 +96,10 @@ Preguntar por alergias siempre, tomar cultivos antes si se puede, respetar horar
 ! Puede producir vómitos, rubor y palpitaciones.
 
 # analgesia | Analgésicos, antiinflamatorios y opioides
+@ cima, toxi
+~ La guarda de psicofármacos y opioides es contenido general.
 | Medicamento | Para qué | A vigilar |
-| Paracetamol | Dolor y fiebre | Daño de hígado: máximo habitual en adultos 4 g/día, menos si hay enfermedad hepática o alcohol |
+| Paracetamol | Dolor y fiebre | Daño de hígado: máximo habitual en adultos 4 g/día; 3 g si hay enfermedad hepática, alcoholismo o desnutrición |
 | Ibuprofeno, diclofenac, ketorolac | Dolor, inflamación, fiebre | Estómago, riñón, presión |
 | Dipirona | Dolor y fiebre | Baja de presión si pasa rápido; rara vez, caída de glóbulos blancos |
 | Aspirina | Dosis baja: antiagregante | Sangrado. **No** en menores con cuadros virales (síndrome de Reye) |
@@ -101,13 +107,14 @@ Preguntar por alergias siempre, tomar cultivos antes si se puede, respetar horar
 | Morfina, fentanilo | Dolor intenso | Respiración, sedación, constipación |
 | Corticoides (dexametasona, prednisona) | Inflamación | Glucemia, infecciones, úlcera; no cortar de golpe |
 > Paracetamol en exceso puede destruir el hígado aunque la persona se sienta bien el primer día. El antídoto es la **N-acetilcisteína**.
+> La naloxona dura **menos** que muchos opioides: la persona puede volver a deprimirse. Se la sigue vigilando.
 Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre turnos.
 ? ¿Cuál es el antídoto del paracetamol?
 + N-acetilcisteína
 - Naloxona
 - Atropina
 - Vitamina K
-! Es más eficaz cuanto antes se empieza.
+! Rinde más dentro de las 8 horas de la toma, pero también se indica después.
 ? Un niño con varicela tiene fiebre. ¿Qué medicamento no se le da?
 + Aspirina
 - Paracetamol
@@ -128,6 +135,8 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 ! Es una depresión respiratoria por opioides.
 
 # cardio | Medicamentos del corazón y la presión
+@ cima, osfarma
+~ El límite de 100 de sistólica es orientativo: manda la indicación.
 | Grupo | Ejemplos | Control de enfermería |
 | IECA | Enalapril | Tos seca, potasio alto, hinchazón de labios; no en el embarazo |
 | ARA II | Losartán | Potasio; no en el embarazo |
@@ -136,7 +145,7 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 | Diuréticos de asa | Furosemida | Peso, diuresis, **potasio bajo** |
 | Tiazidas | Hidroclorotiazida | Sodio y potasio bajos |
 | Ahorradores de potasio | Espironolactona | **Potasio alto** |
-| Digitálicos | Digoxina | Pulso apical un minuto; toxicidad: náuseas, visión amarilla, arritmia |
+| Digitálicos | Digoxina | Pulso apical un minuto; toxicidad: falta de apetito, náuseas, halos amarillos o verdes, arritmia |
 | Nitratos | Nitroglicerina | Dolor de cabeza, presión baja; no con sildenafil |
 | Antiarrítmicos | Amiodarona | Pulso, tiroides, pulmón; proteger del sol |
 Regla práctica: antes de un medicamento que baja el pulso o la presión, **medilos**. Si la frecuencia es menor de 60 o la sistólica menor de 100, consultá según la indicación.
@@ -166,11 +175,13 @@ Regla práctica: antes de un medicamento que baja el pulso o la presión, **medi
 ! La combinación puede causar una caída grave de la presión.
 
 # anticoagulantes | Anticoagulantes y antiagregantes
+@ cima
+~ Los consejos de la vida diaria son contenido general. La disponibilidad de antídotos en la Argentina no se cotejó.
 | Medicamento | Control | Antídoto |
 | Heparina sódica | KPTT | Protamina |
 | Enoxaparina | Según función renal | Protamina (parcial) |
 | Acenocumarol, warfarina | RIN; meta frecuente 2 a 3 | Vitamina K |
-| Rivaroxabán, apixabán, dabigatrán | Función renal | Específicos según el caso |
+| Rivaroxabán, apixabán, dabigatrán | Función renal | Dabigatrán: idarucizumab. Los otros dos: según disponibilidad |
 | Aspirina, clopidogrel | Sangrado | Sin antídoto específico |
 ## Educación
 Cepillo blando, afeitadora eléctrica, avisar antes de cirugías o del dentista, no sumar aspirina ni antiinflamatorios por su cuenta. Con acenocumarol: mantener **estable** el consumo de verduras de hoja verde, no eliminarlas.
@@ -202,20 +213,22 @@ Al aplicar enoxaparina no se quita la burbuja de la jeringa prellenada cuando se
 ! Los cambios bruscos de vitamina K modifican el RIN.
 
 # diabetes | Insulinas y antidiabéticos
+@ cima, osfarma
+~ Los tiempos cambian entre fuentes.
 | Insulina | Empieza | Pico | Dura |
-| Ultrarrápida (lispro, aspártica) | 10–15 min | 1–2 h | 3–5 h |
-| Corriente o regular | 30–60 min | 2–4 h | 5–8 h |
-| NPH | 1–2 h | 4–10 h | 10–18 h |
-| Glargina, detemir | 1–2 h | casi sin pico | hasta 24 h |
-| Degludec | 1 h aprox. | sin pico | más de 24 h |
+| Ultrarrápida (lispro, asparta) | 15–30 min | 1–2 h | 2–4 h |
+| Corriente o regular | 30–60 min | 2–3 h | 3–6 h |
+| NPH | 2–4 h | 4–12 h | 12–18 h |
+| Glargina, detemir | 1–2 h | sin pico | hasta 24 h |
+| Degludec | 1–2 h | sin pico | más de 42 h |
 Los tiempos son aproximados y cambian según la marca y la persona.
 ## Reglas
-- Solo la **corriente** y las ultrarrápidas pueden ir por vena, con indicación. NPH y glargina, nunca.
+- Solo la **corriente** y las ultrarrápidas pueden ir por vena, con indicación. NPH, glargina y degludec, nunca.
 - Mezcla: primero la **transparente** (corriente), después la **turbia** (NPH). La glargina no se mezcla.
-- La NPH se hace rodar entre las manos, no se agita.
-- En uso: a temperatura ambiente hasta 28 días aproximadamente (ver prospecto); la de reserva, en heladera, sin congelar.
+- La NPH se hace rodar entre las manos y se da vuelta hasta que quede pareja; no se agita.
+- En uso: a temperatura ambiente, muchas duran 28 días (ver prospecto); la de reserva, en heladera, sin congelar.
 ## Por boca
-**Metformina:** molestias digestivas; se suspende antes de algunos contrastes según función renal. **Sulfonilureas** (glibenclamida, gliclazida): riesgo de hipoglucemia. **iSGLT2** (empagliflozina): infecciones genitales.
+**Metformina:** molestias digestivas; se suspende antes o en el momento de un contraste yodado y se retoma no antes de 48 horas, con la función renal controlada. **Sulfonilureas** (glibenclamida, gliclazida): riesgo de hipoglucemia. **iSGLT2** (empagliflozina): infecciones genitales.
 ? ¿Qué insulina se puede administrar por vía endovenosa?
 + Corriente
 - NPH
@@ -229,11 +242,11 @@ Los tiempos son aproximados y cambian según la marca y la persona.
 - Nunca se mezclan
 ! Así no se contamina el frasco transparente con la turbia.
 ? Se aplicó NPH a las 8 de la mañana. ¿Cuándo hay más riesgo de hipoglucemia?
-+ Desde el mediodía hasta la tarde
++ Entre el mediodía y la noche
 - A los 10 minutos
 - A las 24 horas
 - No tiene pico
-! El pico aparece entre 4 y 10 horas después.
+! El pico aparece entre 4 y 12 horas después.
 ? ¿Cuál de estos antidiabéticos provoca hipoglucemia con más frecuencia?
 + Glibenclamida
 - Metformina sola
@@ -242,6 +255,8 @@ Los tiempos son aproximados y cambian según la marca y la persona.
 ! Estimula la secreción de insulina aunque la persona no haya comido.
 
 # digestivo | Medicamentos digestivos y respiratorios
+@ cima
+~ La media hora antes de comer del omeprazol, el sucralfato, el orden de los inhaladores y la ranitidina son contenido general o de resúmenes.
 | Medicamento | Para qué | A vigilar |
 | Omeprazol, pantoprazol | Bajan el ácido | En ayunas, 30 min antes de comer |
 | Sucralfato | Protege la mucosa | Separarlo de otros medicamentos |
@@ -253,7 +268,7 @@ Los tiempos son aproximados y cambian según la marca y la persona.
 | Ipratropio | Broncodilatador | Boca seca |
 | Budesonida, fluticasona | Antiinflamatorio inhalado | Enjuagar la boca |
 Si se indican los dos, primero el broncodilatador y después el corticoide inhalado.
-La **ranitidina** se retiró de muchos mercados desde 2020 por impurezas; puede figurar en apuntes viejos.
+La **ranitidina** se retiró del mercado argentino en 2020 por una impureza; puede figurar en apuntes viejos.
 ? Después de metoclopramida, una joven tiene el cuello torcido y la mirada fija hacia arriba. ¿Qué es?
 + Una reacción extrapiramidal
 - Una convulsión febril
@@ -280,16 +295,18 @@ La **ranitidina** se retiró de muchos mercados desde 2020 por impurezas; puede 
 ! Frenar el intestino puede agravar una infección.
 
 # snc | Psicofármacos y anestésicos
+@ cima, dedos
+~ La anestesia raquídea y peridural son contenido general.
 | Grupo | Ejemplos | A vigilar |
-| Benzodiazepinas | Diazepam, lorazepam, midazolam | Sedación, respiración, caídas. Antídoto: flumazenil |
+| Benzodiazepinas | Diazepam, lorazepam, midazolam | Sedación, respiración, caídas. Antídoto: flumazenil (puede causar convulsiones en personas con epilepsia) |
 | Antipsicóticos | Haloperidol, risperidona, quetiapina | Rigidez, inquietud, peso, arritmia |
-| Clozapina | — | Glóbulos blancos: hemograma periódico |
-| Antidepresivos ISRS | Sertralina, fluoxetina | Efecto en 2 a 4 semanas; vigilar riesgo suicida al inicio |
-| Estabilizadores | Litio, ácido valproico | Litio: 0,6–1,2 mEq/l; hidratación y sal estables |
+| Clozapina | — | Neutrófilos: hemograma cada semana las primeras 18 semanas, después cada mes. Fiebre o dolor de garganta: avisar |
+| Antidepresivos ISRS | Sertralina, fluoxetina | El efecto pleno tarda semanas; vigilar riesgo suicida al inicio |
+| Estabilizadores | Litio, ácido valproico | Litio: 0,5–1,2 mEq/l, tóxico desde 1,5 aproximadamente; hidratación y sal estables |
 | Antiepilépticos | Fenitoína, levetiracetam | No cortar de golpe; higiene de encías con fenitoína |
 > **Síndrome neuroléptico maligno:** fiebre alta, rigidez, confusión y pulso inestable en quien toma antipsicóticos. Emergencia.
 ## Anestésicos
-- **Locales** (lidocaína): con adrenalina no se usan en dedos, nariz ni genitales según la enseñanza clásica. Toxicidad: gusto metálico, zumbido, convulsiones.
+- **Locales** (lidocaína): con adrenalina, la enseñanza clásica los evita en dedos, nariz y genitales. Para los dedos, una revisión de estudios no encontró pruebas suficientes ni a favor ni en contra. Toxicidad: gusto metálico, zumbido, convulsiones.
 - **Generales:** propofol (baja la presión y la respiración), ketamina, inhalatorios.
 - **Raquídea o peridural:** controlar presión, sensibilidad, movimiento y orina.
 ? Una persona con litio tiene vómitos, temblor intenso y confusión. ¿Qué sospechás?
@@ -303,7 +320,7 @@ La **ranitidina** se retiró de muchos mercados desde 2020 por impurezas; puede 
 - De 2 a 4 horas
 - Un día
 - Un año
-! Hay que explicarlo para que no abandone el tratamiento.
+! Algo puede notarse desde la primera semana, pero lo habitual es que tarde más. Hay que explicarlo para que no abandone.
 ? ¿Qué control es obligatorio con la clozapina?
 + Hemograma
 - Radiografía de tórax semanal
@@ -318,10 +335,11 @@ La **ranitidina** se retiró de muchos mercados desde 2020 por impurezas; puede 
 ! Puede ser un síndrome neuroléptico maligno.
 
 # toxicologia | Toxicología y antídotos
-~ Las dosis y la elección del antídoto son médicas; verificar con el centro de toxicología.
+@ toxi, ofidismo, ponzona, monoxido
+~ Las dosis y la elección del antídoto son médicas. El manual nacional es de 2002 y en algunos tóxicos todavía indicaba provocar el vómito: consultá siempre a un centro de toxicología.
 ## Primeros pasos
 1. Protegerse. 2. Vía aérea, respiración, circulación. 3. ¿Qué, cuánto, cuándo, por dónde? 4. Guardar el envase. 5. Consultar a un centro de toxicología.
-No provocar el vómito, y menos con cáusticos, derivados del petróleo o somnolencia. El carbón activado solo se da con indicación y vía aérea protegida.
+No provocar el vómito por cuenta propia, y nunca con cáusticos, derivados del petróleo o somnolencia. El carbón activado solo se da con indicación y vía aérea protegida; no sirve para derivados del petróleo.
 | Tóxico | Antídoto |
 | Opioides | Naloxona |
 | Benzodiazepinas | Flumazenil |
@@ -334,9 +352,9 @@ No provocar el vómito, y menos con cáusticos, derivados del petróleo o somnol
 | Hierro | Deferoxamina |
 | Metanol | Fomepizol o etanol |
 ## Organofosforados
-Pupilas chicas, saliva, lágrimas, sudor, diarrea y pulso lento. Sacar la ropa y lavar la piel con protección para no intoxicarse.
+Pupilas chicas, saliva, lágrimas, sudor, diarrea y pulso lento. Sacar la ropa y lavar piel, uñas y pelo con agua y jabón al menos 15 minutos, con guantes para no intoxicarse.
 ## Animales ponzoñosos
-Calmar, inmovilizar, no cortar ni succionar ni hacer torniquete, y trasladar rápido para el suero específico. Yarará, cascabel, coral; araña de los rincones; escorpión *Tityus*.
+Reposo, sacar anillos y ropa ajustada, inmovilizar y elevar el miembro, y trasladar rápido para el suero específico. No cortar, no succionar, no hacer torniquete. Yarará, cascabel, coral; araña de los rincones o marrón; escorpión *Tityus*.
 ? Un niño tomó lavandina. ¿Qué no se debe hacer?
 + Provocarle el vómito
 - Llamar al centro de toxicología
@@ -354,7 +372,7 @@ Calmar, inmovilizar, no cortar ni succionar ni hacer torniquete, y trasladar rá
 - Hacer un torniquete
 - Cortar y succionar
 - Aplicar hielo directo y esperar
-! El tratamiento es el suero antiofídico.
+! El tratamiento es el suero antiofídico. El torniquete agrava la falta de circulación y la necrosis.
 ? ¿Con qué se trata la intoxicación por monóxido de carbono?
 + Oxígeno al 100 %
 - Carbón activado

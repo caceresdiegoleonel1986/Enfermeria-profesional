@@ -2,8 +2,8 @@
 
 ## Antes de recomendarla a otras personas
 - [ ] Que un docente o un profesional de enfermería revise el contenido. Hoy no lo revisó nadie.
-- [ ] Cotejar con bibliografía las clases «sin cotejar». Primero las de más riesgo: medicación, urgencias, transfusión, materno infantil y diálisis.
-- [ ] Cotejar los 50 medicamentos, los valores de laboratorio y los 18 procedimientos.
+- [ ] Cotejar con bibliografía las clases «sin cotejar». Medicación, urgencias y transfusión ya se cotejaron en parte (28/12/2026): cada clase dice qué quedó afuera. Siguen materno infantil y diálisis.
+- [ ] Cotejar la lista de 50 medicamentos (de ahí solo se corrigieron vancomicina y NPH), los valores de laboratorio y los 18 procedimientos.
 - [ ] Cotejar las escalas Norton, Morse, Apgar, Silverman, Barthel, flebitis y NEWS2 con sus publicaciones.
 - [ ] Confirmar los colores de los residuos en el anexo de la Resolución 134/2016.
 

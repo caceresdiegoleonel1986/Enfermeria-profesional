@@ -580,8 +580,8 @@ Solución fisiológica a baja presión, de lo limpio a lo sucio, y un apósito q
 ! De lo limpio a lo contaminado.
 
 # medicacion | Administración segura de medicamentos
-@ dec2497
-~ La cantidad de «correctos» cambia según el autor. El decreto respalda la exigencia de la orden escrita.
+@ dec2497, altoriesgo
+~ La cantidad de «correctos» cambia según el autor. La identificación con dos datos y la conducta ante un error son contenido general.
 ## Los correctos
 Paciente, medicamento, dosis, vía y hora correctos. Se suman: registro, motivo, vencimiento, alergias, velocidad, educación a la persona y respuesta.
 - Identificá con **dos datos** (nombre completo y DNI o fecha de nacimiento). El número de cama no identifica.
@@ -590,7 +590,10 @@ Paciente, medicamento, dosis, vía y hora correctos. Se suman: registro, motivo,
 ## La orden médica
 El Decreto 2497/93 pide que la medicación tenga orden escrita, completa, firmada y actualizada. La orden verbal queda para una emergencia: se repite en voz alta y se escribe apenas se pueda.
 ## Alto riesgo
-Insulina, heparina y otros anticoagulantes, opioides, potasio concentrado, citostáticos: doble control.
+Insulina, heparina y otros anticoagulantes, opioides, potasio endovenoso, citostáticos y bloqueantes neuromusculares.
+- **Doble control independiente** en los puntos críticos, como preparar una mezcla o programar la bomba: otra persona lo comprueba por su cuenta.
+- Escribir «unidades» completo: la «U» se confunde con un 0 o un 4.
+- Una lapicera de insulina es de **una sola persona**, aunque se cambie la aguja.
 > El cloruro de potasio concentrado **nunca** se inyecta directo en vena: puede provocar un paro cardíaco. Siempre diluido y con velocidad controlada.
 ## Si hay un error
 Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para mejorar el sistema, no para castigar.
@@ -626,15 +629,17 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! En bolo puede provocar arritmia mortal.
 
 # vias | Vías de administración
-~ Los volúmenes máximos por sitio varían según el manual; se dan valores prudentes de uso frecuente.
+@ osclinica, osfarma
+~ Los volúmenes máximos por sitio varían según el manual. La administración por sonda y qué comprimidos no se trituran son contenido general.
 | Vía | Ángulo | Sitios | Volumen orientativo |
 | Intradérmica | 5–15° | Cara anterior del antebrazo | 0,1 ml |
-| Subcutánea | 45–90° | Abdomen, brazo, muslo | hasta 1–2 ml |
+| Subcutánea | 45–90° | Abdomen, brazo, muslo | hasta 1,5 ml |
 | Intramuscular | 90° | Ventroglúteo, vasto lateral, deltoides | deltoides 1 ml; ventroglúteo o vasto hasta 3 ml |
 | Endovenosa | 10–30° | Venas periféricas del brazo | según infusión |
 ## Claves
 - **Ventroglúteo:** sitio de elección en adultos, lejos de nervios y vasos grandes. El dorsoglúteo está cerca del nervio ciático.
-- **Lactantes:** vasto lateral del muslo.
+- **Menores de 18 meses:** vasto lateral del muslo.
+- **Aspirar:** no se hace en la vía subcutánea ni al vacunar. En otras intramusculares, según la norma.
 - **Insulina:** rotar dentro de la zona; no masajear. **Heparina subcutánea:** no aspirar ni frotar.
 - **Técnica en Z:** se corre la piel antes de pinchar para que el medicamento no refluya (hierro).
 - **Sublingual:** bajo la lengua, sin tragar. Se absorbe rápido y evita el primer paso por el hígado.
@@ -672,7 +677,8 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! Triturarlo libera toda la dosis de una vez.
 
 # venosa | Acceso venoso periférico y fluidoterapia
-~ La frecuencia de cambio del catéter y de los equipos sigue la norma de cada institución: algunas cambian por indicación clínica y otras cada 72 a 96 horas.
+@ osclinica
+~ El cambio del catéter sigue la norma de cada institución: por indicación clínica o no antes de 72 a 96 horas. Ante una extravasación los protocolos difieren: el manual consultado indica retirar el catéter y otros, aspirar antes.
 ## Elección
 - Empezar por lo más distal del brazo no dominante, evitando pliegues.
 - Evitar el brazo con fístula, vaciamiento axilar, parálisis o lesiones.
@@ -682,9 +688,9 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 | Complicación | Signos | Conducta |
 | Flebitis | Dolor, calor, cordón rojo | Retirar, frío o calor según norma, otro sitio |
 | Infiltración | Hinchazón, piel fría y pálida | Cortar, retirar, elevar |
-| Extravasación | Dolor, ampollas; producto irritante | Cortar, **no retirar sin consultar**: puede aspirarse o usarse antídoto |
+| Extravasación | Dolor, ardor, ampollas; producto irritante | Cortar enseguida, avisar y seguir el protocolo: **antes de retirar**, preguntar si hay que aspirar o usar un antídoto |
 | Sobrecarga | Disnea, crepitantes, yugulares marcadas | Frenar, sentar, avisar |
-| Embolia gaseosa | Disnea súbita, dolor de pecho | Clampear, decúbito lateral izquierdo con cabeza baja, avisar |
+| Embolia gaseosa | Disnea súbita, dolor de pecho | Clampear, decúbito lateral izquierdo con cabeza baja, oxígeno al 100 %, avisar |
 ## Soluciones
 - **Isotónicas:** cloruro de sodio 0,9 %, Ringer lactato. Quedan más tiempo en los vasos.
 - **Hipotónicas:** cloruro de sodio 0,45 %. Entran a la célula.
@@ -713,7 +719,7 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 - Decúbito lateral derecho con la cabeza alta
 - Sentada con las piernas colgando
 - Boca abajo
-! El aire queda atrapado en la aurícula derecha y no pasa al pulmón.
+! Se busca que el aire quede en el lado derecho del corazón y pase menos al pulmón. Vale para el aire que entró por una vena.
 ? ¿Cuál de estas soluciones es isotónica?
 + Cloruro de sodio 0,9 %
 - Cloruro de sodio 3 %
