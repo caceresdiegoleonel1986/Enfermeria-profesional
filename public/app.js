@@ -128,7 +128,7 @@ const pLamina = (id) => { const l = LAMINAS.find((x) => x.id === id); if (!l) re
 
 /* ---------- Consulta ---------- */
 const LISTAS = {
-  medicamentos: ['Medicamentos', () => MEDICAMENTOS, (m) => `<b>${esc(m[0])}</b><span>${esc(m[1])}. ${esc(m[2])}.</span><span>${tx(m[3])}</span>`, 'Resumen para estudiar, sin dosis y sin cotejar. Antes de administrar, consultá el prospecto y la norma.'],
+  medicamentos: ['Medicamentos', () => MEDICAMENTOS, (m) => `<b>${esc(m[0])}</b><span>${esc(m[1])}. ${esc(m[2])}.</span><span>${tx(m[3])}</span>`, 'Resumen para estudiar, sin dosis. Se cotejó en parte con fichas técnicas españolas; ampicilina, diclofenac, nitroglicerina y parte de los consejos siguen sin cotejar. Antes de administrar, consultá el prospecto y la norma.'],
   laboratorio: ['Análisis', () => LABORATORIO, (m) => `<b>${esc(m[0])}</b><span>${esc(m[1])}</span><span>${esc(m[2])}</span>`, 'Valores orientativos de adultos, sin cotejar. Cada laboratorio informa los suyos.'],
   glosario: ['Glosario', () => GLOSARIO, (m) => `<b>${esc(m[0])}</b><span>${esc(m[1])}</span>`, ''],
   siglas: ['Siglas e inglés', () => SIGLAS, (m) => `<b>${esc(m[0])}</b><span>${esc(m[1])}</span>`, 'Al registrar, usá solo las siglas que acepta tu institución.'],

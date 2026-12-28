@@ -1127,8 +1127,9 @@ Lo que mejor te protege: cumplir la norma, comunicar y **registrar**.
 
 materia('dialisis', 'Nefrología y diálisis', 4, `
 # hemodialisis | Hemodiálisis
-~ Módulo sobre los apuntes y cursos de diálisis; cotejar con la norma del centro.
-La sangre pasa por un **dializador** que la separa del líquido de diálisis con una membrana semipermeable. Lo habitual son tres sesiones por semana de unas 4 horas.
+@ hdmsd, hdenf
+~ La ganancia de peso recomendada, la frecuencia de los controles y las partes del circuito son contenido general: seguí la norma del centro.
+La sangre pasa por un **dializador** que la separa del líquido de diálisis con una membrana semipermeable. Lo habitual son tres sesiones por semana de 3 a 5 horas.
 ## Principios
 - **Difusión:** urea y potasio pasan de donde hay más a donde hay menos.
 - **Ultrafiltración:** el agua sale por diferencia de presión.
@@ -1167,17 +1168,18 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 ! Si detecta burbujas, frena la bomba y cierra la línea venosa.
 
 # accesos | Accesos vasculares para diálisis
-~ Cotejar con la norma del centro.
+@ accesovasc
+~ El descarte del sellado de heparina y la conducta ante una hemorragia son contenido general: seguí la norma del centro.
 | Acceso | Ventaja | Límite |
 | Fístula arteriovenosa (FAV) | Menos infección, dura más. **De elección** | Tarda semanas en madurar |
-| Prótesis | Se usa antes | Más trombosis e infección |
+| Prótesis | Se usa antes, en general entre las 3 y 6 semanas | Más trombosis e infección |
 | Catéter | Uso inmediato | Más infección |
 ## Cuidar la fístula
 - **Palpar el frémito** y **oír el soplo** todos los días. Si faltan: trombosis, avisar ya.
 - En ese brazo: ni presión, ni extracciones, ni sueros, ni reloj ajustado, ni cargar peso, ni dormir encima.
 - Lavar antes de la punción, rotar sitios, comprimir sin cortar el flujo.
 ## Catéter
-- Solo para diálisis, barbijo para paciente y personal, técnica aséptica, apósito limpio y seco.
+- Solo para diálisis, barbijo para paciente y personal, guantes y campo estéril, apósito limpio y seco. Las luces nunca quedan abiertas al aire. La curación del orificio suele ser semanal, o antes si el apósito está sucio o despegado.
 - **Retirar y descartar el sellado de heparina** antes de conectar; nunca infundirlo.
 - Fiebre o escalofríos en la sesión: pensar en bacteriemia.
 > Hemorragia de la fístula: compresión directa y firme, elevar y pedir ayuda.
@@ -1207,14 +1209,15 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 ! Todo lo que comprime puede trombosarla.
 
 # complicaciones | Complicaciones de la hemodiálisis
-~ Cotejar con la norma del centro.
+@ hdenf, hdagudas
+~ La conducta ante la fiebre y el riesgo del intervalo largo son contenido general. Seguí la norma del centro.
 | Complicación | Signos | Conducta inicial |
 | Hipotensión (la más frecuente) | Mareo, náuseas, sudor, bostezos | Acostar con piernas arriba, bajar o parar la ultrafiltración, volumen según indicación |
-| Calambres | Dolor muscular | Bajar la ultrafiltración, estirar |
+| Calambres | Dolor muscular, más al final de la sesión | Tomar la presión, bajar la ultrafiltración, estirar o masajear |
 | Desequilibrio | Dolor de cabeza, vómitos, confusión, sobre todo en las primeras sesiones | Bajar el flujo, avisar |
-| Embolia gaseosa | Disnea, tos, dolor de pecho | Parar bomba, clampear, lateral izquierdo con cabeza baja, oxígeno |
-| Hemólisis | Sangre color cereza, dolor | Parar y **no devolver la sangre** |
-| Reacción al dializador | Picazón, falta de aire, al comienzo | Parar, no devolver la sangre |
+| Embolia gaseosa | Disnea, tos, dolor de pecho | Parar bomba, clampear la línea venosa, lateral izquierdo con cabeza baja, avisar, oxígeno al 100 % |
+| Hemólisis | Sangre rojo claro y brillante (cereza), dolor de pecho o espalda, falta de aire | Parar, clampear las dos líneas y **no devolver la sangre** |
+| Reacción al dializador | Picazón, falta de aire, al comienzo | Si es grave: parar, no devolver la sangre, avisar |
 | Infección | Fiebre, escalofríos | Cultivos, avisar |
 > Potasio alto antes de la sesión, sobre todo tras el **intervalo largo** del fin de semana: debilidad o arritmia es una urgencia.
 ? En la segunda hora bosteza, transpira y tiene TA 82/48. ¿Qué hacés primero?
@@ -1243,7 +1246,8 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 ! Se acumularon más horas.
 
 # peritoneal | Diálisis peritoneal
-~ Cotejar con la norma del centro.
+@ dpmsd, dpnkf
+~ Se cotejaron las modalidades y la peritonitis. La técnica del cambio y el drenaje lento son contenido general: seguí la norma del centro.
 El **peritoneo** funciona como membrana. Se infunde una solución con glucosa, permanece unas horas y se drena.
 - **Manual (DPCA):** en general 4 cambios por día. **Automatizada (DPA):** una máquina, de noche.
 - Se hace en casa, con más autonomía y dieta algo más libre. Pierde proteínas.
@@ -1279,15 +1283,15 @@ Orificio de salida: limpio y seco, sin tirones.
 ! La mayoría entra por contaminación al conectar.
 
 # educar | Dieta, medicación y trasplante renal
-@ ley27447
-~ Solo lo legal del trasplante está cotejado.
+@ ley27447, dieta, cima
+~ Se cotejaron lo legal del trasplante, la alimentación y los quelantes. El cálculo de líquidos, la eritropoyetina y las señales de rechazo son contenido general. Los límites dependen de los análisis de cada persona.
 ## Alimentación en diálisis
 | Controlar | Dónde está |
-| Potasio | Banana, naranja, papa, tomate, frutos secos |
+| Potasio | Banana, palta, kiwi, papa, tomate, frutos secos |
 | Fósforo | Lácteos, gaseosas cola, embutidos |
 | Sodio | Pan, fiambres, caldos |
-| Líquido | También sopas, gelatina, mate |
-Las verduras hervidas en abundante agua, que se tira, pierden parte del potasio. **La sal sin sodio suele tener potasio: no usar.**
+| Líquido | También sopas, gelatina, helado, mate |
+Las verduras hervidas en abundante agua, que se tira, pierden parte del potasio. **La sal sin sodio suele tener potasio: no usar.** Casi siempre necesitan **más** proteínas que antes de la diálisis.
 Líquido diario frecuente: lo que orina más 500 ml, según indicación.
 ## Medicación
 - **Quelantes del fósforo:** con las comidas. **Eritropoyetina:** vigilar la presión. **Hierro** endovenoso. **Vitamina D** activa.

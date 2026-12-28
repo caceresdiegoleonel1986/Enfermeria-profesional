@@ -383,8 +383,8 @@ Reposo, sacar anillos y ropa ajustada, inmovilizar y elevar el miembro, y trasla
 
 materia('materno', 'Materno infantil y del adolescente', 2, `
 # embarazo | Control del embarazo
-@ ley25929, vac2026
-~ Lo cotejado son los derechos y las vacunas; los controles clínicos son contenido general.
+@ ley25929, vac2026, prenatal
+~ Se cotejaron los derechos, las vacunas, la prueba de glucosa, el hierro con ácido fólico y la anti-D. El resto de los controles es contenido general.
 ## Fecha probable de parto
 Regla de **Naegele**: primer día de la última menstruación + 7 días − 3 meses. La duración es de 40 semanas (280 días). A término: de la 37 a la 41,6.
 | Trimestre | Qué pasa |
@@ -392,10 +392,10 @@ Regla de **Naegele**: primer día de la última menstruación + 7 días − 3 me
 | Segundo (14 a 27,6) | Se sienten movimientos, entre las semanas 18 y 20 |
 | Tercero (desde 28) | Crece y madura el pulmón |
 ## Controles
-Peso, presión, altura uterina, latidos fetales (**110 a 160 por minuto**), movimientos, análisis (grupo y factor, hemograma, glucemia, orina, VIH, sífilis, hepatitis B, toxoplasmosis, Chagas), ecografías.
-- **Ácido fólico** desde antes de concebir: previene defectos del tubo neural. **Hierro** según indicación.
-- Prueba de tolerancia a la glucosa entre las semanas 24 y 28.
-- Rh negativo: gammaglobulina anti-D según indicación, cerca de la semana 28 y después del parto si el bebé es positivo.
+Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura uterina, latidos fetales (**110 a 160 por minuto**), movimientos, análisis (grupo y factor, hemograma, glucemia, orina, VIH, sífilis, hepatitis B, toxoplasmosis, Chagas), ecografías.
+- **Ácido fólico** desde antes de concebir: previene defectos del tubo neural. **Hierro con ácido fólico** todos los días durante el embarazo, según la guía nacional.
+- Prueba de tolerancia a la glucosa **a todas**, entre las semanas 24 y 28.
+- Rh negativo: gammaglobulina anti-D según indicación, entre las semanas 28 y 32, y después del parto si el bebé es positivo.
 > Signos de alarma: sangrado, pérdida de líquido, dolor de cabeza fuerte, luces en la vista, hinchazón brusca, menos movimientos, fiebre, contracciones antes de la semana 37.
 ? Última menstruación: 10 de marzo. ¿Cuál es la fecha probable de parto?
 + 17 de diciembre
@@ -423,6 +423,8 @@ Peso, presión, altura uterina, latidos fetales (**110 a 160 por minuto**), movi
 ! Pueden ser signos de preeclampsia grave.
 
 # complicaciones | Complicaciones del embarazo
+@ hta, cima
+~ Se cotejaron la preeclampsia, la eclampsia y el sulfato de magnesio; los otros cuadros son contenido general. La guía nacional es de una edición anterior a 2016 y pide una diuresis alta; otros protocolos aceptan menos: seguí el de tu institución.
 | Cuadro | Claves |
 | Preeclampsia | Presión ≥140/90 después de la semana 20 con proteinuria o daño de órganos |
 | Eclampsia | Se suman convulsiones |
@@ -433,7 +435,7 @@ Peso, presión, altura uterina, latidos fetales (**110 a 160 por minuto**), movi
 | Embarazo ectópico | Dolor abdominal y sangrado en el primer trimestre |
 | Amenaza de parto prematuro | Contracciones antes de la semana 37 |
 ## Sulfato de magnesio
-Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 12–16 por minuto) y diuresis (más de 25–30 ml/h). Antídoto: **gluconato de calcio**.
+Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 16 por minuto) y diuresis (más de 100 ml/h, según la guía nacional). Reflejo y respiración, **cada 30 minutos**. Se elimina por la orina: si orina poco, se acumula; avisar. Antídoto: **gluconato de calcio**.
 > No se hace tacto vaginal si hay sangrado y no se descartó placenta previa.
 En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar duración.
 ? Embarazada de 34 semanas con sangrado rojo abundante, sin dolor. ¿Qué cuadro es más probable?
@@ -536,23 +538,23 @@ Tristeza leve los primeros días es común. Si dura **más de dos semanas** o ha
 ! Pasadas las dos semanas ya no es una tristeza pasajera.
 
 # recien | Recién nacido
-@ vac2026
-~ Lo cotejado son las vacunas; los valores de referencia son orientativos.
+@ vac2026, rnnqn, rnoms, apgar
+~ La profilaxis ocular, la luminoterapia y la habitación compartida son contenido general. Los valores de referencia cambian un poco según la guía.
 ## Apgar, al minuto y a los 5 minutos
 **A**specto (color), **P**ulso, **G**esto (irritabilidad), **A**ctividad (tono) y **R**espiración: 0 a 2 cada uno. De 7 a 10, bien. La reanimación **no espera** al Apgar.
 ## Valores
 | Peso | 2.500–4.000 g |
-| Talla | alrededor de 50 cm |
-| Perímetro cefálico | 33–36 cm |
+| Talla | 48–52 cm |
+| Perímetro cefálico | 32–36 cm |
 | Frecuencia cardíaca | 120–160 por minuto |
 | Respiración | 40–60 por minuto |
 | Temperatura axilar | 36,5–37,5 °C |
 ## Cuidados inmediatos
 Secar y abrigar, piel con piel, identificación doble, **vitamina K** intramuscular (previene sangrado), profilaxis ocular, hepatitis B en 12 horas y BCG antes del alta.
-**Pesquisa neonatal** (talón): hipotiroidismo, fenilcetonuria, fibrosis quística y otras, idealmente entre las 48 horas y el quinto día.
+**Pesquisa neonatal** (talón): hipotiroidismo, fenilcetonuria, galactosemia, fibrosis quística, hiperplasia suprarrenal y déficit de biotinidasa. Se toma después de las 36 horas de vida, mejor después de las 48, y antes del alta.
 ## Ictericia
-En las **primeras 24 horas** siempre es patológica. En luminoterapia: ojos cubiertos, piel expuesta, hidratación y temperatura.
-Pierde hasta 7–10 % del peso y lo recupera cerca de los 10–14 días.
+En las **primeras 24 horas** siempre es patológica. También es grave si llega a las **palmas o las plantas**, en cualquier momento. En luminoterapia: ojos cubiertos, piel expuesta, hidratación y temperatura.
+Pierde hasta 7–10 % del peso y lo recupera entre la primera y la segunda semana.
 > Dormir **boca arriba**, en superficie firme, sin almohadas ni juguetes, en la habitación de los padres pero en su propia cuna.
 ? Al minuto: pulso 110, llanto débil, algo de flexión, mueca y cuerpo rosado con manos azules. ¿Qué Apgar tiene?
 + 6
@@ -580,6 +582,8 @@ Pierde hasta 7–10 % del peso y lo recupera cerca de los 10–14 días.
 ! Reduce el riesgo de muerte súbita.
 
 # lactancia | Lactancia y alimentación
+@ leche, omslac, vih2025, mastitis
+~ La técnica de la prendida, los pañales por día, las grietas y las otras contraindicaciones son contenido general.
 Leche materna **exclusiva hasta los 6 meses** y después, con otros alimentos, hasta los 2 años o más. A libre demanda.
 - **Calostro:** primeros días; poco volumen y muchas defensas.
 - **Prolactina:** produce. **Oxitocina:** expulsa.
@@ -590,9 +594,9 @@ Está comiendo bien si moja 6 o más pañales por día y sube de peso.
 - **Grietas:** corregir la prendida, aplicar leche propia y dejar secar.
 - **Mastitis:** dolor, zona roja, fiebre. **Seguir amamantando**, consultar.
 ## Conservar leche extraída
-Valores habituales: hasta 4 horas a temperatura ambiente, 4 días en heladera (al fondo) y 6 meses en congelador. No recalentar ni usar microondas.
+Según el Ministerio de Salud: 4 horas a temperatura ambiente, 48 a 72 horas en heladera, 6 meses en el freezer de la heladera y 12 meses en un freezer individual. Para donar a un banco de leche, las reglas son otras. No recalentar ni usar microondas.
 ## Contraindicaciones
-Son pocas: VIH de la madre en la Argentina (se evalúa con el equipo tratante), galactosemia del bebé, algunos medicamentos.
+Son pocas: VIH de la madre (en la Argentina **no se recomienda** amamantar; si la persona lo desea, se conversa con el equipo tratante), galactosemia del bebé, algunos medicamentos.
 ? Una madre con mastitis pregunta si debe dejar de dar el pecho. ¿Qué le decís?
 + Que siga amamantando y consulte
 - Que suspenda hasta curarse
@@ -619,7 +623,8 @@ Son pocas: VIH de la madre en la Argentina (se evalúa con el equipo tratante), 
 ! Los chasquidos y el dolor indican que hay que corregirla.
 
 # nino | Crecimiento, desarrollo y niño enfermo
-~ Los valores por edad cambian según la tabla usada; no se encontró una tabla oficial de la Sociedad Argentina de Pediatría.
+@ irab, febril
+~ Se cotejaron la bronquiolitis y la convulsión febril. Las pautas del desarrollo, la deshidratación y los valores por edad son contenido general y cambian según la tabla.
 ## Pautas del desarrollo (aproximadas)
 | Edad | Hito |
 | 2 meses | Sonrisa social |
@@ -635,11 +640,11 @@ Peso: se duplica a los 5–6 meses y se triplica al año.
 | 5 años | 80–120 | 20–25 |
 | 12 años | 60–100 | 15–20 |
 ## Dificultad respiratoria
-Aleteo nasal, tiraje, quejido, respiración rápida. **Bronquiolitis:** menores de 2 años, sobre todo por virus sincicial respiratorio. Oxígeno, hidratación, posición, aspirar la nariz.
+Aleteo nasal, tiraje, quejido, respiración rápida. **Bronquiolitis:** menores de 2 años, sobre todo por virus sincicial respiratorio. Oxígeno si lo necesita, hidratación, semisentado, solución salina y aspirar la nariz. Comer poco y seguido; con **60 respiraciones por minuto o más**, no darle de comer por boca y avisar.
 ## Deshidratación
 Ojos hundidos, llanto sin lágrimas, pliegue, boca seca, menos pañales, fontanela hundida. Leve o moderada: **sales de rehidratación oral**, de a poco y seguido.
 ## Convulsión febril
-De costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5 minutos: emergencia.
+En el piso, de costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5 minutos: emergencia. Es más común entre los 6 meses y los 5 años.
 ? Un bebé de 5 meses tiene tiraje, aleteo nasal y 68 respiraciones por minuto. ¿Qué hacés?
 + Avisar ya: tiene dificultad respiratoria importante
 - Darle el biberón acostado
@@ -666,8 +671,8 @@ De costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5
 ! Lo duplica a los 5 o 6 meses.
 
 # adolescencia | Adolescencia, salud sexual y violencia
-@ ley25673, ley26061
-~ Los métodos anticonceptivos y el Código Civil no se cotejaron con una fuente primaria.
+@ ley25673, ley26061, ccc, anticon
+~ De los métodos se cotejaron el preservativo y la anticoncepción de emergencia. Las señales de maltrato son contenido general.
 La OMS ubica la adolescencia entre los 10 y los 19 años. Hay cambios del cuerpo, identidad, grupo de pares y búsqueda de autonomía.
 ## Atención
 Espacio **confidencial**, tiempo a solas, sin juzgar. Según el Código Civil y Comercial, entre 13 y 16 años pueden decidir tratamientos no invasivos ni riesgosos, y desde los 16 deciden como adultos sobre el cuidado de su cuerpo.
@@ -678,7 +683,7 @@ La Ley 25.673 garantiza información, orientación y métodos anticonceptivos a 
 | Implante, DIU | Larga duración, muy eficaces |
 | Pastillas | Todos los días |
 | Inyectable | Mensual o trimestral |
-| Anticoncepción de emergencia | Cuanto antes, hasta 5 días según el tipo |
+| Anticoncepción de emergencia | Levonorgestrel: cuanto antes, hasta 120 horas (5 días); pierde eficacia con las horas. El DIU de cobre también sirve en ese plazo |
 ## Vulneración de derechos
 El artículo 30 de la Ley 26.061 obliga al personal de salud a **comunicar** a la autoridad de protección la vulneración de derechos de una niña, niño o adolescente.
 Señales: lesiones en distintas etapas, relato que no coincide, miedo, regresiones. Escuchar, creer, no interrogar varias veces, registrar textual y activar el protocolo.
