@@ -4,6 +4,7 @@ App para estudiar enfermería. Funciona en el teléfono y en la computadora, tam
 
 - **Clases:** materias de los tres años, más nefrología y diálisis, con preguntas y repaso espaciado.
 - **Práctica:** exámenes simulados, cálculos paso a paso, casos con decisiones, procedimientos para ordenar, lectura de signos vitales y láminas.
+- **Cuerpo interactivo:** mapas para tocar y ubicar, simuladores con retos (circulación, ácido-base, filtrado y ventilación), recorridos para armar y juegos de clasificar.
 - **Consulta:** medicamentos, análisis, vacunas 2026, escalas, glosario y siglas, con buscador.
 
 Es material de estudio. **No lo revisó un docente** y no reemplaza las normas de una institución ni una indicación profesional. Cada clase dice con qué fuente se cotejó y qué parte quedó sin cotejar.
@@ -23,6 +24,7 @@ Después abrir http://localhost:8140
 | Archivo | Qué tiene |
 | --- | --- |
 | `core.js` | Lógica: lectura del contenido, repaso, cálculos, puntajes |
+| `cuerpo.js` | Mapas, recorridos, juegos y simuladores. Sus cuentas están en `core.js` |
 | `contenido/` | Clases, casos, procedimientos, consulta y fuentes. El formato de las clases está explicado en `core.js` |
 | `laminas.js` | Dibujos |
 | `app.js`, `app.css` | Pantallas |

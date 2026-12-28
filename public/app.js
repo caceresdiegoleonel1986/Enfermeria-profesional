@@ -55,7 +55,7 @@ function pHoy() {
   return `<h1>${v ? `${num(v, 'pregunta', 'preguntas')} para repasar` : Object.keys(P.q).length ? 'Repaso al día' : 'Empezá tu primera ronda'}</h1>${ex}${hoja()}
   <div class="acciones">${boton('ronda', v ? 'Repasar ahora' : 'Responder 10 preguntas', '', 'fuerte')}${s ? `<a class="boton" href="#/clase/${s.id}">Estudiar: ${esc(s.t)}</a>` : ''}</div>
   ${r > 1 ? `<p>Llevás ${r} días seguidos.</p>` : ''}
-  <h2>También podés</h2><ul class="lista">${fila('cuentas', 'Practicar cálculos', 'Goteo, dosis, balance y más')}${fila('casos', 'Resolver un caso', 'Decidís y ves qué pasa')}${fila('controles', 'Leer signos vitales', '¿Seguís igual o pedís ayuda?')}</ul>
+  <h2>También podés</h2><ul class="lista">${fila('cuerpo', 'Tocar el cuerpo', 'Ubicás órganos y ves qué pasa si algo cambia')}${fila('cuentas', 'Practicar cálculos', 'Goteo, dosis, balance y más')}${fila('casos', 'Resolver un caso', 'Decidís y ves qué pasa')}${fila('controles', 'Leer signos vitales', '¿Seguís igual o pedís ayuda?')}</ul>
   <p class="nota">Material para estudiar. No lo revisó un docente y no reemplaza las normas de tu institución ni una indicación profesional.</p>`;
 }
 
@@ -63,9 +63,9 @@ function pHoy() {
 const vistas = (cs) => cs.filter((c) => P.c[c.id]).length;
 const pMaterias = () => `<h1>Materias</h1>${[1, 2, 3, 4].map((a) => `<h2>${ANIOS[a]}</h2><ul class="lista">${MATERIAS.filter((m) => m.anio === a).map((m) => { const cs = de(m.id); return fila(`materia/${m.id}`, m.n, `${vistas(cs)} de ${num(cs.length, 'clase', 'clases')}`, barra(vistas(cs), cs.length)); }).join('')}</ul>`).join('')}`;
 const pMateria = (id) => { const m = MAT.get(id); if (!m) return null; const cs = de(id);
-  return `${volver('materias', 'materias')}<h1>${esc(m.n)}</h1><p>${num(cs.length, 'clase', 'clases')} y ${num(idsDe(cs).length, 'pregunta', 'preguntas')}.</p><div class="acciones">${boton('ronda', 'Practicar esta materia', id, 'fuerte')}</div><ul class="lista">${cs.map((c) => fila(`clase/${c.id}`, c.t, c.f.length ? (c.falta ? 'Cotejada en parte' : 'Cotejada') : 'Sin cotejar', P.c[c.id] ? `${P.c[c.id][0]}/${P.c[c.id][1]}` : '')).join('')}</ul>`; };
-const pClase = (id) => { const c = CLASE.get(id); if (!c) return null; const cs = de(c.m), sig = cs[cs.indexOf(c) + 1], ls = LAMINAS.filter((l) => l.m === c.m);
-  return `${volver(`materia/${c.m}`, esc(MAT.get(c.m).n))}<article><h1>${esc(c.t)}</h1>${cuerpo(c.b)}</article><div class="acciones">${boton('clase', `Responder ${num(c.q.length, 'pregunta', 'preguntas')}`, id, 'fuerte')}${sig ? `<a class="boton" href="#/clase/${sig.id}">Siguiente: ${esc(sig.t)}</a>` : ''}</div>${ls.length ? `<p>Láminas de esta materia: ${ls.map((l) => `<a href="#/lamina/${l.id}">${esc(l.t)}</a>`).join(', ')}.</p>` : ''}<details class="fuente"><summary>De dónde sale esta clase</summary>${fuentes(c)}</details>`; };
+  return `${volver('materias', 'materias')}<h1>${esc(m.n)}</h1><p>${num(cs.length, 'clase', 'clases')} y ${num(idsDe(cs).length, 'pregunta', 'preguntas')}.</p><div class="acciones">${boton('ronda', 'Practicar esta materia', id, 'fuerte')}${id === 'morfo' ? '<a class="boton" href="#/cuerpo">Cuerpo interactivo</a>' : ''}</div><ul class="lista">${cs.map((c) => fila(`clase/${c.id}`, c.t, c.f.length ? (c.falta ? 'Cotejada en parte' : 'Cotejada') : 'Sin cotejar', P.c[c.id] ? `${P.c[c.id][0]}/${P.c[c.id][1]}` : '')).join('')}</ul>`; };
+const pClase = (id) => { const c = CLASE.get(id); if (!c) return null; const cs = de(c.m), sig = cs[cs.indexOf(c) + 1], ls = LAMINAS.filter((l) => l.m === c.m), js = [...MAPAS.map((x) => ['mapa', x]), ...SIMULADORES.map((x) => ['simula', x])].filter(([, x]) => x.clase === id);
+  return `${volver(`materia/${c.m}`, esc(MAT.get(c.m).n))}<article><h1>${esc(c.t)}</h1>${cuerpo(c.b)}</article><div class="acciones">${boton('clase', `Responder ${num(c.q.length, 'pregunta', 'preguntas')}`, id, 'fuerte')}${sig ? `<a class="boton" href="#/clase/${sig.id}">Siguiente: ${esc(sig.t)}</a>` : ''}</div>${js.length ? `<p>Para tocar y probar: ${js.map(([k, x]) => `<a href="#/${k}/${x.id}">${esc(x.t)}</a>`).join(', ')}.</p>` : ''}${ls.length ? `<p>Láminas de esta materia: ${ls.map((l) => `<a href="#/lamina/${l.id}">${esc(l.t)}</a>`).join(', ')}.</p>` : ''}<details class="fuente"><summary>De dónde sale esta clase</summary>${fuentes(c)}</details>`; };
 
 /* ---------- Rondas ---------- */
 let R = null;
@@ -92,7 +92,7 @@ function pFin() {
 }
 
 /* ---------- Práctica ---------- */
-const pPractica = () => `<h1>Práctica</h1><ul class="lista">${fila('examen', 'Examen simulado', 'Las respuestas se ven al final')}${fila('cuentas', 'Cálculos', `${Object.keys(C.CUENTAS).length} tipos, con el paso a paso`)}${fila('casos', 'Casos clínicos', `${CASOS.length} situaciones`)}${fila('pasos', 'Procedimientos', `${PASOS.length} para ordenar`)}${fila('controles', 'Signos vitales', 'Leer una hoja y decidir')}${fila('laminas', 'Láminas', `${LAMINAS.length} para reconocer partes`)}</ul>`;
+const pPractica = () => `<h1>Práctica</h1><ul class="lista">${fila('cuerpo', 'Cuerpo interactivo', 'Mapas para tocar, simuladores y recorridos')}${fila('examen', 'Examen simulado', 'Las respuestas se ven al final')}${fila('cuentas', 'Cálculos', `${Object.keys(C.CUENTAS).length} tipos, con el paso a paso`)}${fila('casos', 'Casos clínicos', `${CASOS.length} situaciones`)}${fila('pasos', 'Procedimientos', `${PASOS.length} para ordenar`)}${fila('controles', 'Signos vitales', 'Leer una hoja y decidir')}${fila('laminas', 'Láminas', `${LAMINAS.length} para reconocer partes`)}</ul>`;
 const pExamen = () => `${volver('practica', 'práctica')}<h1>Examen simulado</h1><p>No vas a ver si acertaste hasta terminar. Tomate alrededor de un minuto por pregunta.</p><form data-f="examen"><label>Materia <select name="m"><option value="">Todas</option>${MATERIAS.map((m) => `<option value="${m.id}">${esc(m.n)}</option>`).join('')}</select></label><label>Cantidad <select name="n"><option>10</option><option selected>20</option><option>40</option><option>60</option></select></label><button class="fuerte">Empezar el examen</button></form>${P.ex.length ? `<h2>Anteriores</h2>${tabla(['Fecha', 'Correctas', 'Resultado'], P.ex.slice(-10).reverse().map(([d, a, b]) => [new Date(d * 864e5).toLocaleDateString('es-AR', { timeZone: 'UTC' }), `${a} de ${b}`, `${C.pct(a, b)} %`]))}` : ''}`;
 
 let Q = null;
@@ -126,6 +126,50 @@ let L = null;
 const pLaminas = () => `${volver('practica', 'práctica')}<h1>Láminas</h1><ul class="lista">${LAMINAS.map((l) => fila(`lamina/${l.id}`, l.t, `${l.p.length} partes`)).join('')}</ul>`;
 const pLamina = (id) => { const l = LAMINAS.find((x) => x.id === id); if (!l) return null; if (!L || L.id !== id) L = { id, ve: new Set() };
   return `${volver('laminas', 'láminas')}<h1>${esc(l.t)}</h1><p>Pensá el nombre de cada número y tocalo para comprobar.</p><div class="lamina"><svg viewBox="${l.vb}" aria-hidden="true">${l.d}${l.p.map(([x, y], i) => `<g class="marca ${L.ve.has(i) ? 'vista' : ''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y + 4}" text-anchor="middle">${i + 1}</text></g>`).join('')}</svg></div><ol class="partes">${l.p.map((p, i) => `<li>${L.ve.has(i) ? `<button type="button" data-a="parte" data-v="${i}" aria-expanded="true"><b>${esc(p[2])}</b><small>${esc(p[3])}</small></button>` : `<button type="button" data-a="parte" data-v="${i}" aria-expanded="false">Mostrar el ${i + 1}</button>`}</li>`).join('')}</ol><div class="acciones">${boton('partes', L.ve.size === l.p.length ? 'Ocultar todas' : 'Mostrar todas', id)}</div><p class="nota">Dibujo esquemático, sin escala.</p>`; };
+
+/* ---------- El cuerpo para tocar ---------- */
+const logro = (k, a, b) => { if (!P.k[k] || a >= P.k[k][0]) P.k[k] = [a, b]; guardar(); }, hecho = (k) => (P.k[k] ? `${P.k[k][0]}/${P.k[k][1]}` : '');
+const citado = (k) => `<p class="nota">Dibujos y juegos propios, sin escala. Datos cotejados con ${citas([k])}.</p>`;
+const pCuerpo = () => `${volver('practica', 'práctica')}<h1>Cuerpo interactivo</h1>
+  <h2>Mapas para tocar</h2><ul class="lista">${MAPAS.map((m) => fila(`mapa/${m.id}`, m.t, `${m.z.length} partes para ubicar`, hecho(`m.${m.id}`))).join('')}</ul>
+  <h2>¿Qué pasa si…?</h2><ul class="lista">${SIMULADORES.map((s) => fila(`simula/${s.id}`, s.t, `Movés los controles. ${num(s.r.length, 'reto', 'retos')}`, hecho(`s.${s.id}`))).join('')}</ul>
+  <h2>Armar el recorrido</h2><ul class="lista">${RECORRIDOS.map((x) => fila(`recorrido/${x.id}`, x.t, `${x.p.length} paradas`, hecho(`r.${x.id}`))).join('')}</ul>
+  <h2>Clasificar rápido</h2><ul class="lista">${SEPARAR.map((x) => fila(`separar/${x.id}`, x.t, 'Ocho por ronda', hecho(`j.${x.id}`))).join('')}</ul>`;
+
+let M = null;
+const pMapa = (id) => { const m = MAPAS.find((x) => x.id === id); if (!m) return null; if (!M || M.id !== id) M = { id, juego: false, sel: null, ord: [], i: 0, bien: 0, mal: false, hechas: new Set(), dice: '' };
+  const z = (k) => m.z.find((x) => x[0] === k), fin = M.juego && M.i >= M.ord.length, sel = M.sel && z(M.sel);
+  const cartel = fin ? `<h2>${M.bien} de ${M.ord.length} al primer toque</h2><p>${M.bien === M.ord.length ? 'Ubicaste todo.' : 'Explorá las que te costaron y volvé a jugar.'}</p>`
+    : M.juego ? `<h2>Tocá: ${esc(z(M.ord[M.i])[1])}</h2><p class="${M.mal ? 't-mal' : ''}">${M.dice ? esc(M.dice) : `${M.i + 1} de ${M.ord.length}`}</p>`
+      : sel ? `<h2>${esc(sel[1])}</h2><p>${esc(sel[2])}</p>` : '<h2>Tocá una parte</h2><p>Vas a ver qué es y qué hace.</p>';
+  return `${volver('cuerpo', 'cuerpo interactivo')}<h1>${esc(m.t)}</h1><div class="cartel" role="status">${cartel}</div><div class="lamina mapa"><svg viewBox="${m.vb}" role="group" aria-label="${esc(m.t)}">${m.f || ''}${m.z.map(([k, n, , d], i) => `<g class="zona ${M.sel === k ? 'sel' : ''} ${M.hechas.has(k) ? 'lista-z' : ''}" data-a="zona" data-v="${k}" role="button" tabindex="0" aria-label="${M.juego && !M.hechas.has(k) ? `Zona ${i + 1}` : esc(n)}">${d}</g>`).join('')}</svg></div>
+  <div class="acciones">${boton('jugar', fin ? 'Jugar otra vez' : M.juego ? 'Volver a explorar' : 'Jugar a ubicarlas', id, M.juego && !fin ? '' : 'fuerte')}<a class="boton" href="#/clase/${m.clase}">Ver la clase</a></div><p class="nota">${m.nota || 'La persona está de frente: su lado derecho queda a tu izquierda.'}</p>${citado('tomapas')}`; };
+
+let T = null;
+const pRecorrido = (id) => { const x = RECORRIDOS.find((y) => y.id === id); if (!x) return null; if (!T || T.id !== id) T = { id, n: 0, mal: 0, err: '', ops: null };
+  const fin = T.n >= x.p.length; if (!fin && !T.ops) T.ops = C.baraja([x.p[T.n][0], ...C.baraja([...x.p.slice(T.n + 1).map((q) => q[0]), ...(x.x || [])]).slice(0, 2)]);
+  return `${volver('cuerpo', 'cuerpo interactivo')}<h1>${esc(x.t)}</h1><p>${esc(x.de)}</p>${T.n ? `<ol class="camino">${x.p.slice(0, T.n).map(([a, b]) => `<li><b>${esc(a)}</b><small>${esc(b)}</small></li>`).join('')}</ol>` : ''}${fin ? `<div class="explica ${T.mal ? 'mal' : 'bien'}" role="status"><h2>${T.mal ? `Llegaste, con ${num(T.mal, 'desvío', 'desvíos')}` : 'Llegaste sin desvíos'}</h2></div><div class="acciones">${boton('recamino', 'Repetir', '', 'fuerte')}<a class="boton" href="#/cuerpo">Elegir otro</a></div>${citado('tojuegos')}` : `<h2>${T.n ? '¿Y después?' : '¿Qué va primero?'}</h2>${T.err ? '<p class="t-mal" role="status">Todavía no, o no es parte de este camino. Probá otra.</p>' : ''}<div class="opciones">${T.ops.map((o) => `<button type="button" data-a="parada" data-v="${esc(o)}" class="${T.err === o ? 'mal' : ''}">${esc(o)}</button>`).join('')}</div>`}`; };
+
+let S = null;
+const pSeparar = (id) => { const x = SEPARAR.find((y) => y.id === id); if (!x) return null; if (!S || S.id !== id) S = { id, l: C.baraja(x.i).slice(0, 8), i: 0, bien: 0, el: null };
+  if (S.i >= S.l.length) return `${volver('cuerpo', 'cuerpo interactivo')}<h1>${S.bien} de ${S.l.length} bien ubicadas</h1><p>${S.bien === S.l.length ? 'Todas en su lugar.' : 'Cada ronda trae otras: probá de nuevo.'}</p><div class="acciones">${boton('resep', 'Otra ronda', '', 'fuerte')}<a class="boton" href="#/cuerpo">Elegir otro</a></div>${citado('tojuegos')}`;
+  const [q, g, e] = S.l[S.i], ya = S.el !== null;
+  return `${volver('cuerpo', 'cuerpo interactivo')}<div class="tope"><span>${esc(x.t)}</span><span>${S.i + 1} de ${S.l.length}</span></div>${barra(S.i, S.l.length)}<h1 class="pregunta">${esc(q)}</h1><div class="opciones grupos">${x.g.map((n, i) => `<button type="button" data-a="grupo" data-v="${i}" ${ya ? 'disabled' : ''} class="${ya ? (i === g ? 'bien' : i === S.el ? 'mal' : '') : ''}">${esc(n)}${ya && i === g ? '<small>Correcta</small>' : ya && i === S.el ? '<small>Tu respuesta</small>' : ''}</button>`).join('')}</div>${ya ? `<div class="explica ${S.el === g ? 'bien' : 'mal'}" role="status"><h2>${S.el === g ? 'Bien' : 'No era esa'}</h2><p>${esc(e)}</p></div>${boton('sigsep', S.i + 1 < S.l.length ? 'Siguiente' : 'Ver resultado', '', 'fuerte')}` : ''}`; };
+
+let W = null;
+const DIBUJO = {
+  circulacion: (v) => `<svg viewBox="0 0 120 110" class="late" style="--t:${(60 / v.fc).toFixed(2)}s;--g:${(1 + v.vs / 700).toFixed(3)}" aria-hidden="true"><path class="mr" d="M60 98C20 70 10 48 16 30C24 10 50 12 60 32C70 12 96 10 104 30C110 48 100 70 60 98Z"/></svg>`,
+  ventilacion: (v) => `<svg viewBox="0 0 120 110" class="late" style="--t:${(60 / v.fr).toFixed(2)}s;--g:${(1 + v.vc / 3000).toFixed(3)}" aria-hidden="true"><path class="mg" d="M56 6H64V40H56Z"/><path class="ma" d="M52 34C30 22 14 56 14 98C30 92 44 92 54 96ZM68 34C90 22 106 56 106 98C90 92 76 92 66 96Z"/></svg>`,
+  ph: (v) => aguja(C.acidoBase(v).ph, 6.8, 7.8, 7.35, 7.45, ['Ácido', 'Normal', 'Alcalino']),
+  filtrado: (v) => aguja(C.filtrado(v), -20, 40, 5, 15, ['No filtra', 'Bien', 'De más']),
+};
+const aguja = (x, a, b, c, d, t) => { const p = (n) => 10 + (280 * (Math.min(b, Math.max(a, n)) - a)) / (b - a); return `<svg viewBox="0 0 300 62" class="aguja" aria-hidden="true"><rect class="fuera" x="10" y="24" width="280" height="12" rx="6"/><rect class="dentro" x="${p(c)}" y="24" width="${p(d) - p(c)}" height="12"/><path class="flecha" d="M${p(x)} 22l-8 -14h16Z"/><text x="10" y="54">${t[0]}</text><text x="${(p(c) + p(d)) / 2}" y="54" text-anchor="middle">${t[1]}</text><text x="290" y="54" text-anchor="end">${t[2]}</text></svg>`; };
+const lectura = (s) => { const reto = W.r === null ? null : s.r[W.r], ok = reto && W.ok;
+  return `<div class="figura">${DIBUJO[s.id](W.v)}</div><dl class="salidas">${s.s(W.v).map(([n, x, b]) => `<div class="${b ? 'bien' : 'mal'}"><dt>${esc(n)}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl><p>${esc(s.l(W.v))}</p>${ok ? `<div class="explica bien"><h2>Lo lograste</h2><p>${tx(reto[3])}</p></div>` : ''}`; };
+const pSimula = (id) => { const s = SIMULADORES.find((x) => x.id === id); if (!s) return null; if (!W || W.id !== id) W = { id, v: Object.fromEntries(s.c.map((c) => [c[0], c[5]])), r: null, ok: false, hechos: new Set() };
+  const reto = W.r === null ? null : s.r[W.r], ult = W.r === s.r.length - 1;
+  return `${volver('cuerpo', 'cuerpo interactivo')}<h1>${esc(s.t)}</h1>${reto ? `<div class="situacion"><b>Reto ${W.r + 1} de ${s.r.length}</b><p>${esc(reto[0])}</p></div>` : `<p>${esc(s.de)}</p>`}<form data-f="simula">${s.c.map(([k, n, a, b, p, , u]) => `<label class="perilla"><span>${esc(n)} <output id="o-${k}">${C.nf(W.v[k])} ${esc(u)}</output></span><input type="range" name="${k}" min="${a}" max="${b}" step="${p}" value="${W.v[k]}"></label>`).join('')}</form><div id="lectura" aria-live="polite">${lectura(s)}</div>
+  <div class="acciones">${boton('reto', W.r === null ? 'Empezar los retos' : ult ? 'Volver al primer reto' : 'Siguiente reto', W.r === null || ult ? 0 : W.r + 1, 'fuerte')}${reto ? boton('libre', 'Mover libremente') : ''}<a class="boton" href="#/clase/${s.clase}">Ver la clase</a></div><p class="nota">Es un modelo simple para entender la relación, no para decidir sobre una persona real.</p>${citado('tojuegos')}`; };
 
 /* ---------- Consulta ---------- */
 const LISTAS = {
@@ -163,7 +207,7 @@ const pAvance = () => { const t = Object.keys(P.q).filter((i) => PREG.has(i)), f
 
 /* ---------- Rutas ---------- */
 const NAV = [['', 'Hoy'], ['materias', 'Materias'], ['practica', 'Práctica'], ['consulta', 'Consulta'], ['avance', 'Avance']];
-const RUTAS = { '': [pHoy, ''], materias: [pMaterias, 'materias'], materia: [pMateria, 'materias'], clase: [pClase, 'materias'], ronda: [pRonda, 'practica'], practica: [pPractica, 'practica'], examen: [pExamen, 'practica'], cuentas: [pCuentas, 'practica'], cuenta: [pCuenta, 'practica'], casos: [pCasos, 'practica'], caso: [pCaso, 'practica'], pasos: [pPasos, 'practica'], paso: [pPaso, 'practica'], controles: [pControles, 'practica'], laminas: [pLaminas, 'practica'], lamina: [pLamina, 'practica'], consulta: [pConsulta, 'consulta'], lista: [pLista, 'consulta'], vacunas: [pVacunas, 'consulta'], escala: [pEscala, 'consulta'], parto: [pParto, 'consulta'], avance: [pAvance, 'avance'] };
+const RUTAS = { '': [pHoy, ''], materias: [pMaterias, 'materias'], materia: [pMateria, 'materias'], clase: [pClase, 'materias'], ronda: [pRonda, 'practica'], practica: [pPractica, 'practica'], examen: [pExamen, 'practica'], cuentas: [pCuentas, 'practica'], cuenta: [pCuenta, 'practica'], casos: [pCasos, 'practica'], caso: [pCaso, 'practica'], pasos: [pPasos, 'practica'], paso: [pPaso, 'practica'], controles: [pControles, 'practica'], laminas: [pLaminas, 'practica'], lamina: [pLamina, 'practica'], cuerpo: [pCuerpo, 'practica'], mapa: [pMapa, 'practica'], recorrido: [pRecorrido, 'practica'], separar: [pSeparar, 'practica'], simula: [pSimula, 'practica'], consulta: [pConsulta, 'consulta'], lista: [pLista, 'consulta'], vacunas: [pVacunas, 'consulta'], escala: [pEscala, 'consulta'], parto: [pParto, 'consulta'], avance: [pAvance, 'avance'] };
 const ruta = () => { let h = location.hash.replace(/^#\/?/, ''); try { h = decodeURIComponent(h); } catch { h = ''; } const [a, ...b] = h.split('/'); return [a, b.join('/')]; };
 const ir = (h) => { if (location.hash === `#/${h}`) { pinta(); foco(); } else location.hash = `#/${h}`; };
 const foco = () => { scrollTo(0, 0); const h = $('h1', main); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } };
@@ -173,7 +217,7 @@ function pinta() {
   $('nav').innerHTML = `<a class="marca-app" href="#/">Tres Turnos</a>${NAV.map(([k, t]) => `<a href="#/${k}" ${r && r[1] === k ? 'aria-current="page"' : ''}>${t}</a>`).join('')}`;
   document.title = a ? `${$('h1', main).textContent.slice(0, 60)}, Tres Turnos` : 'Tres Turnos, para estudiar enfermería';
 }
-addEventListener('hashchange', () => { const [a] = ruta(); if (a !== 'caso') K = null; if (a !== 'paso') O = null; if (a !== 'cuenta') Q = null; if (a !== 'escala') E = null; if (a !== 'lamina') L = null; pinta(); foco(); });
+addEventListener('hashchange', () => { const [a] = ruta(); if (a !== 'caso') K = null; if (a !== 'paso') O = null; if (a !== 'cuenta') Q = null; if (a !== 'escala') E = null; if (a !== 'lamina') L = null; if (a !== 'mapa') M = null; if (a !== 'recorrido') T = null; if (a !== 'separar') S = null; if (a !== 'simula') W = null; pinta(); foco(); });
 
 const AC = {
   ronda: (m) => { const ids = m ? idsDe(de(m)) : [...PREG.keys()], v = m ? [] : vencidas(); empezar(C.elegir(ids, P.q, hoy(), v.length > 10 ? 20 : 10), m ? MAT.get(m).n : 'Ronda', m ? `materia/${m}` : ''); if (R) R.mat = m; },
@@ -189,6 +233,18 @@ const AC = {
   nivel: (v) => { V.el = +v; pinta(); $('[data-a=otroscontroles]').focus(); }, otroscontroles: () => { V = null; pinta(); foco(); },
   parte: (v) => { L.ve.has(+v) ? L.ve.delete(+v) : L.ve.add(+v); pinta(); $(`[data-a=parte][data-v="${+v}"]`).focus({ preventScroll: true }); },
   partes: (id) => { const n = LAMINAS.find((x) => x.id === id).p.length; L.ve = L.ve.size === n ? new Set() : new Set(Array(n).keys()); pinta(); $('[data-a=partes]').focus({ preventScroll: true }); },
+  zona: (k) => { const m = MAPAS.find((x) => x.id === M.id);
+    if (!M.juego) M.sel = k; else if (M.i < M.ord.length && !M.hechas.has(k)) { const n = m.z.find((x) => x[0] === k)[1];
+      if (k === M.ord[M.i]) { if (!M.fallada) M.bien++; M.hechas.add(k); M.i++; M.fallada = M.mal = false; M.dice = `Bien: ${n}.`; if (M.i === M.ord.length) logro(`m.${m.id}`, M.bien, M.ord.length); } else { M.fallada = M.mal = true; M.dice = `Eso es: ${n}. Probá otra vez.`; } }
+    pinta(); $(`.zona[data-v="${k}"]`)?.focus({ preventScroll: true }); },
+  jugar: (id) => { const m = MAPAS.find((x) => x.id === id), otra = !M.juego || M.i >= M.ord.length; M = { id, juego: otra, sel: null, ord: C.baraja(m.z.map((z) => z[0])), i: 0, bien: 0, mal: false, fallada: false, hechas: new Set(), dice: '' }; pinta(); $('.cartel').scrollIntoView({ block: 'start' }); $('.zona').focus({ preventScroll: true }); },
+  parada: (o) => { const x = RECORRIDOS.find((y) => y.id === T.id); if (o === x.p[T.n][0]) { T.n++; T.err = ''; T.ops = null; if (T.n === x.p.length) logro(`r.${x.id}`, Math.max(0, x.p.length - T.mal), x.p.length); } else { T.mal++; T.err = o; } pinta(); (T.err ? $('.opciones .mal') : $('.opciones button') || $('[data-a=recamino]'))?.focus({ preventScroll: true }); $('.camino li:last-child')?.scrollIntoView({ block: 'center' }); },
+  recamino: () => { T = null; pinta(); foco(); },
+  grupo: (v) => { S.el = +v; if (S.el === S.l[S.i][1]) S.bien++; pinta(); $('[data-a=sigsep]').focus(); },
+  sigsep: () => { S.i++; S.el = null; if (S.i >= S.l.length) logro(`j.${S.id}`, S.bien, S.l.length); pinta(); foco(); },
+  resep: () => { S = null; pinta(); foco(); },
+  reto: (v) => { const s = SIMULADORES.find((x) => x.id === W.id); W.r = +v; W.ok = false; W.v = { ...s.r[W.r][1] }; pinta(); foco(); },
+  libre: () => { W.r = null; W.ok = false; pinta(); foco(); },
   copia: () => { const u = URL.createObjectURL(new Blob([JSON.stringify(P)], { type: 'application/json' })), a = document.createElement('a'); a.href = u; a.download = `tres-turnos-${new Date().toLocaleDateString('sv')}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 1e3); aviso('Copia guardada en tus descargas.'); },
   borrar: () => { if (!confirm('¿Borrar todo el progreso de este navegador? No se puede deshacer.')) return; const t = P.tema; P = C.vacio(); P.tema = t; guardar(); pinta(); aviso('Progreso borrado.'); },
 };
@@ -199,13 +255,14 @@ document.addEventListener('submit', (e) => { e.preventDefault(); const f = e.tar
   if (f.dataset.f === 'parto') { const r = C.parto(d.get('f'), new Date().toLocaleDateString('sv')); $('#parto').innerHTML = !r || !r.valida ? '<p class="t-mal">Revisá la fecha: tiene que ser de los últimos diez meses.</p>' : `<p class="total"><b>${new Date(r.fpp).toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</b> Hoy tiene ${num(r.sem, 'semana', 'semanas')} y ${num(r.dias, 'día', 'días')}.</p>`; }
 });
 document.addEventListener('input', (e) => { const t = e.target;
+  if (t.form?.dataset.f === 'simula') { const s = SIMULADORES.find((x) => x.id === W.id); W.v[t.name] = +t.value; $(`#o-${t.name}`).textContent = `${C.nf(+t.value)} ${s.c.find((c) => c[0] === t.name)[6]}`; if (W.r !== null) { W.ok = !!s.r[W.r][2](W.v); if (W.ok && !W.hechos.has(W.r)) { W.hechos.add(W.r); logro(`s.${s.id}`, W.hechos.size, s.r.length); } } $('#lectura').innerHTML = lectura(s); }
   if (t.id === 'busca') { busca = t.value; $('#res').innerHTML = resultados(C.plano(busca.trim())) || indice(); }
   if (t.id === 'filtra') { const b = C.plano(t.value.trim()); document.querySelectorAll('.fichas li').forEach((l) => { l.hidden = !l.dataset.t.includes(b); }); } });
 document.addEventListener('change', async (e) => { const t = e.target, f = t.form?.dataset.f;
   if (f === 'escala') { E.v[+t.name.slice(1)] = +t.value; $('#total').innerHTML = totalEscala(ESCALAS.find((x) => x.id === E.id)); }
   if (f === 'ajustes') { P[t.name] = t.value; guardar(); tema(); aviso('Guardado.'); }
   if (t.id === 'copia' && t.files[0]) { try { if (t.files[0].size > 2e6) throw 0; const d = JSON.parse(await t.files[0].text()); if (!d || typeof d !== 'object' || !d.q) throw 0; P = C.une(P, d); guardar(); pinta(); aviso('Copia sumada a tu progreso.'); } catch { aviso('Ese archivo no es una copia de Tres Turnos.'); t.value = ''; } } });
-document.addEventListener('keydown', (e) => { if (/^[1-4]$/.test(e.key) && !e.ctrlKey && !e.altKey && !e.metaKey && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) $(`.opciones button:nth-child(${e.key}):not(:disabled)`)?.click(); });
+document.addEventListener('keydown', (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('.zona')) { e.preventDefault(); AC.zona(e.target.dataset.v); return; } if (/^[1-4]$/.test(e.key) && !e.ctrlKey && !e.altKey && !e.metaKey && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) $(`.opciones button:nth-child(${e.key}):not(:disabled)`)?.click(); });
 tema(); pinta();
 if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

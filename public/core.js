@@ -121,7 +121,18 @@ function une(a, b) {
 }
 const racha = (d, hoy) => { let n = 0, x = d[hoy] ? hoy : hoy - 1; while (d[x]) { n++; x--; } return n; };
 
-globalThis.Core = { DIAS, baraja, dia, pct, repaso, toca, elegir, cuota, plano, huella, leer, red, goteo, enMl, imc, pam, nf, numero, acierta, CUENTAS, cuenta, rangoImc, parto, news, controles, alterados, vacio, une, racha };
+/* ---------- Simuladores: modelos simples para estudiar, no para decidir ---------- */
+const circulacion = ({ fc, vs, rv }) => { const gc = (fc * vs) / 1000; return { gc, pam: (gc * (93 / 5.25) * rv) / 100 }; };
+const filtrado = ({ gl, ca, on }) => gl - ca - on;
+const ventila = ({ fr, vc }) => ({ vm: (fr * vc) / 1000, va: (fr * Math.max(0, vc - 150)) / 1000 });
+function acidoBase({ co, hc }) {
+  const ph = 6.1 + Math.log10(hc / (0.03 * co)), alto = co > 45, bajo = co < 35, mas = hc > 26, menos = hc < 22, r = (n, l) => ({ ph, n, l }), p = red(ph, 2);
+  if (p < 7.35) return alto && menos ? r('Acidosis mixta', 'Fallan los dos: sobra dióxido de carbono y falta bicarbonato.') : alto ? r(`Acidosis respiratoria${mas ? ', con compensación' : ''}`, mas ? 'El riñón retiene bicarbonato para compensar, pero todavía no alcanza.' : 'Ventila poco y se acumula dióxido de carbono.') : menos ? r(`Acidosis metabólica${bajo ? ', con compensación' : ''}`, bajo ? 'Respira más para eliminar dióxido de carbono y compensar.' : 'Falta bicarbonato, por ejemplo por cetoacidosis, diarrea o falla del riñón.') : r('Acidosis leve', 'Los dos valores están en el límite: repetir y mirar a la persona.');
+  if (p > 7.45) return bajo && mas ? r('Alcalosis mixta', 'Falta dióxido de carbono y sobra bicarbonato.') : bajo ? r(`Alcalosis respiratoria${menos ? ', con compensación' : ''}`, menos ? 'El riñón elimina bicarbonato para compensar.' : 'Ventila de más y elimina mucho dióxido de carbono.') : mas ? r(`Alcalosis metabólica${alto ? ', con compensación' : ''}`, alto ? 'Respira menos para retener dióxido de carbono y compensar.' : 'Sobra bicarbonato, por ejemplo por vómitos repetidos.') : r('Alcalosis leve', 'Los dos valores están en el límite: repetir y mirar a la persona.');
+  return alto || bajo || mas || menos ? r('pH normal, valores alterados', 'Puede ser un trastorno compensado o la suma de dos: mirá los dos valores, no solo el pH.') : r('Normal', 'Pulmón y riñón están en equilibrio.');
+}
+
+globalThis.Core = { circulacion, filtrado, ventila, acidoBase, DIAS, baraja, dia, pct, repaso, toca, elegir, cuota, plano, huella, leer, red, goteo, enMl, imc, pam, nf, numero, acierta, CUENTAS, cuenta, rangoImc, parto, news, controles, alterados, vacio, une, racha };
 globalThis.MATERIAS = []; globalThis.CLASES = [];
 /* Lo llaman los archivos de contenido/ */
 globalThis.materia = (id, n, anio, texto) => { if (!MATERIAS.some((x) => x.id === id)) MATERIAS.push({ id, n, anio }); CLASES.push(...leer(id, texto)); };

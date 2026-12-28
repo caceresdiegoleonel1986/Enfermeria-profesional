@@ -19,8 +19,17 @@ for (const p of PASOS) { ve(p.s.length >= 5 && p.c && p.mat && p.f?.length, p.id
 for (const e of ESCALAS) { const min = e.i.reduce((a, [, o]) => a + Math.min(...o.map((x) => x[1])), 0), max = e.i.reduce((a, [, o]) => a + Math.max(...o.map((x) => x[1])), 0); for (let n = min; n <= max; n++) try { ve(e.r(n), `${e.id} ${n}`); } catch { fallas.push(`${e.id}: sin lectura para ${n}`); } if (e.f) ve(FUENTES[e.f], e.id); }
 for (const l of LAMINAS) { const [, , w, h] = l.vb.split(' ').map(Number); for (const [x, y, n, q] of l.p) ve(x > 8 && y > 8 && x < w - 8 && y < h - 8 && n && q, `${l.id}: punto ${n}`); }
 const sw = readFileSync(new URL('../public/sw.js', import.meta.url), 'utf8'); for (const f of archivos) ve(sw.includes(`'${f}'`), `sw.js no guarda ${f}`);
-const usadas = new Set([...CLASES.flatMap((c) => c.f), ...ESCALAS.map((e) => e.f), ...PASOS.flatMap((p) => p.f), 'vac2026']); unicos([...readFileSync(new URL('../public/contenido/consulta.js', import.meta.url), 'utf8').split('ESCALAS')[0].matchAll(/^ {2}(\w+): \[/gm)].map((m) => m[1]), 'clave de fuente');
+const usadas = new Set([...CLASES.flatMap((c) => c.f), ...ESCALAS.map((e) => e.f), ...PASOS.flatMap((p) => p.f), 'vac2026', 'tomapas', 'tojuegos']); unicos([...readFileSync(new URL('../public/contenido/consulta.js', import.meta.url), 'utf8').split('ESCALAS')[0].matchAll(/^ {2}(\w+): \[/gm)].map((m) => m[1]), 'clave de fuente');
 for (const l of LABORATORIO) ve(l.length === 3 || (/^(\d{6}|[a-z-]+\/[a-z-]+\/)$/.test(l[3]) && l[4]), `laboratorio: ${l[0]}`); for (const f of Object.keys(FUENTES)) ve(usadas.has(f), `fuente sin usar: ${f}`);
+// El cuerpo para tocar.
+const clases = new Set(CLASES.map((c) => c.id)); for (const [n, l] of Object.entries({ MAPAS, RECORRIDOS, SEPARAR, SIMULADORES })) unicos(l.map((x) => x.id), n);
+for (const m of MAPAS) { ve(clases.has(m.clase), `${m.id}: clase ${m.clase}`); unicos(m.z.map((z) => z[0]), m.id); unicos(m.z.map((z) => z[1]), m.id); for (const z of m.z) ve(z.length === 4 && z[2] && z[3].startsWith('<'), `${m.id}: ${z[0]}`); }
+for (const r of RECORRIDOS) { unicos([...r.p.map((p) => p[0]), ...(r.x || [])], r.id); ve(r.p.length >= 5 && r.p.every((p) => p[0] && p[1]), r.id); }
+for (const s of SEPARAR) { ve(s.i.length >= 8, s.id); unicos(s.i.map((i) => i[0]), s.id); for (const i of s.i) ve(s.g[i[1]] && i[2], `${s.id}: ${i[0]}`); s.g.forEach((_, g) => ve(s.i.some((i) => i[1] === g), `${s.id}: grupo vacío ${g}`)); }
+// Cada reto empieza sin resolver y tiene solución moviendo los controles.
+for (const s of SIMULADORES) { ve(clases.has(s.clase), `${s.id}: clase`); const ejes = s.c.map(([k, , a, b, p]) => [k, Array.from({ length: Math.floor((b - a) / p) + 1 }, (_, i) => a + i * p)]);
+  let combos = [{}]; for (const [k, vs] of ejes) combos = combos.flatMap((c) => vs.map((v) => ({ ...c, [k]: v }))); for (const c of combos) ve(!/NaN|undefined|Infinity/.test(JSON.stringify([s.s(c), s.l(c)])) && s.l(c), `${s.id}: sin lectura`);
+  for (const [t, ini, ok] of s.r) { ve(ejes.every(([k, vs]) => vs.includes(ini[k])), `${s.id}: partida fuera de escala: ${t}`); ve(!ok(ini), `${s.id}: ya resuelto: ${t}`); ve(combos.some((c) => ok(c)), `${s.id}: sin solución: ${t}`); } }
 // La respuesta correcta no debería delatarse por ser la más larga.
 const qs = CLASES.flatMap((c) => c.q), larga = qs.filter((q) => q.no.every((n) => q.ok.length > n.length * 1.3)).length;
 ve(!larga, `la correcta se delata por larga en ${larga} preguntas`);

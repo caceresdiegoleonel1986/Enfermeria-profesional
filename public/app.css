@@ -95,6 +95,19 @@ details{margin:1.4rem 0;border-top:1px solid var(--grilla);padding-top:.7rem}sum
 .marca circle{fill:var(--papel);stroke:var(--tinta);stroke-width:1.5}.marca text{font:600 11px Titulo,sans-serif;fill:var(--tinta)}
 .marca.vista circle{fill:var(--verde);stroke:var(--verde)}.marca.vista text{fill:var(--papel)}
 .partes{padding-left:1.6rem}.partes li{border-bottom:1px solid var(--grilla)}.partes button{width:100%;text-align:left;border:0;padding:.6rem .2rem}
+.mapa{margin:0 auto}.mapa svg{max-height:none;max-width:24rem;margin:0 auto}
+.zona{cursor:pointer;outline:0}.zona path,.zona circle{stroke-linejoin:round}
+.mr{fill:#ee9da8;stroke:#a51c31}.ma{fill:#8fb1ee;stroke:#1d3f9e}.mv{fill:#8fd0ae;stroke:#12714a}.my{fill:#f0d27a;stroke:#7a5b00}.mc{fill:#d9b8e8;stroke:#6b3a86}.mp{fill:#f2bf9b;stroke:#8d4a1d}.mg{fill:#cfd6e4;stroke:#46506b}.mh{fill:#f4ecd8;stroke:#6d5f3e}.mw{fill:#fff;stroke:#1c2540}.fo{fill:var(--celeste);stroke:var(--suave)}
+.zona .ln,.zona .ln *{fill:none;stroke:#46506b;stroke-width:1.2;pointer-events:none}.zona .toque{fill:transparent;stroke:none}.zona .hueso path{fill:none;stroke:#6d5f3e;stroke-width:5;stroke-linecap:round}
+.zona:hover{filter:brightness(1.08)}.zona.sel path,.zona.sel circle,.zona:focus-visible path,.zona:focus-visible circle{stroke:var(--azul);stroke-width:3.5}
+.zona.lista-z path:not(.toque),.zona.lista-z circle{fill:#5fbf8f;stroke:#0d5a3a}.zona.lista-z .ln,.zona.lista-z .ln *,.zona.lista-z .hueso path{fill:none}
+.cartel{position:sticky;top:0;z-index:2;background:var(--papel);border-bottom:3px solid var(--azul);padding:.5rem 0;min-height:6.2rem;margin-bottom:.8rem}.cartel h2{margin:.1rem 0 .2rem}.cartel p{margin:0}
+.camino{list-style:none;padding:0;margin:1rem 0}.camino li{position:relative;padding:.1rem 0 1rem 1.6rem;border-left:3px solid var(--verde);margin-left:.5rem}.camino li:last-child{padding-bottom:.2rem}.camino li::before{content:"";position:absolute;left:-.55rem;top:.4rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--verde)}
+.grupos{grid-template-columns:repeat(auto-fit,minmax(9rem,1fr))}.grupos button{text-align:center;min-height:4rem}
+.perilla span{display:flex;justify-content:space-between;gap:1rem}.perilla output{font-weight:600;white-space:nowrap}input[type=range]{accent-color:var(--azul);padding:0!important;border:0!important}
+.situacion p{margin:.3rem 0 0}.figura{display:flex;justify-content:center;margin:1rem 0}.late{height:7rem;animation:late var(--t) ease-in-out infinite;transform-origin:center}.aguja{width:100%;max-width:26rem}.aguja .fuera{fill:var(--rojo2);stroke:var(--rojo)}.aguja .dentro{fill:var(--verde)}.aguja .flecha{fill:var(--tinta)}.aguja text{font:13px Texto,sans-serif;fill:var(--suave)}
+@keyframes late{0%,100%{transform:scale(1)}35%{transform:scale(var(--g))}}
+.salidas{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem;margin:0}.salidas div{border-left:4px solid var(--verde);background:var(--verde2);padding:.5rem .8rem}.salidas .mal{border-color:var(--rojo);background:var(--rojo2)}.salidas dt{font-size:.92rem;color:var(--suave)}.salidas dd{margin:0;font:650 1.3rem/1.25 Titulo,sans-serif}
 #aviso{position:fixed;left:50%;bottom:calc(5.2rem + env(safe-area-inset-bottom));transform:translate(-50%,1rem);background:var(--tinta);color:var(--papel);padding:.7rem 1.1rem;border-radius:.5rem;opacity:0;visibility:hidden;transition:opacity .15s,transform .15s;max-width:calc(100vw - 2rem);z-index:9}
 #aviso.ve{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(min-width:56rem){
@@ -105,5 +118,5 @@ nav a[aria-current]{border-left-color:var(--azul);background:var(--celeste)}
 nav .marca-app{display:block;font-size:1.5rem;font-weight:750;color:var(--azul);margin-bottom:1rem}
 main{padding:2.4rem 2rem 4rem}.eje text{font-size:9.5px}.total{bottom:1rem}#aviso{bottom:2rem}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{nav,.acciones,#aviso,.volver{display:none}body{padding:0}}
