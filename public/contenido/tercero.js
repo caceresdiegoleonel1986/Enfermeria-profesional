@@ -41,8 +41,8 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 ! Orientar y movilizar temprano también previene.
 
 # preoperatorio | Cuidados perioperatorios
-@ omscirugia, ayuno, anestesia
-~ Se compararon el ayuno, el antibiótico y las tres pausas. Las complicaciones y la evisceración son contenido general.
+@ omscirugia, ayuno, anestesia, osevisceracion, bueheridas
+~ Se compararon el ayuno, el antibiótico y las tres pausas. También la evisceración: una fuente indica boca arriba y otra, la cabecera apenas elevada. Las demás complicaciones son contenido general.
 **Pre** (hasta el quirófano), **intra** y **pos**operatorio.
 ## Antes
 Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes). Si hace falta quitar vello: máquina, no afeitadora.
@@ -57,7 +57,7 @@ Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, or
 | Trombosis | Desde el segundo día | Caminar, medias, heparina |
 | Infección | 3–7 días | Asepsia |
 | Evisceración | 5–10 días | Sostener la herida al toser |
-> **Evisceración:** cubrir con compresas estériles húmedas con solución fisiológica, semisentado con rodillas flexionadas, nada por boca, avisar. No reintroducir los órganos.
+> **Evisceración:** es una emergencia. No dejarlo solo, pedir ayuda y avisar a cirugía. Boca arriba o con la cabecera apenas elevada, rodillas flexionadas. Cubrir con compresas estériles húmedas con solución fisiológica y mantenerlas húmedas. Nada por boca. No reintroducir los órganos ni apretar.
 ? Dos horas después de una cirugía: pulso 124, TA 86/50, piel fría y apósito húmedo de sangre. ¿Qué sospechás?
 + Hemorragia con shock
 - Dolor sin importancia
@@ -462,8 +462,8 @@ Ojos (4) + verbal (5) + motor (6): de **3 a 15**. Leve 13–15, moderado 9–12,
 ! Es rápido y se corrige.
 
 # oncologia | Cuidados en oncología
-@ osoncologia, deteccion, testvph, mamografia, colon, plancancer
-~ La extravasación, la radiodermitis y los cuidados con plaquetas bajas no se compararon. Las edades de detección cambian según la provincia y la sociedad médica.
+@ osoncologia, extracito, deteccion, testvph, mamografia, colon, plancancer
+~ La extravasación se cotejó con el protocolo de un hospital: seguí el del tuyo. La radiodermitis y los cuidados con plaquetas bajas no se compararon. Las edades de detección cambian según la provincia y la sociedad médica.
 Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden combinarse.
 | Problema | Cuidado |
 | Neutropenia | Higiene de manos, sin flores ni alimentos crudos según norma, evitar vía rectal |
@@ -473,7 +473,8 @@ Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden com
 | Radiodermitis | Jabón neutro, sin sol, sin borrar las marcas |
 | Caída del pelo | Acompañar, pañuelo o peluca |
 > **Neutropenia febril:** 38 °C o más con neutrófilos menores de 500 (o en descenso). Cultivos y antibiótico cuanto antes: es una emergencia.
-Citostáticos: preparación en cabina, guantes adecuados, camisolín y kit de derrame. Si se extravasa: cortar, no retirar la aguja, aspirar y seguir el protocolo.
+Citostáticos: preparación en cabina, guantes adecuados, camisolín y kit de derrame.
+> **Si se extravasa:** cortar la infusión y no retirar la aguja. Conectar una jeringa y aspirar 5–10 ml. Pedir el botiquín de extravasación, avisar a medicina y a farmacia. Elevar el brazo, no apretar ni vendar. Registrar y seguir la lesión.
 ## Detección
 Sin síntomas ni antecedentes: **mama**, mamografía cada 1 o 2 años entre los 50 y los 69; **colon**, sangre oculta en materia fecal cada 2 años entre los 50 y los 75; **cuello de útero**, Papanicolaou desde los 25, cada 3 años después de dos resultados negativos anuales seguidos; donde hay **test de VPH**, se empieza a los 30 y se repite cada 5 años si da negativo. Con antecedentes se empieza antes. Algunas provincias y sociedades médicas indican la mamografía desde los 40.
 ? Una persona en quimioterapia llama porque tiene 38,2 °C. ¿Qué le indicás?
@@ -1157,8 +1158,8 @@ Lo que mejor te protege: cumplir la norma, comunicar y **registrar**.
 
 materia('dialisis', 'Nefrología y diálisis', 4, `
 # hemodialisis | Hemodiálisis
-@ hdmsd, hdenf
-~ La ganancia de peso recomendada, la frecuencia de los controles y las partes del circuito son contenido general: seguí la norma del centro.
+@ hdmsd, hdenf, hdganancia
+~ La frecuencia de los controles y las partes del circuito son contenido general: seguí la norma del centro.
 La sangre pasa por un **dializador** que la separa del líquido de diálisis con una membrana semipermeable. Lo habitual son tres sesiones por semana de 3 a 5 horas.
 ## Principios
 - **Difusión:** urea y potasio pasan de donde hay más a donde hay menos.

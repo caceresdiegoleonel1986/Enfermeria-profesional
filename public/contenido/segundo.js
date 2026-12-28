@@ -135,8 +135,8 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 ! Es una depresión respiratoria por opioides.
 
 # cardio | Medicamentos del corazón y la presión
-@ cima, osfarma
-~ El límite de 100 de sistólica es orientativo: manda la indicación.
+@ cima, osfarma, openrndigo
+~ El límite de 100 de sistólica es orientativo: manda la indicación. El de 60 pulsaciones para la digoxina sale de un manual de enfermería; los halos de color no se compararon.
 | Grupo | Ejemplos | Control de enfermería |
 | IECA | Enalapril | Tos seca, potasio alto, hinchazón de labios; no en el embarazo |
 | ARA II | Losartán | Potasio; no en el embarazo |
@@ -145,7 +145,7 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 | Diuréticos de asa | Furosemida | Peso, diuresis, **potasio bajo** |
 | Tiazidas | Hidroclorotiazida | Sodio y potasio bajos |
 | Ahorradores de potasio | Espironolactona | **Potasio alto** |
-| Digitálicos | Digoxina | Pulso apical un minuto; toxicidad: falta de apetito, náuseas, halos amarillos o verdes, arritmia |
+| Digitálicos | Digoxina | Pulso apical un minuto entero; con menos de 60, no dar y avisar. **Potasio:** si está bajo, favorece la intoxicación. Toxicidad: falta de apetito, náuseas, halos amarillos o verdes, arritmia |
 | Nitratos | Nitroglicerina | Dolor de cabeza, presión baja; no con sildenafil |
 | Antiarrítmicos | Amiodarona | Pulso, tiroides, pulmón; proteger del sol |
 Regla práctica: antes de un medicamento que baja el pulso o la presión, **medilos**. Si la frecuencia es menor de 60 o la sistólica menor de 100, consultá según la indicación.
@@ -423,7 +423,7 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 ! Pueden ser signos de preeclampsia grave.
 
 # complicaciones | Complicaciones del embarazo
-@ htapba, htaemb, cima
+@ htapba, htaemb, msfmagnesio, cima
 ~ Se cotejaron la preeclampsia, la eclampsia y el sulfato de magnesio; los otros cuadros son contenido general. Las guías no coinciden en la diuresis ni en qué hacer si el reflejo está disminuido: seguí el protocolo de tu institución.
 | Cuadro | Claves |
 | Preeclampsia | Presión ≥140/90 después de la semana 20 con proteinuria o daño de órganos |
@@ -435,7 +435,8 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 | Embarazo ectópico | Dolor abdominal y sangrado en el primer trimestre |
 | Amenaza de parto prematuro | Contracciones antes de la semana 37 |
 ## Sulfato de magnesio
-Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 16 por minuto) y **diuresis cada hora**. Reflejo y respiración, **cada 30 minutos**. La guía bonaerense, más nueva, alerta si orina **menos de 100 ml en 4 horas**; la nacional, anterior, pide más de 100 ml por hora. Se elimina por la orina: si orina poco, se acumula; avisar. Antídoto: **gluconato de calcio**.
+Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 16 por minuto) y **diuresis cada hora**. Reflejo y respiración, **cada 30 minutos**. La guía bonaerense, más nueva, alerta si orina **menos de 100 ml en 4 horas**; la nacional, anterior, pide más de 100 ml por hora. Se elimina por la orina: si orina poco, se acumula; avisar.
+> **Sobredosis:** perder el reflejo rotuliano es el aviso temprano, antes de que falle la respiración. Menos de 12 respiraciones por minuto ya es sobredosis. Parar, avisar y tener listo el antídoto: **gluconato de calcio**.
 > No se hace tacto vaginal si hay sangrado y no se descartó placenta previa.
 En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar duración.
 ? Embarazada de 34 semanas con sangrado rojo abundante, sin dolor. ¿Qué cuadro es más probable?
@@ -623,8 +624,8 @@ Son pocas: VIH de la madre (en la Argentina **no se recomienda** amamantar; si l
 ! Los chasquidos y el dolor indican que hay que corregirla.
 
 # nino | Crecimiento, desarrollo y niño enfermo
-@ irab, febril, iodi, pulsoedad
-~ Se cotejaron la bronquiolitis, la convulsión febril, las pautas del desarrollo y el pulso. La pinza, el aumento de peso, la respiración por edad y la deshidratación son contenido general. No encontramos una tabla argentina de signos vitales por edad.
+@ irab, febril, iodi, pulsoedad, msfdeshidratacion, garrahan
+~ Se cotejaron la bronquiolitis, la convulsión febril, las pautas del desarrollo, el pulso y la deshidratación. La pinza, el aumento de peso y la respiración por edad son contenido general. Las guías no clasifican igual todos los signos de deshidratación. No encontramos una tabla argentina de signos vitales por edad.
 ## Pautas del desarrollo (aproximadas)
 | Edad | Hito |
 | 2 meses | Sonrisa social |
@@ -646,7 +647,13 @@ Las tablas no coinciden. MedlinePlus da para el pulso en reposo 80–130 entre 1
 ## Dificultad respiratoria
 Aleteo nasal, tiraje, quejido, respiración rápida. **Bronquiolitis:** menores de 2 años, sobre todo por virus sincicial respiratorio. Oxígeno si lo necesita, hidratación, semisentado, solución salina y aspirar la nariz. Comer poco y seguido; con **60 respiraciones por minuto o más**, no darle de comer por boca y avisar.
 ## Deshidratación
-Ojos hundidos, llanto sin lágrimas, pliegue, boca seca, menos pañales, fontanela hundida. Leve o moderada: **sales de rehidratación oral**, de a poco y seguido.
+Buscá ojos hundidos, llanto sin lágrimas, pliegue, boca seca, menos pañales y fontanela hundida. Preguntá si los ojos están más hundidos que siempre.
+| Grado | Cómo está | Qué se hace |
+| Leve | Despierto, toma normal, orina casi igual | Más líquidos, pecho y sales de rehidratación oral |
+| Moderada | Irritable o decaído, bebe con avidez, el pliegue vuelve lento | **Sales de rehidratación oral:** 75 ml por kilo en 4 horas, de a poco, y volver a evaluar |
+| Grave | Letárgico, pulso débil, bebe poco o nada, el pliegue tarda 2 segundos o más | **Emergencia:** avisar ya; suero endovenoso urgente |
+> Es grave con **dos o más** de estos signos: letargo, pulso débil, ojos hundidos, pliegue de 2 segundos o más, bebe poco o nada.
+Este esquema es para diarrea y vómitos. No sirve para un niño con desnutrición grave ni con quemaduras extensas: tienen otro protocolo.
 ## Convulsión febril
 En el piso, de costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5 minutos: emergencia. Es más común entre los 6 meses y los 5 años.
 ? Un bebé de 5 meses tiene tiraje, aleteo nasal y 68 respiraciones por minuto. ¿Qué hacés?

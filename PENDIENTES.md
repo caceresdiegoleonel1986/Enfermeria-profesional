@@ -6,10 +6,12 @@
 - [ ] Reemplazar fuentes de otros países por argentinas: muchas clases de ciencias básicas y clínica citan OpenStax, en inglés. Las 9 de Morfofisiología ya se cotejaron también con el Tortora, en español.
 - [ ] Buscar una tabla argentina de signos vitales por edad: no apareció. El pulso se comparó con MedlinePlus; la respiración sigue sin cotejar.
 - [ ] Conseguir el anexo de la Resolución 134/2016. Los colores se compararon con un procedimiento nacional de 2020 y un manual de Mendoza.
-- [ ] Confirmar la regla de las 60 pulsaciones para la digoxina: la ficha y MedlinePlus piden controlar el pulso, sin dar ese número.
+- [ ] Buscar una fuente argentina para la regla de las 60 pulsaciones de la digoxina: hoy sale de OpenRN, un manual de enfermería en inglés. La ficha y MedlinePlus no dan ese número. Los halos de color siguen sin cotejar.
+- [ ] Confirmar con una fuente que la sedación avisa antes que la respiración en la depresión por opioides, y quién escribió el módulo de heridas de la Ciudad de Buenos Aires.
 - [ ] Completar los procedimientos: los 18 ya citan una fuente (28/12/2026); cada uno dice qué quedó afuera. Varias fuentes son de España.
 
 ## Resuelto el 28/12/2026
+- Digoxina, opioides, extravasación, citostáticos, evisceración, ganancia entre diálisis, sulfato de magnesio y deshidratación en niños: comparados con fuentes y corregidos.
 - Guía nacional de infarto, guía nacional de dengue 2024 y edades oficiales del test de VPH y el Papanicolaou.
 - Colesterol total y troponina.
 - Ampicilina, diclofenac, nitroglicerina y dipirona endovenosa.

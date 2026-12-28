@@ -693,8 +693,8 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! Triturarlo libera toda la dosis de una vez.
 
 # venosa | Acceso venoso periférico y fluidoterapia
-@ osclinica
-~ El cambio del catéter sigue la norma de cada institución: por indicación clínica o no antes de 72 a 96 horas. Ante una extravasación los protocolos difieren: el manual consultado indica retirar el catéter y otros, aspirar antes.
+@ osclinica, extravas
+~ El cambio del catéter sigue la norma de cada institución: por indicación clínica o no antes de 72 a 96 horas. Ante una extravasación los protocolos difieren: el manual consultado indica retirar el catéter y la revisión médica citada, aspirar antes. Manda el de tu institución.
 ## Elección
 - Empezar por lo más distal del brazo no dominante, evitando pliegues.
 - Evitar el brazo con fístula, vaciamiento axilar, parálisis o lesiones.
@@ -704,9 +704,10 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 | Complicación | Signos | Conducta |
 | Flebitis | Dolor, calor, cordón rojo | Retirar, frío o calor según norma, otro sitio |
 | Infiltración | Hinchazón, piel fría y pálida | Cortar, retirar, elevar |
-| Extravasación | Dolor, ardor, ampollas; producto irritante | Cortar enseguida, avisar y seguir el protocolo: **antes de retirar**, preguntar si hay que aspirar o usar un antídoto |
+| Extravasación | Dolor, ardor, ampollas; producto irritante | Cortar enseguida, **no retirar todavía**, avisar |
 | Sobrecarga | Disnea, crepitantes, yugulares marcadas | Frenar, sentar, avisar |
 | Embolia gaseosa | Disnea súbita, dolor de pecho | Clampear, decúbito lateral izquierdo con cabeza baja, oxígeno al 100 %, avisar |
+> **Extravasación, paso a paso:** cortar y desconectar, sin retirar el catéter ni lavar la vía. Aspirar lo que se pueda y avisar. Si lleva antídoto, se da por ahí y después se retira; si no lleva, se retira. Elevar. Frío o calor según el producto.
 ## Soluciones
 - **Isotónicas:** cloruro de sodio 0,9 %, Ringer lactato. Quedan más tiempo en los vasos.
 - **Hipotónicas:** cloruro de sodio 0,45 %. Entran a la célula.
@@ -873,8 +874,8 @@ Ingresos (oral, endovenoso, sonda) menos egresos (orina, heces, vómitos, drenaj
 ! Los cambios rápidos de peso son líquido.
 
 # dolor | Dolor, descanso y confort
-@ osdolor, dolorped
-~ Se compararon las escalas y sus edades, los tipos de dolor y la naloxona. El corte de frecuencia respiratoria y PAINAD no se compararon.
+@ osdolor, dolorped, toxi, spsnaloxona
+~ Se compararon las escalas y sus edades, los tipos de dolor y la naloxona. El corte de frecuencia respiratoria cambia según el protocolo: el manual argentino de intoxicaciones usa menos de 10 y el servicio de salud británico, 8 o menos. El aviso por sedación y PAINAD no se compararon.
 El dolor es lo que la persona dice que siente. Se evalúa igual que un signo vital y se vuelve a medir después de tratarlo.
 ## Escalas
 - **EVA o numérica (0–10):** 1–3 leve, 4–6 moderado, 7–10 intenso. Algunas guías corren los cortes un punto: usá los de tu servicio.
@@ -886,7 +887,7 @@ El dolor es lo que la persona dice que siente. Se evalúa igual que un signo vit
 - **Nociceptivo** (somático o visceral) y **neuropático** (quemazón, descargas).
 ## Escalera analgésica
 1. No opioides (paracetamol, antiinflamatorios). 2. Opioides débiles (tramadol, codeína). 3. Opioides fuertes (morfina). En todos los escalones pueden sumarse coadyuvantes.
-> Con opioides controlá sedación y respiración. Menos de 10–12 respiraciones por minuto con sedación: suspender, estimular y avisar. El antídoto es la **naloxona**. Prevenir la constipación desde el inicio.
+> Con opioides controlá sedación y respiración. **Si cuesta despertarlo, avisá aunque respire bien.** Con menos de 10 respiraciones por minuto: suspender, estimular y avisar ya. El número exacto depende del protocolo. El antídoto es la **naloxona**. Prevenir la constipación desde el inicio.
 ## Sin medicamentos
 Posición, frío o calor, respiración, masaje, música, presencia y buen descanso (agrupar controles de noche).
 ? Una persona dice que su dolor es 8 de 10, pero está mirando televisión. ¿Qué registrás?
