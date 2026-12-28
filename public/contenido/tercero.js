@@ -1,0 +1,1315 @@
+materia('adulto', 'Adulto y anciano', 3, `
+# anciano | Envejecimiento y valoración geriátrica
+Envejecer no es enfermar. Hay menos reserva: el cuerpo funciona bien en reposo, pero se recupera más lento.
+- Baja la función del riñón y del hígado: los medicamentos duran más.
+- Menos sed, menos masa muscular, piel fina, peor visión y audición.
+- Las enfermedades se presentan distinto: una infección puede empezar con **confusión** y sin fiebre.
+## Grandes síndromes
+Caídas, inmovilidad, incontinencia, deterioro cognitivo, fragilidad, polifarmacia (5 o más medicamentos).
+| Delirium | Demencia |
+| Empieza en horas o días | Empieza en meses o años |
+| Fluctúa, con atención alterada | Estable en el día |
+| Suele ser reversible | Progresiva |
+**Barthel** mide actividades básicas (comer, bañarse, vestirse, ir al baño, trasladarse). **Lawton**, las instrumentales (dinero, teléfono, medicación).
+## Cuidados
+Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natural, levantarse pronto, revisar la medicación. No infantilizar.
+? Una mujer de 82 años, lúcida ayer, hoy está confundida y desatenta. ¿Qué pensás?
++ Delirium: hay que buscar la causa ya
+- Demencia que empezó hoy
+- Cambio normal de la edad
+- Capricho por la internación
+! Infección, dolor, retención de orina, medicamentos o deshidratación son causas comunes.
+? ¿Qué mide el índice de Barthel?
++ La independencia en actividades básicas
+- La memoria
+- El riesgo de lesiones por presión
+- El dolor
+! Las instrumentales se miden con Lawton.
+? ¿Por qué una persona mayor suele necesitar dosis más bajas?
++ Porque elimina los medicamentos más lento
+- Porque los absorbe el doble
+- Porque pesa más
+- Porque no siente los efectos
+! Cambian la función renal y la hepática.
+? ¿Qué medida ayuda a prevenir el delirium en la internación?
++ Ponerle sus anteojos y audífonos y respetar el sueño
+- Sujetarla de noche
+- Darle sedantes de rutina
+- Mantener la habitación oscura todo el día
+! Orientar y movilizar temprano también previene.
+
+# preoperatorio | Cuidados perioperatorios
+**Pre** (hasta el quirófano), **intra** y **pos**operatorio.
+## Antes
+Consentimiento, alergias, ayuno, higiene, retirar prótesis, joyas y esmalte, marcar el sitio, profilaxis antibiótica dentro de los **60 minutos** previos a la incisión, medicación habitual (preguntar por anticoagulantes). Si hace falta quitar vello: máquina, no afeitadora.
+Ayuno habitual en cirugía programada: 2 horas líquidos claros, 4 leche materna, 6 comida liviana, 8 comida grasa.
+## Durante: tres pausas de la OMS
+1. **Entrada**, antes de la anestesia. 2. **Pausa**, antes de cortar. 3. **Salida**, antes de irse: recuento de gasas e instrumental.
+## Después
+Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, orina (debe orinar en 6–8 horas), temperatura.
+| Complicación | Cuándo | Prevención |
+| Hemorragia | Primeras horas | Control de apósito, pulso, presión |
+| Atelectasia | 1–2 días | Respirar hondo, incentivador, moverse |
+| Trombosis | Desde el segundo día | Caminar, medias, heparina |
+| Infección | 3–7 días | Asepsia |
+| Evisceración | 5–10 días | Sostener la herida al toser |
+> **Evisceración:** cubrir con compresas estériles húmedas con solución fisiológica, semisentado con rodillas flexionadas, nada por boca, avisar. No reintroducir los órganos.
+? Dos horas después de una cirugía: pulso 124, TA 86/50, piel fría y apósito húmedo de sangre. ¿Qué sospechás?
++ Hemorragia con shock
+- Dolor sin importancia
+- Infección de la herida
+- Efecto normal de la anestesia
+! Comprimir, avisar, acceso venoso, oxígeno y controles seguidos.
+? ¿Cuándo se administra el antibiótico profiláctico?
++ Dentro de los 60 minutos previos a la incisión
+- La noche anterior
+- Al cerrar la herida
+- Al día siguiente
+! Tiene que estar en el tejido al momento del corte.
+? Se abre la herida abdominal y asoma el intestino. ¿Qué hacés?
++ Lo cubrís con compresas estériles húmedas y pedís ayuda
+- Lo empujás hacia adentro con guantes
+- Lo cubrís con algodón seco
+- Le das agua y lo sentás a 90 grados
+! La humedad evita que se seque; reintroducirlo es del cirujano.
+? ¿Qué ayuda más a prevenir la atelectasia?
++ Respirar profundo y movilizarse temprano
+- Reposo absoluto por una semana
+- Evitar los analgésicos
+- Beber poco líquido
+! Con buen control del dolor respira y tose mejor.
+
+# tiroides | Tiroides, paratiroides y suprarrenal
+| Cuadro | Signos | Cuidado |
+| Hipotiroidismo | Frío, cansancio, peso, pulso lento, constipación | Levotiroxina en ayunas, 30–60 min antes de comer |
+| Hipertiroidismo | Calor, nervios, baja de peso, pulso rápido, ojos salidos | Ambiente fresco, más calorías, cuidar ojos |
+| Cushing (mucho cortisol) | Cara redonda, estrías, glucemia y presión altas | Piel, infecciones |
+| Addison (poco cortisol) | Cansancio, piel oscura, presión baja, sodio bajo y potasio alto | No suspender corticoides |
+## Después de una tiroidectomía
+- Semisentado, cuello sin hiperextender. Mirar **detrás del cuello**: la sangre cae hacia ahí.
+- Ronquera leve puede ser esperable; **estridor o falta de aire**, emergencia.
+- **Calcio bajo:** hormigueo en boca y dedos, calambres, signos de Chvostek y Trousseau. Tener gluconato de calcio.
+> **Crisis addisoniana:** presión muy baja, vómitos, dolor abdominal y confusión, muchas veces por cortar corticoides. Emergencia.
+? Al día siguiente de una tiroidectomía siente hormigueo en los labios. ¿Qué falta?
++ Calcio
+- Sodio
+- Potasio
+- Hierro
+! Las paratiroides pueden haberse dañado.
+? ¿Cómo se toma la levotiroxina?
++ En ayunas, sola, con agua
+- Con el almuerzo
+- Junto con el hierro y el calcio
+- Al acostarse, con leche
+! La comida, el hierro y el calcio reducen la absorción.
+? Cansancio, intolerancia al frío, constipación y pulso de 52:
++ Hipotiroidismo
+- Hipertiroidismo
+- Cushing
+- Diabetes
+! Todo se vuelve lento.
+? Cara redonda, estrías violáceas y glucemia alta en alguien que toma corticoides hace un año:
++ Síndrome de Cushing
+- Enfermedad de Addison
+- Hipotiroidismo
+- Hipoparatiroidismo
+! Es el exceso de cortisol.
+
+# diabetes | Diabetes y urgencias de la glucemia
+@ ada
+## Diagnóstico
+Glucemia en ayunas **≥126 mg/dl**, o a las 2 horas de la prueba oral **≥200**, o HbA1c **≥6,5 %**, confirmados en dos ocasiones si no hay síntomas claros. Prediabetes: ayunas 100–125, HbA1c 5,7–6,4 %.
+**Tipo 1:** falta de insulina, autoinmune. **Tipo 2:** resistencia, la más frecuente.
+## Hipoglucemia
+Nivel 1: menos de 70. Nivel 2: menos de 54. Nivel 3: necesita ayuda de otro.
+Sudor, temblor, hambre, palpitaciones, confusión.
+- **Regla 15-15:** 15 g de azúcar rápida (medio vaso de gaseosa común o jugo, 3 sobres de azúcar), controlar a los 15 minutos y repetir si sigue baja.
+- **Inconsciente: nada por boca.** Glucagón o glucosa endovenosa.
+## Hiperglucemia grave
+| Cetoacidosis | Estado hiperosmolar |
+| Más en tipo 1 | Más en tipo 2 y mayores |
+| Glucemia alta, cetonas, acidosis | Glucemia muy alta, sin acidosis importante |
+| Aliento frutal, Kussmaul | Deshidratación extrema |
+Tratamiento: líquidos, insulina endovenosa y control de **potasio**, que baja con la insulina.
+## Pie
+Mirarlo todos los días, lavar y secar entre los dedos, sin bolsas de agua caliente ni caminar descalzo, uñas rectas.
+? Una persona con diabetes está consciente, transpira y tiene 58 mg/dl. ¿Qué hacés?
++ 15 g de azúcar rápida y control a los 15 minutos
+- Insulina corriente
+- Un sándwich de queso y esperar una hora
+- Glucagón inmediato
+! La grasa y la proteína retrasan la absorción.
+? Está inconsciente con 32 mg/dl. ¿Qué no se hace?
++ Darle jugo por boca
+- Avisar de urgencia
+- Preparar glucosa endovenosa
+- Ubicarlo de costado
+! Puede aspirar.
+? ¿Qué valor en ayunas, confirmado, diagnostica diabetes?
++ 126 mg/dl o más
+- 100 mg/dl o más
+- 110 mg/dl o más
+- 180 mg/dl o más
+! Entre 100 y 125 es prediabetes.
+? Durante el tratamiento de una cetoacidosis, ¿qué electrolito hay que vigilar especialmente?
++ El potasio
+- El hierro
+- El yodo
+- El zinc
+! La insulina lo mete en las células y puede bajar de golpe.
+? ¿Qué consejo sobre los pies es correcto?
++ Revisarlos todos los días, también la planta
+- Calentarlos con bolsa de agua caliente
+- Cortar los callos en casa
+- Poner crema entre los dedos
+! La pérdida de sensibilidad oculta heridas.
+
+# digestivo | Problemas digestivos
+| Cuadro | Pista | Cuidado |
+| Úlcera gástrica | Dolor que empeora al comer | *H. pylori*, antiinflamatorios |
+| Úlcera duodenal | Dolor que mejora al comer, de noche | Igual |
+| Hemorragia alta | Vómitos con sangre, melena | Ayuno, dos vías, controlar shock |
+| Apendicitis | Dolor que va del ombligo a la fosa ilíaca derecha | Nada por boca, sin calor ni laxantes |
+| Diverticulitis | Dolor abajo a la izquierda, fiebre | Reposo intestinal |
+| Colecistitis | Dolor arriba a la derecha tras comer grasa; signo de Murphy | Ayuno, analgesia |
+| Pancreatitis | Dolor en cinturón, vómitos, lipasa alta | Líquidos, analgesia, glucemia |
+| Obstrucción | Distensión, vómitos, sin gases ni materia | Sonda nasogástrica, ayuno |
+| Peritonitis | Abdomen en tabla | Cirugía urgente |
+## Hígado
+**Cirrosis:** ascitis, ictericia, várices, sangrado, encefalopatía (confusión, temblor en aleteo). Se da lactulosa, se evita la constipación y se cuida el sangrado.
+Hepatitis A y E: por agua y alimentos. B, C y D: por sangre; B y C también pueden pasar de madre a hijo, y la B por vía sexual.
+> El alivio **repentino** del dolor en una apendicitis puede significar perforación.
+? Un joven con dolor en la fosa ilíaca derecha dice que «de golpe se le pasó» y tiene el abdomen duro. ¿Qué pensás?
++ Que el apéndice pudo perforarse
+- Que se curó
+- Que era constipación
+- Que hay que darle un laxante
+! Es una urgencia quirúrgica.
+? Dolor intenso en cinturón con lipasa muy alta:
++ Pancreatitis aguda
+- Apendicitis
+- Gastritis leve
+- Hernia inguinal
+! Las causas más comunes son cálculos y alcohol.
+? Una persona con cirrosis está confundida y con las manos temblorosas. ¿Qué complicación es?
++ Encefalopatía hepática
+- Ascitis
+- Hipertiroidismo
+- Úlcera duodenal
+! Se acumula amonio; la lactulosa ayuda a eliminarlo.
+? ¿Qué hepatitis se transmite por agua y alimentos contaminados?
++ A
+- B
+- C
+- D
+! Está en el calendario a los 12 meses.
+
+# urinario | Riñón y vías urinarias
+@ kdigo
+~ Lo cotejado son las etapas de la enfermedad renal crónica.
+## Infección urinaria
+**Baja (cistitis):** ardor, urgencia. **Alta (pielonefritis):** fiebre, escalofríos, dolor lumbar. Más agua, no aguantar, higiene de adelante hacia atrás.
+## Litiasis
+Dolor cólico del flanco a la ingle, hematuria. Analgesia, líquidos según indicación y **filtrar la orina** para guardar el cálculo.
+## Lesión renal aguda
+- **Prerrenal:** llega poca sangre (deshidratación, shock). **Renal:** daño del tejido (tóxicos). **Posrenal:** obstrucción (próstata, cálculo).
+## Enfermedad renal crónica
+Alteración por **más de 3 meses**.
+| Etapa | Filtrado (ml/min/1,73 m²) |
+| G1 | 90 o más, con daño renal |
+| G2 | 60–89, con daño renal |
+| G3a / G3b | 45–59 / 30–44 |
+| G4 | 15–29 |
+| G5 | menos de 15 |
+Albuminuria: A1 menos de 30 mg/g, A2 30–300, A3 más de 300.
+> Potasio alto: debilidad, ondas T picudas, arritmia. Es la urgencia más peligrosa.
+? Filtrado de 38 ml/min durante seis meses. ¿Qué etapa es?
++ G3b
+- G2
+- G4
+- G5
+! De 30 a 44.
+? Un hombre mayor con próstata grande no orina hace 14 horas y la creatinina subió. ¿Qué tipo de lesión es?
++ Posrenal
+- Prerrenal
+- Renal intrínseca
+- Crónica G1
+! La orina no puede salir.
+? ¿Qué indica una onda T picuda en una persona con insuficiencia renal?
++ Potasio alto
+- Calcio alto
+- Sodio bajo
+- Un trazado normal
+! Se avisa de inmediato.
+? Fiebre, escalofríos y dolor lumbar con ardor al orinar:
++ Pielonefritis
+- Cistitis simple
+- Litiasis sin infección
+- Incontinencia
+! La fiebre indica que la infección subió al riñón.
+
+# coronario | Enfermedad coronaria e infarto
+Las coronarias se estrechan por placas de grasa. Factores: tabaco, presión, colesterol, diabetes, sedentarismo, edad, antecedentes.
+- **Angina estable:** con el esfuerzo, cede en minutos con reposo.
+- **Angina inestable:** en reposo, nueva o cada vez peor.
+- **Infarto:** muerte del músculo; troponina alta.
+Dolor opresivo en el pecho, hacia el brazo o la mandíbula, con sudor, náuseas y falta de aire. En mujeres, personas mayores y con diabetes puede ser **atípico**: cansancio, indigestión, disnea.
+## Primeros minutos
+Reposo, **electrocardiograma antes de los 10 minutos**, signos vitales, vía venosa, aspirina según indicación, oxígeno **solo si satura menos de 90 %**, desfibrilador cerca. Con elevación del ST: abrir la arteria cuanto antes.
+## Después
+Vigilar arritmias, dolor, sangrado y pulso del miembro si hubo cateterismo. Rehabilitación y dejar de fumar.
+? Llega un hombre con dolor opresivo en el pecho. ¿Qué estudio va primero?
++ Electrocardiograma en menos de 10 minutos
+- Radiografía de rodilla
+- Ecografía abdominal
+- Análisis de orina
+! Define si necesita reperfusión urgente.
+? Con dolor de pecho y saturación de 97 %, el oxígeno:
++ No se da de rutina
+- Se da siempre a 15 litros
+- Reemplaza al electrocardiograma
+- Se da solo de noche
+! El exceso de oxígeno no beneficia y puede dañar.
+? ¿Qué marcador de sangre indica daño del músculo cardíaco?
++ Troponina
+- Amilasa
+- Creatinina
+- Bilirrubina
+! Se repite en horas para ver si sube.
+? Una mujer con diabetes tiene cansancio extremo, náuseas y disnea sin dolor de pecho. ¿Qué hacés?
++ Pensás en un infarto atípico y pedís electrocardiograma
+- Le das un antiácido y la mandás a su casa
+- Lo atribuís a la ansiedad
+- Esperás a que aparezca el dolor
+! La neuropatía puede ocultar el dolor.
+
+# insuficiencia | Insuficiencia cardíaca y arritmias
+| Izquierda (pulmón) | Derecha (cuerpo) |
+| Disnea, ortopnea | Edema de piernas |
+| Crepitantes, tos | Yugulares marcadas |
+| Cansancio | Hígado grande, ascitis |
+Cuidados: **peso diario** a la misma hora, balance, menos sal, semisentado. Consultar si sube más de 2 kg en 2–3 días.
+> **Edema agudo de pulmón:** disnea intensa, espuma rosada. Sentar con piernas colgando, oxígeno, vía, furosemida según indicación.
+## Ritmos
+| Ritmo | Qué se ve |
+| Sinusal | P antes de cada QRS, 60–100 |
+| Fibrilación auricular | Irregular, sin P. Riesgo de ACV |
+| Taquicardia ventricular | QRS ancho y rápido. Puede no tener pulso |
+| Fibrilación ventricular | Caótico, sin pulso: **desfibrilar** |
+| Asistolia | Línea plana: RCP y adrenalina, no se desfibrila |
+? Disnea súbita, espuma rosada y crepitantes. ¿Qué posición?
++ Sentado con las piernas colgando
+- Acostado con las piernas elevadas
+- Boca abajo
+- Trendelenburg
+! Reduce la sangre que vuelve al corazón.
+? ¿Cuál de estos ritmos se desfibrila?
++ Fibrilación ventricular
+- Asistolia
+- Ritmo sinusal
+- Fibrilación auricular estable
+! También la taquicardia ventricular sin pulso.
+? ¿Qué complicación previene la anticoagulación en la fibrilación auricular?
++ El ACV
+- La neumonía
+- La anemia
+- La hipertensión
+! La aurícula quieta favorece los coágulos.
+? ¿Qué signo es más propio de la falla derecha?
++ Edema de piernas
+- Crepitantes
+- Espuma rosada
+- Ortopnea
+! La sangre se acumula en el cuerpo.
+
+# respiratorio | Problemas respiratorios
+| Cuadro | Claves |
+| Asma | Silbidos, reversible. Rescate y corticoide inhalado |
+| EPOC | Tabaco, progresiva. Objetivo de saturación 88–92 % según indicación |
+| Neumonía | Fiebre, tos, crepitantes |
+| COVID-19 | Aislamiento, vigilar saturación |
+| Neumotórax | Dolor súbito, sin entrada de aire, **timpánico** |
+| Hemotórax | Sin entrada de aire, **mate** |
+| Tromboembolismo | Disnea súbita, dolor, taquicardia, pierna hinchada |
+**Insuficiencia respiratoria:** PaO2 menor de 60 mmHg, con o sin PaCO2 mayor de 45–50.
+> Asma: **silencio** al auscultar y sueño no son mejoría: es agotamiento.
+> **Neumotórax a tensión:** tráquea desviada, yugulares marcadas, presión baja. Descompresión inmediata.
+## Drenaje de tórax
+Frasco por debajo del pecho. Oscila con la respiración. **Burbujeo continuo** en el sello: fuga. Si se desconecta, poner el extremo en agua estéril. Si se sale el tubo: gasa fijada por tres lados y avisar.
+? Una persona con crisis de asma deja de silbar y se duerme. ¿Qué significa?
++ Que entra muy poco aire: emergencia
+- Que mejoró
+- Que hizo efecto el placebo
+- Que necesita comer
+! Sin flujo de aire no hay silbidos.
+? ¿Qué diferencia al hemotórax del neumotórax al percutir?
++ El hemotórax es mate
+- El hemotórax es timpánico
+- El neumotórax es mate
+- No hay diferencia
+! La sangre es líquida; el aire suena hueco.
+? Se desconecta el tubo de drenaje del frasco. ¿Qué hacés?
++ Sumergir el extremo en agua estéril y avisar
+- Clampearlo por varias horas
+- Sacar el tubo
+- Dejarlo abierto al aire
+! Restablece el sello y evita que entre aire.
+? Tres días después de una cirugía de cadera: disnea súbita, dolor de pecho y pulso 126. ¿Qué sospechás?
++ Tromboembolismo pulmonar
+- Asma alérgica
+- Gastritis
+- Resfrío
+! La inmovilidad favorece la trombosis.
+
+# trauma | Traumatología y amputación
+- **Esguince:** lesión del ligamento. **Luxación:** el hueso se sale de la articulación. **Fractura:** rotura del hueso; expuesta si se comunica con el exterior.
+## Primeros cuidados
+Inmovilizar **como está**, incluyendo las articulaciones de arriba y abajo, controlar pulso, color, temperatura, sensibilidad y movimiento antes y después, frío envuelto, elevar.
+Fractura expuesta: cubrir con apósito estéril, no reintroducir el hueso, antibiótico y vacuna antitetánica según indicación.
+## Las 5 P del síndrome compartimental
+Dolor (*pain*) desproporcionado, palidez, parestesias, parálisis y falta de pulso. **El dolor que no cede con analgésicos aparece primero**. No elevar por encima del corazón ni enfriar; abrir yeso o vendaje; avisar ya.
+## Yeso y tracción
+No mojar ni meter objetos; olor o calor puede ser infección. Las pesas de la tracción cuelgan libres.
+## Prótesis de cadera (vía posterior)
+Evitar flexión mayor de 90°, cruzar las piernas y girar hacia adentro. Almohada entre las piernas.
+## Amputación
+Vendaje en ocho, prevenir la contractura (no dejar almohada bajo el muñón de forma prolongada). El dolor del **miembro fantasma** es real y se trata. Duelo y rehabilitación.
+? Con un yeso reciente, el dolor es insoportable y no cede con morfina. ¿Qué sospechás?
++ Síndrome compartimental
+- Dolor normal de fractura
+- Miembro fantasma
+- Alergia al yeso
+! En pocas horas puede perderse el músculo.
+? ¿Qué evita una persona con prótesis de cadera por vía posterior?
++ Cruzar las piernas
+- Caminar con andador
+- Dormir con almohada entre las piernas
+- Sentarse en silla alta
+! Puede luxarse.
+? Una persona amputada dice que le duele el pie que ya no tiene. ¿Qué hacés?
++ Creerle, evaluar el dolor y avisar
+- Explicarle que es imposible
+- Pedir una interconsulta por mentir
+- Mostrarle el muñón para convencerla
+! El dolor fantasma es neuropático.
+? ¿Qué controlás antes y después de inmovilizar un antebrazo?
++ Pulso, color, sensibilidad y movimiento distal
+- La glucemia
+- El reflejo de la pupila
+- El peso
+! Una férula apretada puede cortar la circulación.
+
+# neuro | ACV, aneurisma y conciencia
+@ acv, glasgow
+~ La atención inicial está cotejada con resúmenes de la guía AHA/ASA 2026, no con el texto completo.
+## ACV
+- **Isquémico:** se tapa una arteria (cerca del 85 %). **Hemorrágico:** se rompe. La **tomografía** los distingue y va antes de cualquier anticoagulante.
+- **Cincinnati:** cara torcida, brazo que cae, habla rara. Un solo signo ya es alarma.
+- Anotar la **última vez que se lo vio bien**. Trombolisis hasta las **4,5 horas**; trombectomía en casos elegidos hasta las 24.
+## Enfermería
+Glucemia (la hipoglucemia imita un ACV), vía, **nada por boca hasta evaluar la deglución**, saturación, posición, no bajar la presión sin indicación.
+Lesión izquierda: hemiplejia derecha y afasia. Derecha: hemiplejia izquierda y negligencia de ese lado.
+## Aneurisma roto
+Dolor de cabeza brusco, «el peor de mi vida», rigidez de nuca. Reposo, ambiente tranquilo, evitar esfuerzos.
+## Glasgow
+Ojos (4) + verbal (5) + motor (6): de **3 a 15**. Leve 13–15, moderado 9–12, grave 8 o menos.
+> **Tríada de Cushing:** presión alta, pulso lento, respiración irregular. Hipertensión endocraneana: cabecera a 30°, cabeza alineada, avisar.
+? Abre los ojos al hablarle, está confuso y obedece órdenes. ¿Qué Glasgow tiene?
++ 13
+- 15
+- 10
+- 8
+! Ojos 3 + verbal 4 + motor 6 = 13.
+? ¿Qué dato es indispensable para decidir la trombolisis?
++ La hora en que se lo vio bien por última vez
+- La obra social
+- La hora de la cena
+- El grupo sanguíneo
+! La ventana es de 4,5 horas.
+? Una persona con sospecha de ACV pide agua. ¿Qué hacés?
++ No le das hasta evaluar la deglución
+- Le das un vaso chico
+- Le das con sorbete
+- Le das gelatina
+! Puede aspirar sin toser.
+? TA 210/90, pulso 46 y respiración irregular tras un golpe en la cabeza:
++ Hipertensión endocraneana
+- Ansiedad
+- Shock hemorrágico
+- Hipoglucemia
+! Es la tríada de Cushing.
+? ¿Por qué se mide la glucemia en una sospecha de ACV?
++ Porque la hipoglucemia puede dar los mismos signos
+- Porque siempre está alta
+- Porque reemplaza a la tomografía
+- Porque define el lado de la lesión
+! Es rápido y se corrige.
+
+# oncologia | Cuidados en oncología
+~ Módulo general, no figura completo en los apuntes.
+Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden combinarse.
+| Problema | Cuidado |
+| Neutropenia | Higiene de manos, sin flores ni alimentos crudos según norma, evitar vía rectal |
+| Plaquetas bajas | Cepillo blando, sin inyecciones intramusculares |
+| Mucositis | Enjuagues suaves, sin alcohol |
+| Náuseas | Antiemético **antes** de la quimio |
+| Radiodermitis | Jabón neutro, sin sol, sin borrar las marcas |
+| Caída del pelo | Acompañar, pañuelo o peluca |
+> **Neutropenia febril:** 38 °C o más con neutrófilos menores de 500 (o en descenso). Cultivos y antibiótico cuanto antes: es una emergencia.
+Citostáticos: preparación en cabina, guantes adecuados, camisolín y kit de derrame. Si se extravasa: cortar, no retirar la aguja, aspirar y seguir el protocolo.
+## Detección
+Cuello de útero (test de VPH o Papanicolaou), mama (mamografía desde los 50 y antes si hay riesgo, según el programa), colon (desde los 50 con sangre oculta).
+? Una persona en quimioterapia llama porque tiene 38,2 °C. ¿Qué le indicás?
++ Que vaya enseguida a la guardia
+- Que tome paracetamol y llame el lunes
+- Que descanse y beba té
+- Que espere a tener 39 °C
+! Puede ser neutropenia febril.
+? ¿Cuándo se da el antiemético?
++ Antes de la quimioterapia
+- Solo si vomita
+- Una semana después
+- Junto con la cena siguiente
+! Prevenir es más eficaz que tratar.
+? Con plaquetas de 18.000 se evita:
++ Las inyecciones intramusculares
+- La hidratación
+- El reposo
+- La higiene bucal suave
+! Hay riesgo de hematoma.
+? Se extravasa un citostático vesicante. ¿Qué hacés primero?
++ Detener la infusión y dejar la aguja puesta
+- Retirar la aguja y apretar fuerte
+- Terminar de pasarlo rápido
+- Lavar la vena con más volumen
+! Por esa aguja puede aspirarse el resto y seguir el protocolo.
+
+# transfusion | Transfusión de sangre
+~ Tiempos según norma institucional.
+## Antes
+Indicación, consentimiento, grupo y factor, compatibilidad. **Dos personas** verifican identidad y unidad al lado de la cama. Signos vitales basales.
+## Durante
+- Vía 18–20 G, equipo con filtro, **solo** con solución fisiológica. Nunca con dextrosa ni medicamentos.
+- Lento los primeros **15 minutos**, sin dejar sola a la persona.
+- Glóbulos rojos: empezar antes de los 30 minutos de retirados y terminar en **no más de 4 horas**.
+| Reacción | Signos |
+| Hemolítica aguda | Fiebre, dolor lumbar, orina roja, shock |
+| Alérgica | Ronchas, picazón; anafilaxia |
+| Febril | Fiebre, escalofríos |
+| Sobrecarga | Disnea, presión alta |
+> Ante cualquier reacción: **parar**, mantener la vía con solución fisiológica en un equipo nuevo, valorar, avisar, verificar identidad y guardar la bolsa para hemoterapia.
+? A los 10 minutos de empezar tiene escalofríos y dolor lumbar. ¿Qué hacés primero?
++ Parar la transfusión
+- Bajar la velocidad
+- Dar un antitérmico y seguir
+- Tomar la temperatura en una hora
+! Puede ser una reacción hemolítica.
+? ¿Con qué solución se puede pasar la sangre por la misma vía?
++ Cloruro de sodio 0,9 %
+- Dextrosa 5 %
+- Ringer lactato con calcio
+- Cualquiera, si se pasa rápido
+! La dextrosa rompe los glóbulos rojos y el calcio puede coagular.
+? ¿Cuál es el tiempo máximo habitual para pasar una unidad de glóbulos rojos?
++ 4 horas
+- 1 hora
+- 8 horas
+- 12 horas
+! Después crece el riesgo de contaminación.
+? ¿Dónde se hace la última verificación de identidad?
++ Al lado de la persona, entre dos
+- En el banco de sangre
+- En el office de enfermería
+- En la puerta de la sala
+! Los errores de identificación son la causa más grave y evitable.
+`);
+
+materia('urgencias', 'Urgencias y primeros auxilios', 3, `
+# rcp | Reanimación cardiopulmonar
+@ erc2025
+Adulto que no responde y **no respira o boquea**: es un paro.
+1. Seguridad. 2. ¿Responde? 3. Pedir ayuda, llamar al **107** (o 911 según la zona) y pedir un DEA. 4. Mirar si respira, no más de 10 segundos. 5. Compresiones.
+## Compresiones
+- En el centro del pecho, brazos rectos.
+- Profundidad: **al menos 5 cm, no más de 6**.
+- Frecuencia: **100 a 120 por minuto**.
+- Dejar que el pecho vuelva a subir y no parar.
+- **30 compresiones y 2 ventilaciones.** Sin entrenamiento: solo compresiones.
+- Cambiar quien comprime cada 2 minutos.
+## DEA
+Encender y seguir las indicaciones. Pecho seco y sin parches. Nadie toca al descargar. **Después de la descarga se comprime enseguida**, sin buscar pulso, durante 2 minutos.
+## Niños y bebés
+Un tercio de la profundidad del tórax (unos 5 cm en niños y 4 cm en lactantes). Dos reanimadores del equipo de salud: 15:2. Si es por falta de aire, las ventilaciones importan más.
+? ¿Con qué frecuencia se hacen las compresiones?
++ 100 a 120 por minuto
+- 60 a 80 por minuto
+- 80 a 100 por minuto
+- 140 a 160 por minuto
+! Más rápido, el corazón no se llena.
+? El DEA dio una descarga. ¿Qué hacés?
++ Compresiones de inmediato
+- Buscar el pulso un minuto
+- Esperar otra descarga
+- Ponerlo de costado
+! Cada pausa baja la sobrevida.
+? Alguien no responde y hace ruidos de boqueo cada tanto. ¿Qué es?
++ Paro cardíaco: empezar RCP
+- Sueño profundo
+- Respiración normal
+- Crisis de asma leve
+! La respiración agónica no es respiración eficaz.
+? ¿Cuál es la profundidad correcta en un adulto?
++ Entre 5 y 6 cm
+- Entre 2 y 3 cm
+- 4 cm
+- Más de 8 cm
+! Menos no bombea y más lesiona.
+? Una persona sin entrenamiento presencia un paro. ¿Qué le indicás por teléfono?
++ Compresiones solas, sin parar
+- Nada hasta que llegue la ambulancia
+- Solo ventilaciones
+- Darle agua
+! Es mejor que no hacer nada, y más simple.
+
+# auxilios | Primeros auxilios
+~ Contenido general; hacer un curso práctico certificado.
+Conducta **PAS**: Proteger, Avisar, Socorrer.
+| Situación | Hacer | No hacer |
+| Atragantamiento que tose | Animar a toser | Golpear si tose bien |
+| No puede toser | 5 golpes en la espalda y 5 compresiones abdominales | Barrer con el dedo a ciegas |
+| Hemorragia | Presión directa; torniquete en un miembro si no cede | Aflojar el torniquete |
+| Quemadura | Agua fresca 20 minutos, cubrir limpio | Hielo, pasta dental, romper ampollas |
+| Convulsión | Proteger la cabeza, de costado, tomar el tiempo | Sujetar, poner algo en la boca |
+| Desmayo | Acostar | Sentar enseguida |
+| Hemorragia nasal | Cabeza hacia adelante y apretar 10 minutos | Cabeza hacia atrás |
+En embarazadas y menores de 1 año, las compresiones son en el **tórax**, no en el abdomen.
+Convulsión: llamar si dura más de 5 minutos, se repite, es la primera o hay embarazo o golpe.
+## Quemaduras
+Primer grado: roja. Segundo: ampollas y dolor. Tercero: blanca o negra, sin dolor. **Regla de los nueve** en adultos: cabeza 9 %, cada brazo 9 %, cada pierna 18 %, tronco adelante 18 % y atrás 18 %, genitales 1 %.
+? Un hombre se atraganta, no puede hablar ni toser. ¿Qué hacés?
++ Golpes en la espalda y compresiones abdominales
+- Le das agua
+- Lo acostás
+- Le buscás el objeto con los dedos sin verlo
+! El silencio indica obstrucción completa.
+? Quemadura reciente en la mano con una olla. ¿Qué hacés?
++ Agua fresca corriente durante 20 minutos
+- Hielo directo
+- Manteca o pasta dental
+- Romper la ampolla
+! El hielo agrava el daño.
+? Un adulto tiene quemados todo el brazo derecho y la pierna derecha completa. ¿Qué superficie es?
++ 27 %
+- 18 %
+- 36 %
+- 45 %
+! 9 % del brazo + 18 % de la pierna.
+? Le sangra la nariz. ¿Cómo lo ubicás?
++ Sentado, inclinado hacia adelante, apretando la nariz
+- Acostado boca arriba
+- Con la cabeza hacia atrás
+- De pie, sonándose fuerte
+! Así no traga ni aspira sangre.
+
+# shock | Shock y sepsis
+@ sepsis
+| Tipo | Qué falla | Ejemplo |
+| Hipovolémico | Falta volumen | Hemorragia, diarrea |
+| Cardiogénico | Falla la bomba | Infarto |
+| Distributivo | Vasos dilatados | Séptico, anafiláctico, neurogénico |
+| Obstructivo | Algo traba el paso | Taponamiento, embolia, neumotórax a tensión |
+Signos: pulso rápido, piel fría y pegajosa (caliente al principio en el séptico), relleno capilar mayor de 2 segundos, poca orina, confusión. **La presión baja es un signo tardío.**
+## Sepsis (guía internacional 2026)
+Infección con respuesta que daña los órganos.
+- Medir **lactato**.
+- Hemocultivos cuanto antes, idealmente antes del antibiótico.
+- Antibiótico **dentro de la hora** en el shock o si la sepsis es probable.
+- Cristaloides, al menos **30 ml/kg** en las primeras 3 horas si hay hipoperfusión.
+- Vasopresores si la presión no responde.
+? ¿Qué signo aparece tarde en el shock hemorrágico del adulto joven?
++ La presión baja
+- El pulso rápido
+- La piel fría
+- La ansiedad
+! El cuerpo compensa hasta que no puede más.
+? Anafilaxia es un shock de tipo:
++ Distributivo
+- Hipovolémico
+- Cardiogénico
+- Obstructivo
+! Los vasos se dilatan y pierden líquido.
+? Persona de 70 kg con shock séptico. ¿Cuánto cristaloide inicial, como mínimo, sugiere la guía?
++ 2.100 ml en 3 horas
+- 500 ml en 24 horas
+- 700 ml en 3 horas
+- 7.000 ml en 1 hora
+! 30 × 70 = 2.100 ml, con reevaluación continua.
+? ¿Cuándo se toman los hemocultivos en la sepsis?
++ Cuanto antes, sin retrasar el antibiótico
+- Al tercer día
+- Solo si no hay fiebre
+- Después de 24 horas de antibiótico
+! Lo ideal es antes de la primera dosis.
+
+# triage | Triage y trauma
+~ Los tiempos por color corresponden al sistema de Mánchester; cada guardia usa el suyo.
+| Color | Prioridad | Tiempo orientativo |
+| Rojo | Inmediata | 0 min |
+| Naranja | Muy urgente | 10 min |
+| Amarillo | Urgente | 60 min |
+| Verde | Normal | 120 min |
+| Azul | No urgente | 240 min |
+## Trauma: ABCDE
+**A** vía aérea con control cervical, **B** respiración, **C** circulación y hemorragias, **D** déficit neurológico, **E** exposición y abrigo. En hemorragia masiva, primero se frena el sangrado (**X**ABCDE).
+No se pasa a la letra siguiente sin resolver la anterior.
+## Muchas víctimas (START)
+Camina: verde. No respira tras abrir la vía aérea: negro. Respira más de 30 veces, sin pulso radial o no obedece: rojo. El resto: amarillo.
+Se movilizan en bloque la cabeza, el cuello y el tronco.
+? En trauma, ¿qué significa la C?
++ Circulación y control de hemorragias
+- Conciencia
+- Columna exclusivamente
+- Cirugía
+! La conciencia se evalúa en la D.
+? En un accidente múltiple, una persona no obedece órdenes y respira 26 veces por minuto. ¿Qué color?
++ Rojo
+- Verde
+- Amarillo
+- Negro
+! No obedecer órdenes ya la clasifica en rojo.
+? Un paciente politraumatizado respira con ruido de ronquido. ¿Qué va primero?
++ Abrir la vía aérea cuidando el cuello
+- Medir la presión
+- Revisar la pierna fracturada
+- Pedir radiografías
+! La A va antes que todo lo demás, salvo hemorragia masiva.
+? ¿Qué se previene en la E?
++ La hipotermia
+- La hipertensión
+- La hiperglucemia
+- La fiebre
+! Se destapa para revisar y enseguida se abriga.
+`);
+
+materia('mental', 'Salud mental', 3, `
+# conceptos | Salud mental, ley y derechos
+@ ley26657
+La salud mental es más que no tener un trastorno: incluye poder manejar las tensiones, trabajar y vincularse. Está atravesada por lo social, lo económico y lo cultural.
+## Ley 26.657
+- La persona tiene derecho a atención, a ser informada, a no ser discriminada, a estar acompañada y a que su padecimiento **no se considere inmodificable**.
+- La **internación** es un recurso restrictivo: solo si aporta más beneficios que el resto, lo más **breve** posible. No puede indicarse para resolver problemas sociales o de vivienda.
+- **Involuntaria:** solo con riesgo **cierto e inminente** para sí o para terceros. Requiere dictamen de **dos profesionales de distintas disciplinas**, uno psicólogo o psiquiatra, y se informa al juez en **10 horas**.
+- Se atiende en **hospitales generales**; rechazar a alguien por su problemática es discriminación.
+- El consumo problemático forma parte de la salud mental.
+## Estigma
+Se dice «persona con esquizofrenia», no «esquizofrénico».
+? ¿Cuándo permite la Ley 26.657 una internación involuntaria?
++ Si hay riesgo cierto e inminente para la persona o terceros
+- Si la familia lo pide
+- Si la persona no tiene vivienda
+- Si consumió alcohol alguna vez
+! Además hacen falta dos firmas de distintas disciplinas.
+? ¿En cuánto tiempo se comunica al juez una internación involuntaria?
++ 10 horas
+- 72 horas
+- 7 días
+- No se comunica
+! Lo fija el artículo 21.
+? Un hospital general rechaza a una persona por tener un padecimiento mental. Según la ley:
++ Es un acto discriminatorio
+- Es correcto, corresponde un manicomio
+- Depende de la edad
+- Lo decide enfermería
+! El artículo 28 obliga a la atención en hospitales generales.
+? La internación en salud mental debe ser:
++ Lo más breve posible
+- De al menos seis meses
+- Hasta que la familia decida
+- La primera opción siempre
+! Es un recurso terapéutico restrictivo.
+
+# relacion | Relación terapéutica y comunicación
+Se diferencia de una amistad: tiene un objetivo, un tiempo y límites, y está centrada en la persona.
+**Fases (Peplau):** orientación, identificación, aprovechamiento y resolución.
+| Ayuda | Traba |
+| Preguntas abiertas | «¿Por qué hizo eso?» |
+| Reflejar: «lo noto preocupado» | «No es nada, ya va a pasar» |
+| Silencio con presencia | Cambiar de tema |
+| Aclarar y resumir | Dar consejos personales |
+| Validar la emoción | Discutir un delirio |
+**Transferencia:** la persona pone en vos sentimientos de otra relación. **Contratransferencia:** te pasa a vos. Se habla en equipo.
+## Desescalada
+Distancia, voz baja, manos visibles, frases cortas, opciones reales, salida libre para ambos y ayuda cerca.
+## Cuidarse
+Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
+? «No aguanto más», te dice llorando. ¿Qué respuesta ayuda más?
++ «Estoy acá. ¿Querés contarme qué está pasando?»
+- «No llore, hay gente peor»
+- «¿Por qué se pone así?»
+- «Mañana va a estar mejor, seguro»
+! Acompaña y abre la conversación.
+? Una persona te dice que los médicos quieren envenenarla. ¿Qué hacés?
++ Reconocés su miedo sin discutir ni confirmar la idea
+- Le demostrás que está equivocada
+- Le decís que tiene razón
+- Te reís para distender
+! «Debe ser muy angustiante sentir eso. Acá estás a salvo».
+? Un paciente te pide tu teléfono para seguir siendo amigos. ¿Qué corresponde?
++ Poner un límite con respeto y recordar el rol
+- Dárselo, así confía
+- Ignorarlo
+- Retarlo delante de otros
+! Los límites cuidan a los dos.
+? Alguien levanta la voz y camina agitado. ¿Qué es lo primero?
++ Mantener distancia, hablar bajo y ofrecer opciones
+- Sujetarlo entre varios
+- Gritar más fuerte
+- Encerrarlo con llave
+! La sujeción es el último recurso.
+
+# trastornos | Trastornos frecuentes y su cuidado
+| Cuadro | Claves | Cuidado |
+| Ansiedad, pánico | Palpitaciones, falta de aire, miedo a morir | Quedarse, respirar lento, ambiente tranquilo |
+| Depresión | Tristeza o falta de interés 2 semanas o más | Riesgo suicida, rutina, metas chicas |
+| Bipolar (manía) | Energía excesiva, poco sueño, gasto | Pocos estímulos, comida para llevar, límites |
+| Esquizofrenia | Delirios, alucinaciones, aislamiento | Frases claras, preguntar qué dicen las voces |
+| Trastornos de la alimentación | Miedo a engordar, vómitos | Acompañar comidas, potasio, corazón |
+| Trastorno límite | Impulsos, miedo al abandono | Límites coherentes en el equipo |
+**Síntomas positivos** (se agregan): delirios, alucinaciones. **Negativos** (faltan): apatía, poca expresión.
+**Delirio:** idea falsa firme. **Alucinación:** percibir sin estímulo. **Ilusión:** percibir mal algo real.
+? Ve a alguien donde no hay nada. ¿Qué es?
++ Alucinación
+- Ilusión
+- Delirio
+- Obsesión
+! En la ilusión hay un objeto real mal percibido.
+? Una persona escucha voces. ¿Qué es importante preguntar?
++ Si le ordenan hacerse daño o dañar a otros
+- Si las voces hablan inglés
+- Si puede dejar de oírlas a voluntad
+- Nada, para no darles importancia
+! Las voces que ordenan aumentan el riesgo.
+? Durante un ataque de pánico, lo más útil es:
++ Quedarte y guiar una respiración lenta
+- Dejarla sola para que se calme
+- Explicarle la teoría de la ansiedad
+- Pedirle que corra
+! La presencia tranquila baja la alarma.
+? Una persona en manía no se sienta a comer. ¿Qué ofrecés?
++ Comida que pueda comer caminando
+- Nada hasta que se siente
+- Una comida de cuatro pasos en el comedor lleno
+- Café
+! Gasta mucha energía y se distrae con facilidad.
+
+# suicidio | Riesgo suicida
+~ Lineamientos generales; seguir el protocolo de la institución.
+**Preguntar directamente no da la idea**: alivia y permite ayudar. «A veces, cuando alguien sufre tanto, piensa en morir. ¿Te está pasando?».
+## Qué valorar
+Idea, plan, medio disponible, intentos previos (el factor más importante), consumo, pérdidas recientes, soledad. También lo que protege: vínculos, proyectos, tratamiento.
+> Señales: despedirse, regalar cosas queridas, calma repentina tras una depresión grave.
+## Qué hacer
+- No dejarla sola. Retirar medios (medicamentos, cordones, cortantes).
+- Escuchar sin juzgar, **no prometer secreto**, avisar al equipo y registrar.
+- Observación según indicación y pase de guardia claro.
+- Cuando mejora un antidepresivo puede volver la energía antes que el ánimo: vigilar.
+En la Argentina, el **0800-999-0091** es la línea nacional de urgencias de salud mental: gratuita y las 24 horas. No reemplaza a una guardia. Ante peligro inmediato: 107 o 911.
+? ¿Preguntar por ideas de suicidio aumenta el riesgo?
++ No: abre la posibilidad de pedir ayuda
+- Sí, conviene evitarlo
+- Sí, en adolescentes
+- Solo puede hacerlo un psiquiatra
+! Es un mito que retrasa la ayuda.
+? «Te cuento algo si jurás no decirlo». Sospechás riesgo. ¿Qué respondés?
++ «No puedo guardar algo que ponga en riesgo tu vida, pero te acompaño»
+- «Te lo juro»
+- «Mejor no me cuentes»
+- «Contale a otro»
+! Es honesto y cuida el vínculo.
+? ¿Cuál es el factor que más pesa para un nuevo intento?
++ Un intento previo
+- La edad exacta
+- El color de pelo
+- La profesión
+! Se pregunta siempre.
+? Una persona muy deprimida amanece serena y regala su reloj. ¿Qué hacés?
++ Aumentás la observación y avisás al equipo
+- Lo anotás como mejoría y das el alta
+- Le agradecés el regalo
+- Bajás los controles
+! Puede haber tomado una decisión.
+
+# consumo | Consumo problemático
+~ Contenido general.
+**Uso, abuso y dependencia** no son lo mismo. Se pregunta sin juzgar, como cualquier otro dato.
+- **Tolerancia:** hace falta más para el mismo efecto. **Abstinencia:** malestar al dejar.
+## Abstinencia de alcohol
+| Tiempo desde la última copa | Qué puede pasar |
+| 6–24 h | Temblor, sudor, ansiedad |
+| 12–48 h | Convulsiones |
+| 48–96 h | **Delirium tremens**: confusión, alucinaciones, fiebre, taquicardia |
+Tratamiento médico con benzodiazepinas, líquidos y **tiamina**. Es una urgencia que puede ser mortal.
+## Otras
+- **Opioides:** pupilas chicas, respiración lenta. Abstinencia: pupilas grandes, dolor, diarrea.
+- **Estimulantes (cocaína):** pupilas grandes, presión alta, dolor de pecho.
+**Reducción de daños:** acompañar aunque la persona no quiera o no pueda dejar.
+? Internado hace 3 días, bebía a diario. Está confuso, tiembla, ve insectos y tiene 38,5 °C:
++ Delirium tremens
+- Crisis de pánico
+- Demencia
+- Resfrío
+! Es una emergencia médica.
+? ¿Qué vitamina se indica en el consumo crónico de alcohol?
++ Tiamina
+- Vitamina C
+- Vitamina A
+- Vitamina E
+! Previene la encefalopatía de Wernicke.
+? Pupilas puntiformes y 6 respiraciones por minuto:
++ Sobredosis de opioides
+- Intoxicación con cocaína
+- Abstinencia de alcohol
+- Ataque de pánico
+! Ventilar, avisar y naloxona.
+? La reducción de daños busca:
++ Disminuir riesgos aunque el consumo continúe
+- Exigir abstinencia para atender
+- Castigar las recaídas
+- Aislar a la persona
+! Mantiene el vínculo con el sistema de salud.
+`);
+
+materia('investigacion', 'Investigación y bioestadística', 3, `
+# metodo | Diseño de una investigación
+Idea → pregunta → marco teórico → objetivos → diseño → muestra → datos → análisis → conclusiones.
+| Cuantitativa | Cualitativa |
+| Mide, cuenta | Comprende experiencias |
+| Diseño definido antes | Diseño flexible |
+| Muestra que representa | Muestra según interés, hasta saturar |
+| Encuesta, medición | Entrevista, observación |
+## Tipos
+- **Descriptivo:** cómo es. **Analítico:** busca relaciones.
+- **Transversal:** un momento. **Longitudinal:** a lo largo del tiempo.
+- **Casos y controles:** parte del enfermo y mira hacia atrás. **Cohorte:** parte del expuesto y sigue hacia adelante. **Experimental:** interviene y asigna.
+## Variables
+Independiente (la que influye) y dependiente (la que cambia). Cualitativas: nominal, ordinal. Cuantitativas: discreta, continua.
+## Muestreo
+Probabilístico (simple, sistemático, estratificado, por conglomerados) o no probabilístico (conveniencia, cuotas, intencional).
+## Búsqueda: PICO
+**P**aciente, **I**ntervención, **C**omparación, **O** resultado. Todo estudio con personas pasa por un comité de ética.
+? «Nivel de dolor: leve, moderado, intenso» es una variable:
++ Cualitativa ordinal
+- Cualitativa nominal
+- Cuantitativa continua
+- Cuantitativa discreta
+! Son categorías con orden.
+? Se comparan personas con y sin cáncer de pulmón y se pregunta si fumaron. ¿Qué diseño es?
++ Casos y controles
+- Cohorte
+- Ensayo clínico
+- Estudio de caso
+! Parte de la enfermedad y busca la exposición.
+? Quiero comprender cómo vive la internación una madre. ¿Qué enfoque conviene?
++ Cualitativo
+- Cuantitativo
+- Experimental
+- Ensayo doble ciego
+! Interesa la experiencia, no una cifra.
+? Se elige una persona cada 10 de una lista. ¿Qué muestreo es?
++ Sistemático
+- Por conveniencia
+- Por cuotas
+- Estratificado
+! Usa un intervalo fijo desde un comienzo al azar.
+
+# estadistica | Bioestadística
+## Medidas de posición
+- **Media:** promedio. **Mediana:** valor del medio, ordenados. **Moda:** el que más se repite.
+Con un valor extremo, la mediana representa mejor que la media.
+## Dispersión
+Rango (máximo − mínimo) y **desvío estándar**. En una curva normal, cerca del 68 % está a 1 desvío de la media y el 95 % a 2.
+## Pruebas diagnósticas
+- **Sensibilidad:** detecta a los enfermos. **Especificidad:** reconoce a los sanos.
+- Una prueba muy sensible sirve para **descartar**.
+## Resultados
+**p < 0,05**: sería poco probable ver esa diferencia si no existiera. No mide si es importante. **Intervalo de confianza:** rango compatible con los datos.
+Asociación **no** es causa.
+Gráficos: barras (categorías), histograma (continua), torta (partes de un todo), línea (tiempo).
+? Días de internación: 2, 3, 3, 4, 28. ¿Cuál es la mediana?
++ 3
+- 8
+- 28
+- 4
+! Ordenados, el del medio es 3. La media es 8 por el valor extremo.
+? Una prueba detecta 95 de cada 100 enfermos. ¿Qué es 95 %?
++ La sensibilidad
+- La especificidad
+- La prevalencia
+- La letalidad
+! La especificidad habla de los sanos.
+? ¿Qué gráfico conviene para la temperatura de una semana?
++ De líneas
+- De torta
+- Pictograma
+- De barras apiladas
+! Muestra la evolución en el tiempo.
+? «Donde hay más bomberos hay más daños». ¿Qué muestra?
++ Que una asociación no siempre es causa
+- Que los bomberos causan incendios
+- Que p es menor de 0,05
+- Que la muestra es chica
+! El tamaño del incendio explica las dos cosas.
+`);
+
+materia('gestion', 'Organización y gestión', 3, `
+# sistema | Sistema de salud y gestión de servicios
+~ Basada en los apuntes de la carrera.
+## Tres subsistemas en la Argentina
+- **Público:** nacional, provincial y municipal, para toda la población.
+- **Seguridad social:** obras sociales y PAMI, con aportes del trabajo.
+- **Privado:** prepagas y pago directo.
+## Administración
+**Planificar, organizar, dirigir y controlar.** Eficacia: lograr el objetivo. Eficiencia: lograrlo con buen uso de recursos. Efectividad: que funcione en la vida real.
+Calidad según Donabedian: **estructura, proceso y resultado**.
+## Asignar el cuidado
+| Modelo | Cómo es |
+| Funcional | Cada uno hace una tarea |
+| En equipo | Un grupo atiende a varios, con un líder |
+| Primario o de referencia | Una enfermera es responsable del plan de esa persona |
+## Dotación
+Depende de la complejidad, no solo de las camas. Se contemplan francos, licencias y ausentismo.
+FODA: fortalezas y debilidades (de adentro), oportunidades y amenazas (de afuera).
+? Una enfermera toma signos vitales a toda la sala y otra administra la medicación. ¿Qué modelo es?
++ Funcional
+- Primario
+- De referencia
+- Autocuidado
+! Se divide por tareas; el cuidado puede fragmentarse.
+? El porcentaje de personas con lesiones por presión es un indicador de:
++ Resultado
+- Estructura
+- Presupuesto
+- Oportunidad
+! Muestra el efecto final del cuidado.
+? PAMI pertenece al subsistema:
++ De la seguridad social
+- Privado
+- Municipal
+- Informal
+! Se financia con aportes.
+? «Lograr el objetivo con el menor gasto posible» define:
++ Eficiencia
+- Eficacia
+- Equidad
+- Accesibilidad
+! Eficacia es solo lograr el objetivo.
+
+# liderazgo | Liderazgo, equipo y conflicto
+| Estilo | Rasgo | Útil |
+| Autoritario | Decide solo | Emergencias |
+| Democrático | Decide con el equipo | Trabajo diario |
+| Permisivo | Deja hacer | Equipos muy expertos |
+| Transformacional | Inspira y desarrolla | Cambios |
+## Delegar
+Tarea, persona, circunstancia, indicación y supervisión correctas. **Se delega la tarea, no la responsabilidad.** No se delega la valoración ni lo que excede la competencia de quien recibe.
+## Conflicto
+Hablar en privado, del hecho y no de la persona: «Cuando…, me pasa…, necesito…». Buscar acuerdos.
+## Barreras de comunicación
+Ruido, siglas, jerarquía, apuro, dar por sabido, exceso de información.
+? En un paro cardíaco, ¿qué estilo funciona mejor?
++ Directivo, con roles claros
+- Permisivo
+- Votar cada paso
+- Sin líder
+! Se decide rápido y se comunica con órdenes repetidas en voz alta.
+? Delegaste un control en un auxiliar capacitado. ¿Quién responde por la supervisión?
++ Quien delegó
+- Solo el auxiliar
+- El paciente
+- El turno siguiente
+! La responsabilidad de supervisar no se delega.
+? ¿Cuál es el mejor mensaje a un compañero que llega tarde?
++ «Cuando llegás tarde, el pase se corta. ¿Cómo lo resolvemos?»
+- «Siempre sos un irresponsable»
+- «Le voy a contar a todos»
+- No decir nada y enojarse
+! Describe el hecho, el efecto y busca solución.
+`);
+
+materia('legales', 'Aspectos legales', 3, `
+# ejercicio | Ley 24.004 y su decreto
+@ ley24004, dec2497
+Regula el ejercicio de la enfermería en la jurisdicción nacional. **Las provincias tienen sus propias leyes**: consultá la de donde trabajes.
+## Dos niveles (artículo 3)
+- **Profesional:** aplica conocimientos para identificar y resolver situaciones de salud.
+- **Auxiliar:** técnicas que contribuyen al cuidado, **planificadas y dispuestas** por el nivel profesional y bajo su supervisión.
+## Derechos y obligaciones
+- Derechos: ejercer, negarse por **objeción** si no daña al paciente, y contar con condiciones adecuadas.
+- Obligaciones: respetar la dignidad y la vida, secreto profesional, actualizarse, colaborar en emergencias.
+- Prohibido: delegar en personas no habilitadas, someter a procedimientos que pongan en peligro, anunciarse con engaño.
+Hace falta **matrícula** (artículo 12). No es imputable quien no contó con los elementos para cumplir si está probado (artículo 22).
+## Decreto 2497/93
+Al profesional le corresponden, entre otras: consulta y diagnóstico de enfermería, planificar y supervisar, administrar medicación por orden **escrita, completa, firmada y actualizada**, punciones periféricas, sondas, diálisis. Al auxiliar: higiene, confort, signos vitales, enemas, curaciones simples.
+? ¿Cuántos niveles de ejercicio reconoce la Ley 24.004?
++ Dos: profesional y auxiliar
+- Uno
+- Tres
+- Cinco
+! Lo fija el artículo 3.
+? Un cuidador sin título te ofrece colocar una sonda vesical para ayudarte. Delegarle esa tarea es:
++ Una falta: está prohibido delegar en no habilitados
+- Correcto si lo mirás
+- Correcto si tiene experiencia
+- Obligatorio si faltan manos
+! La responsabilidad seguiría siendo tuya.
+? ¿Cómo debe ser la orden de medicación según el decreto?
++ Escrita, completa, firmada y actualizada
+- Verbal, si hay confianza
+- Escrita, aunque no tenga fecha
+- Enviada por el familiar
+! La verbal queda para emergencias y se escribe enseguida.
+? Trabajás en una provincia con ley propia. ¿Cuál consultás?
++ La provincial, además de conocer la nacional
+- Solo la nacional
+- Ninguna, basta el reglamento interno
+- La de otra provincia
+! El control de la matrícula es provincial.
+
+# responsabilidad | Derechos del paciente y responsabilidad
+@ ley26529, ley26061
+~ Los tipos de responsabilidad son contenido general de la materia.
+## Ley 26.529: derechos
+Asistencia, trato digno, intimidad, confidencialidad, autonomía de la voluntad, información sanitaria e interconsulta.
+La **historia clínica** es obligatoria, cronológica, foliada y completa; su titular es el paciente.
+## Tipos de responsabilidad
+| Tipo | Consecuencia |
+| Civil | Reparar el daño con dinero |
+| Penal | Pena, por delito |
+| Administrativa | Sanción laboral |
+| Profesional o ética | Sanción sobre la matrícula |
+## Culpa
+- **Negligencia:** no hacer lo debido. **Imprudencia:** hacer de más o con apuro. **Impericia:** no saber hacerlo.
+- **Inobservancia:** no cumplir normas o reglamentos.
+**Dolo** es la intención de dañar.
+Lo que mejor te protege: cumplir la norma, comunicar y **registrar**.
+? Una enfermera no controla a un operado en 8 horas, aunque estaba indicado. ¿Qué es?
++ Negligencia
+- Imprudencia
+- Impericia
+- Dolo
+! Omitió lo que debía hacer.
+? Alguien coloca un acceso sin haber aprendido la técnica y lastima. ¿Qué es?
++ Impericia
+- Negligencia
+- Inobservancia de un registro
+- Caso fortuito
+! Falta conocimiento o habilidad.
+? Una persona pide copia de su historia clínica. ¿Qué dice la ley?
++ Tiene derecho y se entrega en 48 horas
+- Solo la recibe con orden judicial
+- La recibe solo el médico
+- Se entrega en un año
+! Es la titular.
+? Según la Ley 26.529, comentar un diagnóstico en el ascensor vulnera:
++ La confidencialidad
+- La interconsulta
+- La autonomía
+- El derecho a la asistencia
+! También la intimidad.
+`);
+
+materia('dialisis', 'Nefrología y diálisis', 4, `
+# hemodialisis | Hemodiálisis
+~ Módulo sobre los apuntes y cursos de diálisis; cotejar con la norma del centro.
+La sangre pasa por un **dializador** que la separa del líquido de diálisis con una membrana semipermeable. Lo habitual son tres sesiones por semana de unas 4 horas.
+## Principios
+- **Difusión:** urea y potasio pasan de donde hay más a donde hay menos.
+- **Ultrafiltración:** el agua sale por diferencia de presión.
+- **Convección:** el agua arrastra solutos.
+## Circuito
+Acceso → línea arterial (roja) → bomba → **heparina** → dializador → cámara venosa con **detector de aire** → línea venosa (azul) → acceso.
+## Cuidados
+- **Antes:** peso, presión, temperatura, acceso, ganancia de peso, revisar máquina y prueba de desinfectante residual.
+- **Durante:** signos vitales cada 30–60 minutos, presiones, alarmas.
+- **Después:** peso, hemostasia, control de presión de pie.
+**Peso seco:** el que se tolera sin exceso de líquido ni síntomas de falta. Ganancia recomendada entre sesiones: en general hasta 4–4,5 % del peso seco.
+Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: seguir la indicación.
+? ¿Qué principio elimina la urea por diferencia de concentración?
++ Difusión
+- Ultrafiltración
+- Ósmosis inversa
+- Coagulación
+! La ultrafiltración retira agua.
+? ¿Qué función tiene la heparina en el circuito?
++ Evitar que la sangre se coagule
+- Bajar el potasio
+- Subir la presión
+- Desinfectar la membrana
+! Se ajusta o se evita si hay riesgo de sangrado.
+? Llega con 73,5 kg y su peso seco es 70 kg. ¿Cuánto líquido ganó, aproximadamente?
++ 3,5 litros
+- 0,35 litros
+- 35 litros
+- 7 litros
+! Un kilo equivale a cerca de un litro.
+? ¿Para qué sirve el detector de aire?
++ Para prevenir una embolia gaseosa
+- Para medir la temperatura
+- Para calcular el peso seco
+- Para medir la glucemia
+! Si detecta burbujas, frena la bomba y cierra la línea venosa.
+
+# accesos | Accesos vasculares para diálisis
+~ Cotejar con la norma del centro.
+| Acceso | Ventaja | Límite |
+| Fístula arteriovenosa (FAV) | Menos infección, dura más. **De elección** | Tarda semanas en madurar |
+| Prótesis | Se usa antes | Más trombosis e infección |
+| Catéter | Uso inmediato | Más infección |
+## Cuidar la fístula
+- **Palpar el frémito** y **oír el soplo** todos los días. Si faltan: trombosis, avisar ya.
+- En ese brazo: ni presión, ni extracciones, ni sueros, ni reloj ajustado, ni cargar peso, ni dormir encima.
+- Lavar antes de la punción, rotar sitios, comprimir sin cortar el flujo.
+## Catéter
+- Solo para diálisis, barbijo para paciente y personal, técnica aséptica, apósito limpio y seco.
+- **Retirar y descartar el sellado de heparina** antes de conectar; nunca infundirlo.
+- Fiebre o escalofríos en la sesión: pensar en bacteriemia.
+> Hemorragia de la fístula: compresión directa y firme, elevar y pedir ayuda.
+? No sentís el frémito de una fístula que ayer funcionaba. ¿Qué hacés?
++ Avisar de urgencia: puede estar trombosada
+- Esperar a la próxima sesión
+- Masajear fuerte
+- Medir la presión en ese brazo
+! El tiempo define si se puede recuperar.
+? ¿Cuál es el acceso de elección a largo plazo?
++ La fístula arteriovenosa propia
+- El catéter femoral
+- El catéter transitorio
+- Una vía periférica
+! Tiene menos infecciones y dura más.
+? Antes de conectar el catéter, el sellado de heparina:
++ Se aspira y se descarta
+- Se infunde lento
+- Se deja si es del mismo día
+- Se diluye con agua
+! Infundirlo puede anticoagular a la persona.
+? ¿Qué consejo es correcto para quien tiene una fístula?
++ No dormir sobre ese brazo
+- Usar pulsera ajustada
+- Medirse la presión en ese brazo
+- Cargar las bolsas con ese brazo
+! Todo lo que comprime puede trombosarla.
+
+# complicaciones | Complicaciones de la hemodiálisis
+~ Cotejar con la norma del centro.
+| Complicación | Signos | Conducta inicial |
+| Hipotensión (la más frecuente) | Mareo, náuseas, sudor, bostezos | Acostar con piernas arriba, bajar o parar la ultrafiltración, volumen según indicación |
+| Calambres | Dolor muscular | Bajar la ultrafiltración, estirar |
+| Desequilibrio | Dolor de cabeza, vómitos, confusión, sobre todo en las primeras sesiones | Bajar el flujo, avisar |
+| Embolia gaseosa | Disnea, tos, dolor de pecho | Parar bomba, clampear, lateral izquierdo con cabeza baja, oxígeno |
+| Hemólisis | Sangre color cereza, dolor | Parar y **no devolver la sangre** |
+| Reacción al dializador | Picazón, falta de aire, al comienzo | Parar, no devolver la sangre |
+| Infección | Fiebre, escalofríos | Cultivos, avisar |
+> Potasio alto antes de la sesión, sobre todo tras el **intervalo largo** del fin de semana: debilidad o arritmia es una urgencia.
+? En la segunda hora bosteza, transpira y tiene TA 82/48. ¿Qué hacés primero?
++ Acostarla con piernas elevadas y frenar la ultrafiltración
+- Aumentar la ultrafiltración
+- Sentarla y darle de comer
+- Desconectarla sin devolver la sangre
+! Es la complicación más común.
+? La sangre de la línea se ve rojo cereza y tiene dolor de pecho. ¿Qué hacés?
++ Parar y no devolver la sangre
+- Devolver la sangre rápido
+- Subir el flujo
+- Dar un analgésico y seguir
+! Los glóbulos rotos liberan potasio.
+? En su primera diálisis tiene dolor de cabeza, vómitos y confusión:
++ Síndrome de desequilibrio
+- Hiperglucemia
+- Embolia gaseosa
+- Alergia alimentaria
+! La urea baja más rápido en la sangre que en el cerebro.
+? ¿Qué día suele haber más riesgo por potasio y líquido?
++ Después del intervalo más largo entre sesiones
+- Al terminar la sesión
+- El día después de dializarse
+- Es igual todos los días
+! Se acumularon más horas.
+
+# peritoneal | Diálisis peritoneal
+~ Cotejar con la norma del centro.
+El **peritoneo** funciona como membrana. Se infunde una solución con glucosa, permanece unas horas y se drena.
+- **Manual (DPCA):** en general 4 cambios por día. **Automatizada (DPA):** una máquina, de noche.
+- Se hace en casa, con más autonomía y dieta algo más libre. Pierde proteínas.
+- Más glucosa en la bolsa, más agua retirada.
+## Técnica
+Ambiente limpio, ventanas cerradas, barbijo, lavado de manos, revisar bolsa (fecha, claridad, concentración), conectar sin tocar, **drenar primero** e infundir después. Solución a temperatura corporal; no usar microondas.
+> **Peritonitis:** líquido **turbio**, dolor abdominal, fiebre. Guardar la bolsa y consultar **el mismo día**.
+Si drena poco: revisar acodaduras, cambiar de posición y tratar la constipación.
+Orificio de salida: limpio y seco, sin tirones.
+? El líquido que drena está turbio y duele la panza. ¿Qué pensás?
++ Peritonitis
+- Drenaje normal
+- Falta de glucosa
+- Exceso de fibra
+! Se guarda la bolsa para analizarla.
+? ¿Qué hace que se retire más agua en un cambio?
++ Una solución con más glucosa
+- Una solución más fría
+- Menos tiempo de lavado de manos
+- Una bolsa más chica
+! La glucosa atrae agua por ósmosis.
+? El drenaje sale lento. ¿Qué revisás primero?
++ Acodaduras, posición y constipación
+- La función del corazón
+- La vacunación
+- La glucemia
+! Son las causas mecánicas más comunes.
+? ¿Cuál es la medida clave para prevenir la peritonitis?
++ Lavado de manos y barbijo en cada conexión
+- Antibióticos todos los días
+- Hacer los cambios al aire libre
+- Usar bolsas más grandes
+! La mayoría entra por contaminación al conectar.
+
+# educar | Dieta, medicación y trasplante renal
+@ ley27447
+~ Solo lo legal del trasplante está cotejado.
+## Alimentación en diálisis
+| Controlar | Dónde está |
+| Potasio | Banana, naranja, papa, tomate, frutos secos |
+| Fósforo | Lácteos, gaseosas cola, embutidos |
+| Sodio | Pan, fiambres, caldos |
+| Líquido | También sopas, gelatina, mate |
+Las verduras hervidas en abundante agua, que se tira, pierden parte del potasio. **La sal sin sodio suele tener potasio: no usar.**
+Líquido diario frecuente: lo que orina más 500 ml, según indicación.
+## Medicación
+- **Quelantes del fósforo:** con las comidas. **Eritropoyetina:** vigilar la presión. **Hierro** endovenoso. **Vitamina D** activa.
+## Trasplante
+Puede ser de donante vivo o fallecido. Inmunosupresores **todos los días a la misma hora, de por vida**.
+Alarma de rechazo: fiebre, dolor en el injerto, menos orina, aumento de peso, creatinina en alza.
+Según la Ley 27.447 la donación es voluntaria, altruista y gratuita.
+? Una persona en diálisis quiere usar sal «sin sodio». ¿Qué le decís?
++ Que la evite, porque suele tener potasio
+- Que la use sin límite
+- Que la use solo de noche
+- Que la mezcle con caldo
+! Puede provocar una arritmia.
+? ¿Cuándo se toma el quelante de fósforo?
++ Con las comidas
+- En ayunas
+- Al acostarse
+- Solo el día de diálisis
+! Atrapa el fósforo de los alimentos.
+? Una persona trasplantada se siente bien y dejó los inmunosupresores. ¿Qué riesgo corre?
++ Rechazo del órgano
+- Ninguno, si pasó un año
+- Hipoglucemia
+- Aumento de defensas beneficioso
+! Se toman de por vida.
+? ¿Qué debe controlarse al usar eritropoyetina?
++ La presión arterial
+- La temperatura
+- El olfato
+- La audición
+! Puede subirla.
+`);

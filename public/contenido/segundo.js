@@ -1,0 +1,939 @@
+materia('farmaco', 'Farmacología y toxicología', 2, `
+# basico | Qué le pasa al medicamento en el cuerpo
+## Farmacocinética: lo que el cuerpo le hace al medicamento
+**A**bsorción, **D**istribución, **M**etabolismo (sobre todo en el hígado) y **E**xcreción (sobre todo por el riñón).
+- **Biodisponibilidad:** la parte que llega a la sangre. Por vena es 100 %.
+- **Primer paso:** el hígado reduce parte de lo que se toma por boca.
+- **Unión a proteínas:** solo actúa la fracción libre. Con albúmina baja hay más efecto.
+- **Semivida:** tiempo en que la concentración baja a la mitad. El nivel estable se alcanza en 4 a 5 semividas.
+## Farmacodinamia: lo que el medicamento le hace al cuerpo
+- **Agonista:** activa el receptor. **Antagonista:** lo bloquea.
+- **Dosis de carga:** más alta, para llegar rápido al efecto. **Mantenimiento:** sostiene el nivel.
+- **Índice terapéutico** = DL50 ÷ DE50. Si es estrecho (digoxina, litio, fenitoína, aminoglucósidos), hay que medir niveles.
+## Efectos
+Adverso (daño no buscado con dosis normal), tóxico (exceso), alérgico (inmunidad), tolerancia (hace falta más dosis) y dependencia.
+? Un medicamento tiene una semivida de 6 horas. ¿Cuánto tarda en llegar a un nivel estable, aproximadamente?
++ De 24 a 30 horas
+- 6 horas
+- 12 horas
+- Una semana
+! Son 4 a 5 semividas.
+? ¿Qué vía tiene una biodisponibilidad del 100 %?
++ Endovenosa
+- Oral
+- Rectal
+- Intramuscular
+! Entra directo a la circulación.
+? ¿Qué significa un índice terapéutico estrecho?
++ La dosis útil está cerca de la tóxica
+- El medicamento actúa pocas horas
+- Se puede dar sin receta
+- No tiene efectos adversos
+! Requiere controles, como con digoxina o litio.
+? Una persona con insuficiencia renal recibe un antibiótico que se elimina por el riñón. ¿Qué riesgo hay?
++ Que se acumule y sea tóxico
+- Que no se absorba
+- Que se elimine demasiado rápido
+- Que cambie de vía de acción
+! Suele necesitar ajuste de dosis o de intervalo.
+? Un medicamento que ocupa el receptor sin activarlo es un:
++ Antagonista
+- Agonista
+- Cofactor
+- Placebo
+! La naloxona, por ejemplo, bloquea los receptores de opioides.
+
+# antibioticos | Antibióticos
+Tratan **bacterias**, no virus. **Bactericida** mata; **bacteriostático** frena.
+| Familia | Ejemplos | A vigilar |
+| Penicilinas | Amoxicilina, ampicilina | Alergia, diarrea |
+| Cefalosporinas | Cefalexina, ceftriaxona | Alergia cruzada posible con penicilina |
+| Carbapenemes | Meropenem | Convulsiones |
+| Aminoglucósidos | Gentamicina, amikacina | Daño de oído y riñón |
+| Glucopéptidos | Vancomicina | Pasar lento (al menos 60 min): enrojecimiento |
+| Macrólidos | Azitromicina, claritromicina | Molestias digestivas, arritmia |
+| Tetraciclinas | Doxiciclina | Fotosensibilidad, manchas en dientes |
+| Quinolonas | Ciprofloxacina | Tendinitis, arritmia |
+| Lincosamidas | Clindamicina | Colitis por *C. difficile* |
+| Nitroimidazoles | Metronidazol | No mezclar con alcohol, gusto metálico |
+## Cuidados
+Preguntar por alergias siempre, tomar cultivos antes si se puede, respetar horarios y completar el tratamiento indicado.
+> La ceftriaxona no se mezcla con soluciones con calcio en la misma vía, y está contraindicada junto con calcio endovenoso en recién nacidos.
+> **Anafilaxia:** ronchas, falta de aire, silbidos, presión baja. Cortar el medicamento, pedir ayuda, adrenalina **intramuscular** en el muslo, acostar con piernas elevadas si tolera, oxígeno.
+? A los 5 minutos de una dosis de penicilina la persona tiene ronchas, silbidos y TA 80/40. ¿Cuál es el medicamento de primera línea?
++ Adrenalina intramuscular
+- Difenhidramina oral
+- Hidrocortisona endovenosa
+- Salbutamol como único tratamiento
+! Los demás ayudan, pero no reemplazan ni demoran la adrenalina.
+? ¿Qué se vigila especialmente con la gentamicina?
++ Audición y función renal
+- Color de los dientes
+- Tendón de Aquiles
+- Glucemia
+! Los aminoglucósidos son ototóxicos y nefrotóxicos.
+? Durante una infusión rápida de vancomicina, la cara y el cuello se ponen rojos. ¿Qué pasó?
++ Una reacción a la velocidad de infusión
+- Una extravasación
+- Una infección del catéter
+- Un efecto esperado que se ignora
+! Se frena o detiene, se avisa y se pasa más lento.
+? Una persona con gripe pide antibióticos. ¿Qué le explicás?
++ Que la gripe es viral y el antibiótico no la mejora
+- Que tome solo dos días
+- Que use los que le sobraron
+- Que lo tome junto con la vacuna
+! El mal uso aumenta la resistencia.
+? ¿Qué se evita durante el tratamiento con metronidazol?
++ El alcohol
+- La leche
+- El sol
+- El agua
+! Puede producir vómitos, rubor y palpitaciones.
+
+# analgesia | Analgésicos, antiinflamatorios y opioides
+| Medicamento | Para qué | A vigilar |
+| Paracetamol | Dolor y fiebre | Daño de hígado: máximo habitual en adultos 4 g/día, menos si hay enfermedad hepática o alcohol |
+| Ibuprofeno, diclofenac, ketorolac | Dolor, inflamación, fiebre | Estómago, riñón, presión |
+| Dipirona | Dolor y fiebre | Baja de presión si pasa rápido; rara vez, caída de glóbulos blancos |
+| Aspirina | Dosis baja: antiagregante | Sangrado. **No** en menores con cuadros virales (síndrome de Reye) |
+| Tramadol | Dolor moderado | Náuseas, convulsiones |
+| Morfina, fentanilo | Dolor intenso | Respiración, sedación, constipación |
+| Corticoides (dexametasona, prednisona) | Inflamación | Glucemia, infecciones, úlcera; no cortar de golpe |
+> Paracetamol en exceso puede destruir el hígado aunque la persona se sienta bien el primer día. El antídoto es la **N-acetilcisteína**.
+Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre turnos.
+? ¿Cuál es el antídoto del paracetamol?
++ N-acetilcisteína
+- Naloxona
+- Atropina
+- Vitamina K
+! Es más eficaz cuanto antes se empieza.
+? Un niño con varicela tiene fiebre. ¿Qué medicamento no se le da?
++ Aspirina
+- Paracetamol
+- Agua
+- Antihistamínico indicado
+! Se asocia al síndrome de Reye.
+? Una persona toma prednisona hace meses y quiere dejarla. ¿Qué le explicás?
++ Que se baja de a poco, con indicación médica
+- Que puede cortarla ese mismo día
+- Que la reemplace por ibuprofeno
+- Que tome dosis doble y corte
+! La glándula suprarrenal está frenada y cortar de golpe es peligroso.
+? Media hora después de la morfina, la persona está muy dormida y respira 7 veces por minuto:
++ Estimularla, dar oxígeno, avisar y preparar naloxona
+- Dejarla descansar, porque no tiene dolor
+- Dar café para despertarla
+- Controlarla otra vez en dos horas
+! Es una depresión respiratoria por opioides.
+
+# cardio | Medicamentos del corazón y la presión
+| Grupo | Ejemplos | Control de enfermería |
+| IECA | Enalapril | Tos seca, potasio alto, hinchazón de labios; no en el embarazo |
+| ARA II | Losartán | Potasio; no en el embarazo |
+| Betabloqueantes | Atenolol, carvedilol, propranolol | Pulso y presión antes de dar; cuidado en asma |
+| Bloqueantes cálcicos | Amlodipina, diltiazem | Edema de tobillos |
+| Diuréticos de asa | Furosemida | Peso, diuresis, **potasio bajo** |
+| Tiazidas | Hidroclorotiazida | Sodio y potasio bajos |
+| Ahorradores de potasio | Espironolactona | **Potasio alto** |
+| Digitálicos | Digoxina | Pulso apical un minuto; toxicidad: náuseas, visión amarilla, arritmia |
+| Nitratos | Nitroglicerina | Dolor de cabeza, presión baja; no con sildenafil |
+| Antiarrítmicos | Amiodarona | Pulso, tiroides, pulmón; proteger del sol |
+Regla práctica: antes de un medicamento que baja el pulso o la presión, **medilos**. Si la frecuencia es menor de 60 o la sistólica menor de 100, consultá según la indicación.
+? Vas a dar digoxina y el pulso apical es de 48. ¿Qué hacés?
++ No la das y consultás
+- La das igual, porque está indicada
+- La das con más agua
+- Das media dosis por tu cuenta
+! La digoxina baja más la frecuencia.
+? Una persona que toma furosemida tiene calambres y debilidad. ¿Qué electrolito puede estar bajo?
++ El potasio
+- El cloruro férrico
+- El fósforo como única causa
+- El yodo
+! Los diuréticos de asa hacen perder potasio.
+? Una persona que toma enalapril tiene los labios hinchados. ¿Qué pensás?
++ Angioedema: es una urgencia
+- Una picadura sin importancia
+- Un efecto esperado que pasa solo
+- Falta de hidratación
+! Puede cerrar la vía aérea.
+? ¿Qué pregunta es clave antes de dar nitroglicerina?
++ Si tomó sildenafil o similares
+- Si comió frutas
+- Si durmió bien
+- Si usa anteojos
+! La combinación puede causar una caída grave de la presión.
+
+# anticoagulantes | Anticoagulantes y antiagregantes
+| Medicamento | Control | Antídoto |
+| Heparina sódica | KPTT | Protamina |
+| Enoxaparina | Según función renal | Protamina (parcial) |
+| Acenocumarol, warfarina | RIN; meta frecuente 2 a 3 | Vitamina K |
+| Rivaroxabán, apixabán, dabigatrán | Función renal | Específicos según el caso |
+| Aspirina, clopidogrel | Sangrado | Sin antídoto específico |
+## Educación
+Cepillo blando, afeitadora eléctrica, avisar antes de cirugías o del dentista, no sumar aspirina ni antiinflamatorios por su cuenta. Con acenocumarol: mantener **estable** el consumo de verduras de hoja verde, no eliminarlas.
+> Alarma: sangrado que no para, orina roja, materia negra, golpe en la cabeza, dolor de cabeza intenso.
+Al aplicar enoxaparina no se quita la burbuja de la jeringa prellenada cuando se da la dosis completa.
+? ¿Con qué análisis se controla el acenocumarol?
++ RIN
+- KPTT
+- Glucemia
+- Creatinina exclusivamente
+! El KPTT controla la heparina sódica.
+? ¿Cuál es el antídoto de la heparina?
++ Protamina
+- Vitamina K
+- Naloxona
+- Flumazenil
+! La vitamina K revierte los cumarínicos.
+? Una persona anticoagulada se golpeó la cabeza y «se siente bien». ¿Qué le indicás?
++ Que vaya a una guardia para evaluación
+- Que espere una semana
+- Que tome aspirina por el dolor
+- Que suspenda toda la medicación para siempre
+! Puede tener un sangrado que se manifieste más tarde.
+? ¿Qué recomendás sobre las verduras verdes a quien toma acenocumarol?
++ Mantener una cantidad parecida todas las semanas
+- No volver a comerlas
+- Comer el doble
+- Comerlas solo crudas
+! Los cambios bruscos de vitamina K modifican el RIN.
+
+# diabetes | Insulinas y antidiabéticos
+| Insulina | Empieza | Pico | Dura |
+| Ultrarrápida (lispro, aspártica) | 10–15 min | 1–2 h | 3–5 h |
+| Corriente o regular | 30–60 min | 2–4 h | 5–8 h |
+| NPH | 1–2 h | 4–10 h | 10–18 h |
+| Glargina, detemir | 1–2 h | casi sin pico | hasta 24 h |
+| Degludec | 1 h aprox. | sin pico | más de 24 h |
+Los tiempos son aproximados y cambian según la marca y la persona.
+## Reglas
+- Solo la **corriente** y las ultrarrápidas pueden ir por vena, con indicación. NPH y glargina, nunca.
+- Mezcla: primero la **transparente** (corriente), después la **turbia** (NPH). La glargina no se mezcla.
+- La NPH se hace rodar entre las manos, no se agita.
+- En uso: a temperatura ambiente hasta 28 días aproximadamente (ver prospecto); la de reserva, en heladera, sin congelar.
+## Por boca
+**Metformina:** molestias digestivas; se suspende antes de algunos contrastes según función renal. **Sulfonilureas** (glibenclamida, gliclazida): riesgo de hipoglucemia. **iSGLT2** (empagliflozina): infecciones genitales.
+? ¿Qué insulina se puede administrar por vía endovenosa?
++ Corriente
+- NPH
+- Glargina
+- Mezcla 70/30
+! Es transparente y de acción rápida.
+? Al mezclar corriente y NPH en una jeringa, ¿cuál se carga primero?
++ La corriente
+- La NPH
+- Es indistinto
+- Nunca se mezclan
+! Así no se contamina el frasco transparente con la turbia.
+? Se aplicó NPH a las 8 de la mañana. ¿Cuándo hay más riesgo de hipoglucemia?
++ Desde el mediodía hasta la tarde
+- A los 10 minutos
+- A las 24 horas
+- No tiene pico
+! El pico aparece entre 4 y 10 horas después.
+? ¿Cuál de estos antidiabéticos provoca hipoglucemia con más frecuencia?
++ Glibenclamida
+- Metformina sola
+- Empagliflozina sola
+- Sitagliptina sola
+! Estimula la secreción de insulina aunque la persona no haya comido.
+
+# digestivo | Medicamentos digestivos y respiratorios
+| Medicamento | Para qué | A vigilar |
+| Omeprazol, pantoprazol | Bajan el ácido | En ayunas, 30 min antes de comer |
+| Sucralfato | Protege la mucosa | Separarlo de otros medicamentos |
+| Metoclopramida | Náuseas | Movimientos involuntarios, inquietud |
+| Ondansetrón | Vómitos | Constipación, arritmia |
+| Lactulosa | Constipación, encefalopatía hepática | Diarrea |
+| Loperamida | Diarrea | No si hay fiebre o sangre |
+| Salbutamol | Abre bronquios (rescate) | Temblor, taquicardia |
+| Ipratropio | Broncodilatador | Boca seca |
+| Budesonida, fluticasona | Antiinflamatorio inhalado | Enjuagar la boca |
+Si se indican los dos, primero el broncodilatador y después el corticoide inhalado.
+La **ranitidina** se retiró de muchos mercados desde 2020 por impurezas; puede figurar en apuntes viejos.
+? Después de metoclopramida, una joven tiene el cuello torcido y la mirada fija hacia arriba. ¿Qué es?
++ Una reacción extrapiramidal
+- Una convulsión febril
+- Un ataque de pánico
+- Un efecto normal
+! Se avisa enseguida; tiene tratamiento.
+? ¿Cuándo se toma el omeprazol?
++ En ayunas, media hora antes del desayuno
+- Al acostarse, con leche
+- Después de almorzar
+- Solo cuando hay dolor
+! Actúa mejor sobre las bombas que activa la comida.
+? ¿Qué efecto esperás después de nebulizar con salbutamol?
++ Temblor leve y aumento del pulso
+- Sueño profundo
+- Pulso lento
+- Fiebre
+! Estimula receptores beta.
+? A una persona con diarrea con sangre y fiebre no se le da:
++ Loperamida
+- Sales de rehidratación
+- Agua segura
+- Paracetamol indicado
+! Frenar el intestino puede agravar una infección.
+
+# snc | Psicofármacos y anestésicos
+| Grupo | Ejemplos | A vigilar |
+| Benzodiazepinas | Diazepam, lorazepam, midazolam | Sedación, respiración, caídas. Antídoto: flumazenil |
+| Antipsicóticos | Haloperidol, risperidona, quetiapina | Rigidez, inquietud, peso, arritmia |
+| Clozapina | — | Glóbulos blancos: hemograma periódico |
+| Antidepresivos ISRS | Sertralina, fluoxetina | Efecto en 2 a 4 semanas; vigilar riesgo suicida al inicio |
+| Estabilizadores | Litio, ácido valproico | Litio: 0,6–1,2 mEq/l; hidratación y sal estables |
+| Antiepilépticos | Fenitoína, levetiracetam | No cortar de golpe; higiene de encías con fenitoína |
+> **Síndrome neuroléptico maligno:** fiebre alta, rigidez, confusión y pulso inestable en quien toma antipsicóticos. Emergencia.
+## Anestésicos
+- **Locales** (lidocaína): con adrenalina no se usan en dedos, nariz ni genitales según la enseñanza clásica. Toxicidad: gusto metálico, zumbido, convulsiones.
+- **Generales:** propofol (baja la presión y la respiración), ketamina, inhalatorios.
+- **Raquídea o peridural:** controlar presión, sensibilidad, movimiento y orina.
+? Una persona con litio tiene vómitos, temblor intenso y confusión. ¿Qué sospechás?
++ Intoxicación por litio
+- Falta de litio
+- Un efecto leve esperado
+- Hipoglucemia segura
+! El rango útil es muy cercano al tóxico; la deshidratación lo eleva.
+? ¿Cuánto tarda en notarse el efecto antidepresivo de la sertralina?
++ De 2 a 4 semanas
+- De 2 a 4 horas
+- Un día
+- Un año
+! Hay que explicarlo para que no abandone el tratamiento.
+? ¿Qué control es obligatorio con la clozapina?
++ Hemograma
+- Radiografía de tórax semanal
+- Audiometría
+- Orina de 24 horas
+! Puede bajar mucho los neutrófilos.
+? Fiebre de 40 °C, rigidez y confusión en una persona que toma haloperidol. ¿Qué hacés?
++ Avisar de urgencia y no dar la próxima dosis
+- Dar la dosis para calmarlo
+- Dar un antitérmico y esperar al turno siguiente
+- Aumentar los líquidos y registrar
+! Puede ser un síndrome neuroléptico maligno.
+
+# toxicologia | Toxicología y antídotos
+~ Las dosis y la elección del antídoto son médicas; verificar con el centro de toxicología.
+## Primeros pasos
+1. Protegerse. 2. Vía aérea, respiración, circulación. 3. ¿Qué, cuánto, cuándo, por dónde? 4. Guardar el envase. 5. Consultar a un centro de toxicología.
+No provocar el vómito, y menos con cáusticos, derivados del petróleo o somnolencia. El carbón activado solo se da con indicación y vía aérea protegida.
+| Tóxico | Antídoto |
+| Opioides | Naloxona |
+| Benzodiazepinas | Flumazenil |
+| Paracetamol | N-acetilcisteína |
+| Organofosforados | Atropina y pralidoxima |
+| Monóxido de carbono | Oxígeno al 100 % |
+| Heparina | Protamina |
+| Acenocumarol, warfarina | Vitamina K |
+| Digoxina | Anticuerpos antidigoxina |
+| Hierro | Deferoxamina |
+| Metanol | Fomepizol o etanol |
+## Organofosforados
+Pupilas chicas, saliva, lágrimas, sudor, diarrea y pulso lento. Sacar la ropa y lavar la piel con protección para no intoxicarse.
+## Animales ponzoñosos
+Calmar, inmovilizar, no cortar ni succionar ni hacer torniquete, y trasladar rápido para el suero específico. Yarará, cascabel, coral; araña de los rincones; escorpión *Tityus*.
+? Un niño tomó lavandina. ¿Qué no se debe hacer?
++ Provocarle el vómito
+- Llamar al centro de toxicología
+- Guardar el envase
+- Controlar cómo respira
+! El cáustico volvería a quemar el esófago.
+? Un trabajador rural tiene pupilas muy chicas, saliva y transpira mucho. ¿Qué tóxico sospechás?
++ Un organofosforado
+- Monóxido de carbono
+- Paracetamol
+- Alcohol etílico
+! Es un cuadro colinérgico; se trata con atropina.
+? Ante una mordedura de yarará, ¿qué corresponde?
++ Inmovilizar y trasladar rápido
+- Hacer un torniquete
+- Cortar y succionar
+- Aplicar hielo directo y esperar
+! El tratamiento es el suero antiofídico.
+? ¿Con qué se trata la intoxicación por monóxido de carbono?
++ Oxígeno al 100 %
+- Carbón activado
+- Atropina
+- Vitamina K
+! Desplaza al monóxido de la hemoglobina. El oxímetro común puede mostrar un valor falsamente normal.
+`);
+
+materia('materno', 'Materno infantil y del adolescente', 2, `
+# embarazo | Control del embarazo
+@ ley25929, vac2026
+~ Lo cotejado son los derechos y las vacunas; los controles clínicos son contenido general.
+## Fecha probable de parto
+Regla de **Naegele**: primer día de la última menstruación + 7 días − 3 meses. La duración es de 40 semanas (280 días). A término: de la 37 a la 41,6.
+| Trimestre | Qué pasa |
+| Primero (hasta 13,6) | Se forman los órganos; náuseas, sueño |
+| Segundo (14 a 27,6) | Se sienten movimientos, entre las semanas 18 y 20 |
+| Tercero (desde 28) | Crece y madura el pulmón |
+## Controles
+Peso, presión, altura uterina, latidos fetales (**110 a 160 por minuto**), movimientos, análisis (grupo y factor, hemograma, glucemia, orina, VIH, sífilis, hepatitis B, toxoplasmosis, Chagas), ecografías.
+- **Ácido fólico** desde antes de concebir: previene defectos del tubo neural. **Hierro** según indicación.
+- Prueba de tolerancia a la glucosa entre las semanas 24 y 28.
+- Rh negativo: gammaglobulina anti-D según indicación, cerca de la semana 28 y después del parto si el bebé es positivo.
+> Signos de alarma: sangrado, pérdida de líquido, dolor de cabeza fuerte, luces en la vista, hinchazón brusca, menos movimientos, fiebre, contracciones antes de la semana 37.
+? Última menstruación: 10 de marzo. ¿Cuál es la fecha probable de parto?
++ 17 de diciembre
+- 3 de diciembre
+- 10 de diciembre
+- 17 de noviembre
+! 10 + 7 = 17; marzo menos 3 meses = diciembre.
+? ¿Qué frecuencia cardíaca fetal es normal?
++ 110 a 160 por minuto
+- 60 a 100 por minuto
+- 80 a 110 por minuto
+- 170 a 200 por minuto
+! Es bastante más rápida que la del adulto.
+? ¿Para qué se indica ácido fólico antes y al inicio del embarazo?
++ Para prevenir defectos del tubo neural
+- Para evitar las náuseas
+- Para subir la presión
+- Para madurar el pulmón
+! El tubo neural se cierra en las primeras semanas.
+? Una embarazada de 33 semanas llama por dolor de cabeza fuerte y «ve lucecitas». ¿Qué le decís?
++ Que vaya ya a la guardia
+- Que descanse y llame mañana
+- Que tome un café
+- Que espere al próximo control
+! Pueden ser signos de preeclampsia grave.
+
+# complicaciones | Complicaciones del embarazo
+| Cuadro | Claves |
+| Preeclampsia | Presión ≥140/90 después de la semana 20 con proteinuria o daño de órganos |
+| Eclampsia | Se suman convulsiones |
+| HELLP | Hemólisis, enzimas hepáticas altas, plaquetas bajas |
+| Diabetes gestacional | Riesgo de bebé grande e hipoglucemia neonatal |
+| Placenta previa | Sangrado rojo, **sin dolor** |
+| Desprendimiento | Sangrado oscuro, **dolor**, útero duro |
+| Embarazo ectópico | Dolor abdominal y sangrado en el primer trimestre |
+| Amenaza de parto prematuro | Contracciones antes de la semana 37 |
+## Sulfato de magnesio
+Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 12–16 por minuto) y diuresis (más de 25–30 ml/h). Antídoto: **gluconato de calcio**.
+> No se hace tacto vaginal si hay sangrado y no se descartó placenta previa.
+En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar duración.
+? Embarazada de 34 semanas con sangrado rojo abundante, sin dolor. ¿Qué cuadro es más probable?
++ Placenta previa
+- Desprendimiento de placenta
+- Embarazo ectópico
+- Parto normal
+! El desprendimiento suele doler y el útero está duro.
+? Recibe sulfato de magnesio y perdió el reflejo rotuliano. ¿Qué significa?
++ Toxicidad: detener, avisar y preparar gluconato de calcio
+- Que la dosis es la correcta
+- Que hay que subir la dosis
+- Que empieza el trabajo de parto
+! Es el primer signo, antes de la depresión respiratoria.
+? ¿Qué diferencia a la eclampsia de la preeclampsia?
++ Las convulsiones
+- La hinchazón de pies
+- La presión de 140/90
+- La proteína en la orina
+! Las otras ya pueden estar en la preeclampsia.
+? Atraso menstrual, dolor intenso en un costado y desmayo. ¿Qué hay que descartar primero?
++ Embarazo ectópico roto
+- Infección urinaria
+- Gastritis
+- Náuseas del embarazo
+! Puede causar una hemorragia interna grave.
+
+# parto | Parto y parto respetado
+@ ley25929
+~ Lo cotejado son los derechos; los tiempos del parto varían según la guía.
+## Períodos
+1. **Dilatación:** hasta 10 cm. Fase activa desde los 5 cm según la OMS. 2. **Expulsivo:** hasta que nace. 3. **Alumbramiento:** sale la placenta, en general antes de 30 minutos. 4. **Primeras dos horas:** máximo riesgo de sangrado.
+El **partograma** registra dilatación, descenso, contracciones y latidos fetales.
+## Ley 25.929
+La persona tiene derecho a ser informada, a la intimidad, a que se respeten sus tiempos, a evitar prácticas sin justificación, a **estar acompañada por quien elija** en el trabajo de parto, parto y posparto, a tener al bebé a su lado y a recibir apoyo para amamantar. El bebé tiene derecho a ser identificado y a estar con su madre. Vale en lo público y en lo privado.
+## Cuidados
+Libre movimiento, líquidos, alivio del dolor, contacto piel con piel, clampeo oportuno del cordón (1 a 3 minutos si el bebé está bien).
+Rotura de bolsa: mirar **color** (verde: meconio), olor, cantidad y controlar los latidos. Si asoma el cordón: elevar la presentación, posición de rodillas y pecho, y pedir ayuda urgente.
+? Una clínica no deja entrar a la pareja al parto «por norma interna». Según la Ley 25.929:
++ Tiene derecho a estar acompañada por quien elija
+- Es decisión exclusiva de la clínica
+- Solo vale en hospitales públicos
+- Solo si el parto es vaginal
+! La ley alcanza al trabajo de parto, parto y posparto, en ambos ámbitos.
+? Se rompe la bolsa y el líquido es verdoso. ¿Qué indica?
++ Presencia de meconio: controlar latidos y avisar
+- Líquido normal a término
+- Infección urinaria
+- Que el bebé ya nació a la pelvis
+! Puede ser signo de sufrimiento fetal.
+? ¿Qué período del parto termina con la salida de la placenta?
++ El alumbramiento
+- La dilatación
+- El expulsivo
+- La fase latente
+! Después siguen las dos horas de mayor vigilancia.
+? ¿Qué beneficio tiene el contacto piel con piel inmediato?
++ Mantiene el calor y favorece la lactancia
+- Evita las vacunas del nacimiento
+- Reemplaza la identificación
+- Acelera la caída del cordón
+! También estabiliza la glucemia y el vínculo.
+
+# puerperio | Puerperio y hemorragia posparto
+@ hpp
+Desde el parto hasta unas seis semanas. Se controla: útero, loquios, mamas, herida, orina, piernas y ánimo.
+## Loquios
+Rojos (días 1–3), rosados o marrones (4–10), blancos (hasta 3–6 semanas). Mal olor: infección.
+## Hemorragia posparto
+Definición clásica: 500 ml o más. En 2025 la OMS propuso **actuar desde los 300 ml si hay signos vitales alterados**, sin esperar a los 500.
+Causas, las 4 T: **T**ono (la más frecuente: útero blando), **T**rauma, **T**ejido (restos) y **T**rombina (coagulación).
+- Masaje uterino, oxitocina, ácido tranexámico, líquidos, revisar el canal y pedir ayuda: todo junto, no de a uno.
+- Vaciar la vejiga: llena, no deja contraer el útero.
+- La prevención es **oxitocina 10 UI** en todos los partos, según la OMS.
+## Ánimo
+Tristeza leve los primeros días es común. Si dura **más de dos semanas** o hay ideas de daño: depresión posparto, consulta urgente.
+? A la hora del parto, el útero está blando y el sangrado aumenta. ¿Qué hacés primero?
++ Masaje uterino y pedir ayuda
+- Aplicar una toalla y esperar
+- Hacerla caminar
+- Darle el desayuno
+! La falta de tono es la causa más frecuente.
+? El útero está desviado a la derecha y por encima del ombligo. ¿Qué pensás?
++ Que la vejiga está llena
+- Que hay otro bebé
+- Que es una posición normal
+- Que hay apendicitis
+! Ayudarla a orinar y volver a controlar.
+? Con 350 ml de sangrado, TA 88/50 y FC 118 después del parto, según la OMS 2025:
++ Hay que actuar ya, sin esperar a los 500 ml
+- Es normal hasta los 500 ml
+- Se controla en 4 horas
+- Solo se registra
+! Los signos vitales alterados desde 300 ml activan la respuesta.
+? Tres semanas después del parto llora todo el día y dice que no puede cuidar al bebé. ¿Qué corresponde?
++ Evaluación urgente por posible depresión posparto
+- Tranquilizarla: les pasa a todas
+- Sugerirle que duerma más
+- Esperar a los seis meses
+! Pasadas las dos semanas ya no es una tristeza pasajera.
+
+# recien | Recién nacido
+@ vac2026
+~ Lo cotejado son las vacunas; los valores de referencia son orientativos.
+## Apgar, al minuto y a los 5 minutos
+**A**specto (color), **P**ulso, **G**esto (irritabilidad), **A**ctividad (tono) y **R**espiración: 0 a 2 cada uno. De 7 a 10, bien. La reanimación **no espera** al Apgar.
+## Valores
+| Peso | 2.500–4.000 g |
+| Talla | alrededor de 50 cm |
+| Perímetro cefálico | 33–36 cm |
+| Frecuencia cardíaca | 120–160 por minuto |
+| Respiración | 40–60 por minuto |
+| Temperatura axilar | 36,5–37,5 °C |
+## Cuidados inmediatos
+Secar y abrigar, piel con piel, identificación doble, **vitamina K** intramuscular (previene sangrado), profilaxis ocular, hepatitis B en 12 horas y BCG antes del alta.
+**Pesquisa neonatal** (talón): hipotiroidismo, fenilcetonuria, fibrosis quística y otras, idealmente entre las 48 horas y el quinto día.
+## Ictericia
+En las **primeras 24 horas** siempre es patológica. En luminoterapia: ojos cubiertos, piel expuesta, hidratación y temperatura.
+Pierde hasta 7–10 % del peso y lo recupera cerca de los 10–14 días.
+> Dormir **boca arriba**, en superficie firme, sin almohadas ni juguetes, en la habitación de los padres pero en su propia cuna.
+? Al minuto: pulso 110, llanto débil, algo de flexión, mueca y cuerpo rosado con manos azules. ¿Qué Apgar tiene?
++ 6
+- 4
+- 8
+- 10
+! Pulso 2, respiración 1, tono 1, irritabilidad 1, color 1: suma 6.
+? Un bebé está amarillo a las 14 horas de vida. ¿Qué significa?
++ Es patológico y debe evaluarse ya
+- Es ictericia fisiológica
+- Es por la leche materna
+- Se resuelve con sol en la ventana
+! La fisiológica aparece después de las 24 horas.
+? ¿Para qué se aplica vitamina K al nacer?
++ Para prevenir hemorragias
+- Para prevenir infecciones
+- Para mejorar la vista
+- Para madurar el pulmón
+! El bebé nace con poca y su intestino todavía no la produce.
+? ¿En qué posición debe dormir un bebé?
++ Boca arriba
+- Boca abajo
+- De costado con almohadón
+- Semisentado en la cama de los padres
+! Reduce el riesgo de muerte súbita.
+
+# lactancia | Lactancia y alimentación
+Leche materna **exclusiva hasta los 6 meses** y después, con otros alimentos, hasta los 2 años o más. A libre demanda.
+- **Calostro:** primeros días; poco volumen y muchas defensas.
+- **Prolactina:** produce. **Oxitocina:** expulsa.
+## Buena prendida
+Boca bien abierta, labio inferior hacia afuera, mentón tocando el pecho, más areola visible arriba que abajo, sin dolor. Barriga con barriga.
+Está comiendo bien si moja 6 o más pañales por día y sube de peso.
+## Problemas
+- **Grietas:** corregir la prendida, aplicar leche propia y dejar secar.
+- **Mastitis:** dolor, zona roja, fiebre. **Seguir amamantando**, consultar.
+## Conservar leche extraída
+Valores habituales: hasta 4 horas a temperatura ambiente, 4 días en heladera (al fondo) y 6 meses en congelador. No recalentar ni usar microondas.
+## Contraindicaciones
+Son pocas: VIH de la madre en la Argentina (se evalúa con el equipo tratante), galactosemia del bebé, algunos medicamentos.
+? Una madre con mastitis pregunta si debe dejar de dar el pecho. ¿Qué le decís?
++ Que siga amamantando y consulte
+- Que suspenda hasta curarse
+- Que dé solo del otro pecho por un mes
+- Que pase a leche de fórmula
+! Vaciar la mama ayuda a la recuperación.
+? ¿Qué hormona hace salir la leche?
++ La oxitocina
+- La prolactina
+- La progesterona
+- La insulina
+! La prolactina la produce.
+? ¿Hasta qué edad se recomienda lactancia exclusiva?
++ 6 meses
+- 3 meses
+- 9 meses
+- 12 meses
+! Desde ahí se suman otros alimentos sin dejar el pecho.
+? ¿Qué indica una buena prendida?
++ Mentón apoyado, boca abierta y sin dolor
+- Solo el pezón dentro de la boca
+- Mejillas hundidas y chasquidos
+- Dolor durante toda la toma
+! Los chasquidos y el dolor indican que hay que corregirla.
+
+# nino | Crecimiento, desarrollo y niño enfermo
+~ Los valores por edad cambian según la tabla usada; no se encontró una tabla oficial de la Sociedad Argentina de Pediatría.
+## Pautas del desarrollo (aproximadas)
+| Edad | Hito |
+| 2 meses | Sonrisa social |
+| 4 meses | Sostiene la cabeza |
+| 6 meses | Se sienta con apoyo |
+| 9 meses | Gatea, pinza inferior |
+| 12 meses | Primeros pasos, primeras palabras |
+| 2 años | Frases de dos palabras |
+Peso: se duplica a los 5–6 meses y se triplica al año.
+| Edad | Pulso | Respiración |
+| Recién nacido | 120–160 | 40–60 |
+| 1 año | 100–150 | 25–40 |
+| 5 años | 80–120 | 20–25 |
+| 12 años | 60–100 | 15–20 |
+## Dificultad respiratoria
+Aleteo nasal, tiraje, quejido, respiración rápida. **Bronquiolitis:** menores de 2 años, sobre todo por virus sincicial respiratorio. Oxígeno, hidratación, posición, aspirar la nariz.
+## Deshidratación
+Ojos hundidos, llanto sin lágrimas, pliegue, boca seca, menos pañales, fontanela hundida. Leve o moderada: **sales de rehidratación oral**, de a poco y seguido.
+## Convulsión febril
+De costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5 minutos: emergencia.
+? Un bebé de 5 meses tiene tiraje, aleteo nasal y 68 respiraciones por minuto. ¿Qué hacés?
++ Avisar ya: tiene dificultad respiratoria importante
+- Darle el biberón acostado
+- Esperar a que duerma
+- Darle un jarabe para la tos
+! Alimentarlo así puede hacer que aspire.
+? ¿Cuál es la primera opción para un niño con deshidratación leve que tolera líquidos?
++ Sales de rehidratación oral en pequeños sorbos
+- Gaseosa cola
+- Suero endovenoso siempre
+- Jugo con azúcar
+! Las bebidas azucaradas pueden empeorar la diarrea.
+? Un niño convulsiona con fiebre. ¿Qué no hacés?
++ Ponerle algo entre los dientes
+- Ubicarlo de costado
+- Medir cuánto dura
+- Alejar objetos
+! Puede lastimarlo u obstruir la vía aérea.
+? ¿A qué edad un bebé suele triplicar el peso de nacimiento?
++ Cerca del año
+- A los 3 meses
+- A los 6 meses
+- A los 3 años
+! Lo duplica a los 5 o 6 meses.
+
+# adolescencia | Adolescencia, salud sexual y violencia
+@ ley25673, ley26061
+~ Los métodos anticonceptivos y el Código Civil no se cotejaron con una fuente primaria.
+La OMS ubica la adolescencia entre los 10 y los 19 años. Hay cambios del cuerpo, identidad, grupo de pares y búsqueda de autonomía.
+## Atención
+Espacio **confidencial**, tiempo a solas, sin juzgar. Según el Código Civil y Comercial, entre 13 y 16 años pueden decidir tratamientos no invasivos ni riesgosos, y desde los 16 deciden como adultos sobre el cuidado de su cuerpo.
+La Ley 25.673 garantiza información, orientación y métodos anticonceptivos a toda la población, sin discriminación.
+## Métodos
+| Método | Dato |
+| Preservativo | El único que además previene infecciones |
+| Implante, DIU | Larga duración, muy eficaces |
+| Pastillas | Todos los días |
+| Inyectable | Mensual o trimestral |
+| Anticoncepción de emergencia | Cuanto antes, hasta 5 días según el tipo |
+## Vulneración de derechos
+El artículo 30 de la Ley 26.061 obliga al personal de salud a **comunicar** a la autoridad de protección la vulneración de derechos de una niña, niño o adolescente.
+Señales: lesiones en distintas etapas, relato que no coincide, miedo, regresiones. Escuchar, creer, no interrogar varias veces, registrar textual y activar el protocolo.
+? ¿Qué método previene el embarazo y también infecciones?
++ El preservativo
+- El DIU
+- El implante
+- Las pastillas
+! Puede combinarse con otro método.
+? Notás en un niño moretones de distintos colores y un relato que no coincide. ¿Qué corresponde?
++ Registrar y comunicar a la autoridad de protección
+- Pedir explicaciones a los padres y cerrar el tema
+- Esperar a tener pruebas seguras
+- Contarlo solo en el pase de guardia
+! Es un deber legal; no hace falta certeza.
+? Una adolescente de 15 años consulta sola por anticoncepción. ¿Qué hacés?
++ Le das información y atención confidencial
+- Le pedís que vuelva con su madre
+- Llamás a la escuela
+- Le decís que es muy chica
+! Tiene derecho a la información y a decidir según su autonomía progresiva.
+? ¿Entre qué edades ubica la OMS la adolescencia?
++ 10 a 19 años
+- 13 a 21 años
+- 8 a 14 años
+- 15 a 25 años
+! Es la definición más usada en salud pública.
+`);
+
+materia('nutricion', 'Nutrición humana', 2, `
+# nutrientes | Nutrientes y energía
+@ gapa
+~ De las Guías Alimentarias se confirmaron el agua, la actividad física y los grupos; las recomendaciones de porcentajes son generales.
+| Nutriente | Energía | Función |
+| Hidratos de carbono | 4 kcal/g | Energía principal |
+| Proteínas | 4 kcal/g | Construyen y reparan |
+| Grasas | 9 kcal/g | Reserva, hormonas, vitaminas liposolubles |
+| Alcohol | 7 kcal/g | No es un nutriente |
+Distribución frecuente: hidratos 45–65 %, grasas 20–35 %, proteínas 10–35 %.
+## Fibra y agua
+- **Soluble** (avena, legumbres): baja colesterol y glucemia. **Insoluble** (salvado, verduras): ayuda al tránsito.
+- El agua es cerca del 60 % del cuerpo adulto. Las guías argentinas recomiendan **8 vasos por día** de agua segura.
+## Guías Alimentarias para la Población Argentina
+Alimentos de todos los grupos y al menos 30 minutos diarios de actividad física. Más verduras y frutas, legumbres y cereales integrales; menos sal, azúcar y ultraprocesados.
+? ¿Cuántas kilocalorías aportan 10 g de grasa?
++ 90
+- 40
+- 70
+- 10
+! 9 kcal por gramo.
+? Una porción tiene 30 g de hidratos, 10 g de proteína y 5 g de grasa. ¿Cuántas kilocalorías aporta?
++ 205
+- 180
+- 405
+- 145
+! 120 + 40 + 45 = 205.
+? ¿Qué tipo de fibra ayuda a bajar el colesterol?
++ La soluble
+- La insoluble
+- La animal
+- Ninguna
+! Está en la avena, las legumbres y algunas frutas.
+? ¿Cuántos vasos de agua diarios recomiendan las guías argentinas?
++ 8
+- 2
+- 4
+- 15
+! Es uno de los diez mensajes principales.
+
+# vitaminas | Vitaminas y minerales
+| Vitamina | Sirve para | Si falta |
+| A | Vista, piel | Ceguera nocturna |
+| D | Calcio y hueso | Raquitismo, osteomalacia |
+| E | Antioxidante | Problemas neurológicos (raro) |
+| K | Coagulación | Sangrado |
+| C | Colágeno, absorbe hierro | Escorbuto |
+| B1 | Energía, nervio | Beriberi, encefalopatía de Wernicke |
+| B9 (fólico) | Células nuevas | Anemia, defectos del tubo neural |
+| B12 | Sangre y nervios | Anemia y hormigueos |
+**Liposolubles:** A, D, E y K; se acumulan. **Hidrosolubles:** C y grupo B.
+| Mineral | Fuente | Dato |
+| Hierro | Carnes, legumbres | Mejor con vitamina C; peor con té, café, mate y lácteos |
+| Calcio | Lácteos | Necesita vitamina D |
+| Sodio | Sal, procesados | OMS: menos de 5 g de sal por día |
+| Potasio | Frutas, verduras, legumbres | Se limita en enfermedad renal avanzada |
+| Yodo | Sal yodada | Previene el bocio |
+La B12 está solo en alimentos de origen animal: quien sigue una dieta vegana necesita suplemento.
+? ¿Con qué conviene acompañar las lentejas para absorber mejor el hierro?
++ Con una fruta cítrica
+- Con té negro
+- Con un vaso de leche
+- Con mate
+! La vitamina C mejora la absorción del hierro vegetal.
+? ¿Cuáles son las vitaminas liposolubles?
++ A, D, E y K
+- B y C
+- C, D y K
+- A, B, C y D
+! Se guardan en la grasa y pueden ser tóxicas en exceso.
+? ¿Qué vitamina debe suplementar una persona vegana?
++ B12
+- C
+- K
+- A
+! Su falta causa anemia y daño nervioso.
+? Una persona con alcoholismo, confusión y marcha inestable puede tener falta de:
++ Vitamina B1
+- Vitamina K
+- Vitamina C
+- Yodo
+! Se da tiamina antes o junto con la glucosa.
+
+# dietas | Dietas hospitalarias y terapéuticas
+| Dieta | Para quién |
+| Líquida clara | Posoperatorio inicial, preparación de estudios |
+| Blanda | Problemas digestivos |
+| Hiposódica | Hipertensión, insuficiencia cardíaca |
+| Para diabetes | Hidratos repartidos, pocos azúcares |
+| Astringente | Diarrea |
+| Rica en fibra | Constipación |
+| Sin TACC | Celiaquía: sin trigo, avena, cebada ni centeno |
+| Renal | Control de sodio, potasio, fósforo y líquidos |
+La dieta en diálisis tiene **más** proteína que la de la etapa previa, porque se pierde en el tratamiento.
+## Celiaquía
+Es de por vida. La contaminación cruzada importa: utensilios, tostadora y aceite propios. Los productos aptos llevan el logo **Sin TACC**.
+## Disfagia
+Tos al tragar, voz húmeda, babeo. Sentado a 90°, bocados chicos, espesante según indicación, 30 minutos sentado después. No usar sorbete sin evaluación.
+? ¿Qué puede comer una persona celíaca?
++ Arroz y maíz certificados sin TACC
+- Pan de centeno
+- Galletitas de avena común
+- Sémola de trigo
+! Trigo, avena, cebada y centeno están excluidos.
+? Una persona tose cada vez que toma agua. ¿Qué hacés?
++ Suspendés la vía oral y pedís que evalúen la deglución
+- Le das agua con sorbete
+- Le das comida más seca
+- La acostás para que trague mejor
+! Hay riesgo de neumonía por aspiración.
+? ¿Qué dieta se indica en insuficiencia cardíaca?
++ Hiposódica
+- Astringente
+- Rica en sodio
+- Líquida clara permanente
+! El sodio retiene agua.
+? Comparada con la etapa previa, una persona en hemodiálisis suele necesitar:
++ Más proteínas
+- Menos proteínas
+- Ninguna proteína animal
+- Más potasio
+! Pierde aminoácidos en cada sesión.
+
+# soporte | Valoración nutricional y soporte
+## Índice de masa corporal
+Peso (kg) ÷ talla² (m). Bajo peso <18,5; normal 18,5–24,9; sobrepeso 25–29,9; obesidad desde 30. No distingue músculo de grasa.
+Perímetro de cintura de mayor riesgo: más de 102 cm en varones y 88 cm en mujeres (valores muy usados).
+Pérdida de peso sin buscarla: más de 5 % en 3 meses o 10 % en 6 meses es alarma.
+## Nutrición enteral
+Por sonda u ostomía, si el intestino funciona.
+- Cabecera a **30–45°**, comprobar la posición, lavar con agua, fórmula a temperatura ambiente.
+- Complicaciones: aspiración, diarrea, sonda tapada.
+## Nutrición parenteral
+Por vena, cuando el intestino no puede usarse. Suele ir por vía **central** y exclusiva.
+- Asepsia estricta, glucemia, cambio de equipo cada 24 horas según norma.
+- No suspender de golpe: riesgo de hipoglucemia.
+**Síndrome de realimentación:** al volver a comer después de un ayuno largo bajan fósforo, potasio y magnesio. Se empieza de a poco.
+? ¿Cuál es la principal ventaja de la nutrición enteral sobre la parenteral?
++ Mantiene activo el intestino, con menos riesgo de infección
+- No necesita controles
+- Puede darse sin sonda ni ostomía
+- Aporta más calorías siempre
+! Si el intestino funciona, se usa.
+? Se terminó la bolsa de nutrición parenteral y no hay otra. ¿Qué riesgo hay si se corta de golpe?
++ Hipoglucemia
+- Hiperglucemia inmediata
+- Hipertensión
+- Constipación
+! Se consulta por una solución glucosada mientras llega la nueva.
+? ¿A cuántos grados va la cabecera durante la alimentación por sonda?
++ Entre 30 y 45
+- 0
+- 10
+- 90 siempre
+! Disminuye el riesgo de aspiración.
+? Una persona bajó de 60 a 53 kg en 5 meses sin proponérselo. ¿Qué hacés?
++ Avisás: es una pérdida mayor al 10 %
+- La felicitás por el descenso
+- Lo anotás sin comunicarlo
+- Le indicás una dieta por tu cuenta
+! Perdió casi 12 % de su peso.
+`);
+
+materia('antropologia', 'Antropología social y cultural', 2, `
+# cultura | Cultura, salud y cuidado
+@ ley26743
+~ Solo la identidad de género está cotejada con la ley; el resto es contenido general.
+**Cultura** es lo que se aprende y se comparte: valores, creencias, comida, lenguaje, formas de curarse y de morir. No es algo fijo ni solo de «los otros»: el hospital también tiene la suya.
+| Concepto | Qué es |
+| Etnocentrismo | Juzgar otra cultura con la propia como medida |
+| Relativismo cultural | Entender las prácticas en su contexto |
+| Interculturalidad | Diálogo e intercambio en igualdad |
+| Estereotipo | Idea simple y rígida sobre un grupo |
+## Tres formas de nombrar el malestar
+- *Disease*: la enfermedad según la medicina.
+- *Illness*: lo que vive la persona.
+- *Sickness*: lo que la sociedad le asigna.
+Leininger propone **preservar** las prácticas que ayudan, **negociar** las que se pueden adaptar y **reestructurar** con respeto las que dañan.
+## En la práctica
+Preguntá: ¿qué cree que causó su problema?, ¿qué hizo para aliviarlo?, ¿hay algo que debamos respetar? Usá intérprete, no a un hijo menor. La Ley 26.743 ampara el trato según la **identidad de género** y el nombre elegido.
+? Una mujer pide que la revise otra mujer por sus creencias. ¿Qué hacés?
++ Buscás la forma de respetar su pedido
+- Le explicás que en el hospital mandan las normas
+- Hacés el control igual, rápido
+- La anotás como paciente difícil
+! Es un cuidado culturalmente adecuado.
+? «Esa gente no se cuida porque no quiere». Esta frase muestra:
++ Etnocentrismo y prejuicio
+- Relativismo cultural
+- Empatía
+- Interculturalidad
+! Juzga sin conocer condiciones ni motivos.
+? Una familia usa un té inofensivo junto con el tratamiento. Según Leininger, conviene:
++ Preservar la práctica y verificar que no interfiera
+- Prohibirla
+- Reemplazar el tratamiento por el té
+- Ignorar el dato
+! Hay que preguntar qué hierba es, porque algunas interactúan con medicamentos.
+? Una persona trans figura con otro nombre en su DNI. ¿Cómo la llamás?
++ Por el nombre que ella elige
+- Por el nombre del documento
+- Por el número de cama
+- Evitás nombrarla
+! El trato digno según la identidad de género es un derecho.
+`);
+
+materia('ingles', 'Inglés técnico', 2, `
+# lectura | Leer inglés de salud
+No hace falta traducir palabra por palabra. Primero mirá título, resumen, tablas y palabras parecidas al español.
+## Palabras engañosas
+| Inglés | Parece | Significa |
+| constipated | constipado | con constipación intestinal |
+| drug | droga | medicamento (también droga) |
+| intoxicated | intoxicado | ebrio, en muchos contextos |
+| discharge | descarga | alta; también secreción |
+| actual | actual | real |
+| sensible | sensible | sensato |
+| embarrassed | embarazada | avergonzado |
+## Partes que ayudan
+**-itis** inflamación, **-ectomy** extirpación, **-ostomy** abertura, **-emia** en la sangre, **hyper-** alto, **hypo-** bajo, **tachy-** rápido, **brady-** lento.
+## Abreviaturas
+BP presión, HR frecuencia cardíaca, RR respiratoria, NPO nada por boca, PRN si hace falta, BID dos veces por día, TID tres, SOB falta de aire, IV endovenoso.
+? «Patient discharged home at 10 a.m.» significa:
++ El paciente se fue de alta a las 10
+- El paciente tuvo secreciones a las 10
+- El paciente ingresó a las 10
+- El paciente se descompensó a las 10
+! En este contexto, *discharge* es alta.
+? «NPO after midnight» quiere decir:
++ Nada por boca desde la medianoche
+- Medicación a la medianoche
+- Sin visitas de noche
+- Control de presión a medianoche
+! Es una indicación prequirúrgica común.
+? «Give 1 tablet PRN for pain» indica:
++ Un comprimido si hay dolor
+- Un comprimido cada 8 horas
+- Un comprimido antes de dormir
+- Un comprimido por vía rectal
+! PRN es «según necesidad».
+? El sufijo -ectomy significa:
++ Extirpación
+- Inflamación
+- Abertura
+- Dolor
+! *Appendectomy*: extirpación del apéndice.
+`);

@@ -1,0 +1,43 @@
+# Tres Turnos
+
+App para estudiar enfermería. Funciona en el teléfono y en la computadora, también sin internet. No pide cuenta ni guarda datos fuera del navegador.
+
+- **Clases:** materias de los tres años, más nefrología y diálisis, con preguntas y repaso espaciado.
+- **Práctica:** exámenes simulados, cálculos paso a paso, casos con decisiones, procedimientos para ordenar, lectura de signos vitales y láminas.
+- **Consulta:** medicamentos, análisis, vacunas 2026, escalas, glosario y siglas, con buscador.
+
+Es material de estudio. **No lo revisó un docente** y no reemplaza las normas de una institución ni una indicación profesional. Cada clase dice con qué fuente se cotejó o si está «sin cotejar».
+
+## Usarla en la computadora
+
+```
+node tests/servidor.mjs
+```
+
+Después abrir http://localhost:8140
+
+## Cómo está hecha
+
+`public/` es todo lo que se publica: HTML, CSS y JavaScript sin dependencias ni compilación.
+
+| Archivo | Qué tiene |
+| --- | --- |
+| `core.js` | Lógica: lectura del contenido, repaso, cálculos, puntajes |
+| `contenido/` | Clases, casos, procedimientos, consulta y fuentes. El formato de las clases está explicado en `core.js` |
+| `laminas.js` | Dibujos |
+| `app.js`, `app.css` | Pantallas |
+| `sw.js` | Uso sin internet. Subir el número de versión en cada cambio |
+
+## Pruebas
+
+```
+node tests/contenido.mjs
+node tests/calculos.mjs
+node tests/recorrido.mjs
+```
+
+La última necesita Playwright (`npm i playwright`).
+
+## Publicar
+
+Cloudflare Pages: sin comando de compilación, carpeta de salida `public`.
