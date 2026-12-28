@@ -83,6 +83,339 @@ Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, or
 - Beber poco líquido
 ! Con buen control del dolor respira y tose mejor.
 
+# esterilizacion | Esterilización y sus controles
+@ fuller8, res1547
+~ Los tiempos y temperaturas de cada equipo no están: los fijan el fabricante y la central de esterilización. El libro es de 2012; los controles se compararon con la guía nacional de 2007.
+Esterilizar es eliminar toda forma de vida, esporas incluidas. A simple vista no se nota: por eso se controla cada ciclo.
+## El camino del instrumental
+1. Limpiar. 2. Secar y revisar. 3. Armar y envolver. 4. Esterilizar. 5. Guardar. 6. Revisar el paquete antes de abrirlo.
+> Lo que está sucio no se esteriliza: la suciedad protege a los gérmenes. Primero se limpia.
+## Métodos
+| Método | Para qué | Cuidado |
+| Vapor a presión (autoclave) | Lo que soporta calor y humedad | Es el más usado; el paquete debe salir seco |
+| Calor seco | Lo que no puede mojarse | Más lento |
+| Óxido de etileno | Lo que no soporta calor | Gas tóxico: hay que airear el material |
+| Plasma de peróxido de hidrógeno | Lo que no soporta calor | No sirve para todos los materiales |
+## Cómo cargar el autoclave
+El vapor tiene que tocar todo. Paquetes flojos, sin apretar y sin tocar las paredes. Una carga muy compacta deja bolsas de aire.
+## Tres controles, tres preguntas
+| Control | Qué responde | Cada cuánto |
+| Físico | ¿El equipo llegó a la temperatura, la presión y el tiempo? | Cada ciclo |
+| Químico | ¿El paquete pasó por el proceso? La cinta cambia de color | Cada ciclo o paquete, por fuera y por dentro |
+| Biológico | ¿Murieron las esporas de prueba? | Vapor: una vez por semana. También después de una reparación y con prótesis o implantes |
+La **prueba de Bowie-Dick** controla que el autoclave de vapor saque bien el aire. Se hace antes del primer ciclo del día. No prueba que una carga esté estéril.
+> La cinta que cambió de color **no** garantiza que el contenido esté estéril: solo dice que estuvo expuesto al proceso.
+## Guardado
+En armario cerrado, limpio, fresco y seco, con la menor manipulación posible. La esterilidad depende de lo que le pase al paquete, además de la fecha. Roto, mojado, manchado o abierto: no se usa.
+? La cinta del paquete cambió de color. ¿Qué te asegura?
++ Que estuvo expuesto al proceso
+- Que el contenido está estéril
+- Que las esporas murieron
+- Que no vence nunca
+! Hace falta sumar los controles físicos y biológicos.
+? ¿Qué control usa esporas vivas?
++ El biológico
+- El químico
+- El físico
+- La prueba de Bowie-Dick
+! Si las esporas resistentes mueren, el proceso funcionó.
+? ¿Para qué sirve la prueba de Bowie-Dick?
++ Para ver si el autoclave extrae bien el aire
+- Para saber si una carga quedó estéril
+- Para medir la suciedad del instrumental
+- Para controlar el óxido de etileno
+! El aire atrapado impide que el vapor llegue a todo el paquete.
+? El paquete tiene la cinta virada, pero una mancha de humedad. ¿Qué hacés?
++ Lo descartás y pedís otro
+- Lo usás, porque la cinta viró
+- Lo secás al aire y lo abrís
+- Lo usás solo por la parte seca
+! La humedad deja pasar gérmenes a través del envoltorio.
+? ¿Por qué no se carga el autoclave muy apretado?
++ Quedan bolsas de aire y el vapor no llega
+- Gasta más agua y tarda en enfriarse
+- La cinta se despega del envoltorio
+- Los paquetes pierden el rótulo
+! El vapor tiene que tocar todas las superficies.
+
+# campoesteril | Técnica aséptica en el quirófano
+@ fuller9, isidquirofano, nicesitio
+~ La distancia de 30 cm y el borde de 2,5 cm salen del libro: pueden cambiar según la norma del lugar. El doble guante no es obligatorio en todas las cirugías.
+La técnica aséptica evita que los gérmenes lleguen a la herida. Se basa en **barreras**: ropa, campos, antisépticos y distancia.
+## Quién es quién
+- **Personal estéril:** cirugía e instrumentación. Llevan camisolín y guantes estériles y tocan solo lo estéril.
+- **Circulante:** no está estéril. Abre material, entrega sin tocar, controla, registra y pide lo que falta.
+## Antes de entrar
+Ambo limpio, gorro, barbijo, sin anillos, reloj ni pulseras. Manos: lavado quirúrgico con jabón antiséptico o fricción con un producto alcohólico apto para cirugía. Las manos quedan más altas que los codos, lejos del cuerpo.
+## Qué se considera estéril
+| Elemento | Estéril | No estéril |
+| Camisolín | Adelante, de las axilas a la cintura; mangas hasta el codo | Espalda, axilas, debajo de la cintura |
+| Mesa | Solo la parte de arriba | Lo que cuelga del borde |
+| Envoltorio abierto | El centro | El borde, unos 2,5 cm |
+## Reglas
+- Manos a la vista, entre la cintura y las axilas.
+- No dar la espalda al campo ni dejarlo solo.
+- Quien no está estéril se mantiene a 30 cm o más y no pasa el brazo por encima.
+- Dos personas estériles se cruzan de frente o espalda con espalda.
+- Un campo ya colocado no se corre.
+- Puertas cerradas, poca gente y poca charla: el movimiento levanta partículas.
+> **Ante la duda, está contaminado.** Avisar un error propio protege a la persona. Se cambia el guante, el campo o el material y se sigue.
+## Guantes
+Con riesgo alto de perforación se consideran dos pares. Si se pincha o se rompe un guante, se cambia enseguida.
+## Recuento
+Gasas, agujas e instrumental se cuentan entre dos personas y se registran. Si no coincide, se avisa y se busca antes de terminar.
+? ¿Qué parte del camisolín colocado se considera estéril?
++ Adelante, entre las axilas y la cintura
+- Toda la prenda, si nadie la tocó
+- La espalda y las mangas
+- Desde el cuello hasta los pies
+! Lo que no se ve no se puede garantizar.
+? Alguien con guantes estériles baja las manos por debajo de la cintura. ¿Qué corresponde?
++ Considerarlas contaminadas y cambiar
+- Seguir, si no tocó nada a la vista
+- Rociar los guantes con alcohol
+- Secarlas con una compresa estéril
+! Fuera de la zona visible no se puede asegurar.
+? Sos circulante y tenés que entregar una gasa estéril. ¿Cómo lo hacés?
++ Abrís el envoltorio sin pasar el brazo sobre el campo
+- La apoyás vos con la mano limpia
+- Te inclinás sobre la mesa para dejarla en el centro
+- La sacás con guantes de examen
+! Pasar por encima deja caer partículas.
+? El recuento de gasas no coincide antes de cerrar. ¿Qué hacés?
++ Avisás ya y se busca la que falta
+- Lo anotás y lo hablan al día siguiente
+- Contás otra vez cuando la persona despierte
+- Lo dejás, si la diferencia es de una
+! Una gasa olvidada obliga a otra cirugía y puede causar una infección grave.
+? Notás que rozaste el campo y nadie lo vio. ¿Qué hacés?
++ Lo decís para que se cambie
+- Lo contás al terminar la cirugía
+- Esperás a ver si aparece fiebre
+- Lo tapás con una gasa estéril
+! Eso es la conciencia quirúrgica.
+
+# posiciones | Traslado y posiciones quirúrgicas
+@ fuller10, osquirofano
+~ La cantidad de personas para cada movimiento sale del libro y es un mínimo: depende del peso, del equipo y de la norma. Las posiciones se compararon solo en parte.
+Con anestesia la persona no siente, no se mueve y no puede avisar que algo le duele. El equipo la cuida por ella.
+## Traslado
+Identificar, revisar vías, sondas y drenajes, trabar **los frenos** y levantar las barandas. Al pasar de camilla a mesa: tres personas o más, cabeza y cuello alineados. Nunca dejarla sola en una mesa angosta. Poner la faja de seguridad.
+## Posiciones
+| Posición | Se usa en | Qué cuidar |
+| Boca arriba (decúbito dorsal) | Abdomen, tórax, corazón | Talones, sacro, codos, nuca |
+| Trendelenburg (cabeza abajo) | Pelvis, abdomen bajo | Respira peor, sube la presión en la cabeza, puede deslizarse |
+| Trendelenburg invertido | Abdomen superior | Que no se deslice hacia los pies |
+| Litotomía (piernas elevadas) | Ginecología, urología, periné | Nervio peroneo, caderas, dedos de las manos |
+| De costado (decúbito lateral) | Riñón, tórax | Oreja, ojo, hombro de abajo, almohada entre las piernas |
+| Boca abajo (decúbito ventral) | Columna, nuca | Ojos, mamas, genitales, abdomen libre para respirar |
+| Semisentada (Fowler) | Cara, cráneo, mama | Cabeza firme, deslizamiento |
+## Nervios en riesgo
+- **Plexo braquial:** el brazo no se abre más de **90 grados**.
+- **Cubital:** codo acolchado, sin apoyar en el borde de la mesa.
+- **Peroneo:** la parte de afuera de la rodilla no toca la pernera.
+> **Al bajar las piernas de la litotomía:** entre dos personas, las dos piernas juntas y despacio. Si se bajan rápido, la presión puede caer de golpe.
+## Después
+Mirar la piel de los puntos de apoyo y preguntar por hormigueo, falta de fuerza o dolor. Registrar posición, protecciones y estado de la piel. Un dolor muy fuerte y una pierna tensa pueden ser un síndrome compartimental: avisar ya.
+? ¿Hasta cuánto se separa el brazo en la mesa quirúrgica?
++ Hasta 90 grados
+- Hasta 120 grados
+- Hasta 150 grados
+- Lo que permita la articulación
+! Más apertura estira el plexo braquial.
+? Termina una cirugía en litotomía. ¿Cómo se bajan las piernas?
++ Las dos juntas, despacio y entre dos personas
+- Primero una y a los diez minutos la otra
+- Rápido, para liberar la mesa
+- Una persona sola, tomándolas de los tobillos
+! Protege la columna y evita una caída brusca de la presión.
+? Boca abajo, ¿qué se controla especialmente en la cara?
++ Que nada apriete los ojos
+- Que la boca quede cerrada
+- Que la frente toque la mesa
+- Que el pelo quede suelto
+! La presión sobre el ojo puede causar pérdida de la visión.
+? ¿Por qué la persona anestesiada se lesiona más fácil por la posición?
++ No siente ni puede avisar o moverse
+- Tiene los huesos más frágiles ese día
+- Pierde peso durante la cirugía
+- La piel deja de recibir oxígeno
+! Además, los músculos pierden el tono que protege las articulaciones.
+? Antes de pasar a alguien de la camilla a la mesa, lo primero es:
++ Trabar los frenos de las dos
+- Sacarle todas las vías
+- Bajar la cabecera del todo
+- Quitar la faja y la sábana
+! Si una se corre, la persona cae al piso.
+
+# anestesiaquir | Anestesia: tipos, monitoreo y emergencias
+@ fuller12, osquirofano, raquidea, medhipertermia, nicetemperatura
+~ No figuran dosis: las indica anestesia. La clasificación ASA se resume del libro.
+La anestesia la indica y la maneja un profesional de anestesia. Enfermería prepara, acompaña, controla y responde ante una emergencia.
+## Tipos
+| Tipo | Qué hace | Vigilar |
+| General | Pierde la conciencia; suele necesitar vía aérea artificial | Respiración, presión, temperatura |
+| Raquídea | Anestésico en el líquido que rodea la médula: duerme la mitad de abajo | Presión baja, no poder orinar, dolor de cabeza |
+| Epidural | Anestésico por fuera de esa membrana; puede quedar un catéter | Presión baja, movilidad de las piernas |
+| Bloqueo de un nervio o plexo | Duerme un brazo o una pierna | Proteger el miembro dormido |
+| Local | Duerme una zona chica | Alergia, dosis total |
+| Sedación | Relaja; puede responder | Respiración y saturación |
+## Antes
+Alergias, ayuno, medicación, prótesis dentales, dientes flojos y anestesias previas. Preguntar siempre: **¿alguien de la familia tuvo un problema grave con una anestesia?**
+**ASA** estima el riesgo: 1, sana; 2, enfermedad leve; 3, enfermedad que limita; 4, peligro constante para la vida; 5, no se espera que viva sin la cirugía. La **E** indica emergencia.
+## Tres momentos de la general
+**Inducción** (se duerme), **mantenimiento** y **despertar**. En la inducción y el despertar: silencio, y alguien al lado.
+## Monitoreo
+Electrocardiograma, presión, saturación, dióxido de carbono espirado (**capnografía**) y temperatura. La capnografía muestra si entra y sale aire; la saturación tarda más en caer.
+## Temperatura
+Por debajo de **36 °C** hay hipotermia: favorece infección, sangrado y problemas del corazón. Manta de aire caliente, líquidos tibios y piel cubierta.
+> **Hipertermia maligna:** reacción rara y hereditaria a los gases anestésicos y a la succinilcolina. Mandíbula o músculos rígidos, dióxido de carbono y pulso que suben, y **después** mucha fiebre. Emergencia: pedir ayuda, suspender el desencadenante, **dantroleno** y enfriar.
+? ¿Qué antecedente familiar hay que avisar enseguida a anestesia?
++ Un familiar con una reacción grave a una anestesia
+- Un familiar con anteojos desde la infancia
+- Un abuelo con várices operadas
+- Un hermano con alergia al polen
+! Puede ser una hipertermia maligna, que se hereda.
+? ¿Qué medicamento trata la hipertermia maligna?
++ Dantroleno
+- Naloxona
+- Paracetamol
+- Atropina
+! Relaja el músculo, que es donde está el problema.
+? Después de una raquídea, la presión baja a 82/48. ¿Qué pensás?
++ Es un efecto posible: avisar y actuar ya
+- Es normal y no hace falta controlarla
+- Es un error seguro del aparato
+- Es por el dolor de la herida
+! El bloqueo dilata los vasos.
+? ¿Qué muestra la capnografía?
++ El dióxido de carbono que sale al espirar
+- El oxígeno disuelto en la sangre
+- La profundidad del sueño
+- La fuerza de los músculos
+! Avisa rápido si la persona deja de ventilar.
+? Un brazo sigue dormido por un bloqueo. ¿Qué cuidado es clave?
++ Protegerlo de golpes, calor y malas posiciones
+- Aplicarle una bolsa de agua caliente
+- Dejarlo colgando para que despierte
+- Pedirle que levante peso con ese brazo
+! No siente una quemadura ni una compresión.
+
+# recuperacion | Recuperación posanestésica y alta
+@ fuller13, osposop, aldrete, altaurpa, nicetemperatura
+~ Hay varias versiones de la escala de Aldrete. El corte de 9 sale de un documento de Andalucía: seguí la de tu servicio.
+Es el tramo entre el quirófano y la sala o la casa. En los primeros minutos puede obstruirse la vía aérea, sangrar o bajar la presión.
+## Al recibir
+Primero mirar a la persona: **vía aérea, respiración, circulación, conciencia**. Conectar el monitor. Después escuchar el pase: identidad, cirugía, anestesia, alergias, sangrado, líquidos, drenajes, medicación dada, complicaciones y qué falta.
+## Controles
+Vía aérea, saturación, pulso, presión, temperatura, conciencia, dolor, náuseas, apósito, drenajes, orina y movilidad. Al principio muy seguidos, según la norma.
+| Problema | Cómo se ve | Primera respuesta |
+| Lengua que tapa la vía aérea | Ronquido, tiraje | Extender la cabeza o adelantar la mandíbula, avisar |
+| Laringoespasmo | Ruido agudo o ningún ruido, tiraje | Emergencia: oxígeno y anestesia ya |
+| Opioides de más | Muy dormida, respira poco | Estimular, oxígeno, avisar, naloxona indicada |
+| Hemorragia | Pulso alto, presión baja, palidez, apósito mojado | Comprimir si se puede, avisar |
+| Hipotermia | Menos de 36 °C, temblor | Calentar y controlar |
+| Vómitos | Arcadas, náuseas | De costado, aspirar, avisar |
+| Confusión al despertar | Agitación, se saca vías | **Buscar falta de oxígeno**, dolor, vejiga llena |
+> Una persona agitada al despertar puede tener poco oxígeno. Controlá la saturación antes de pensar en sedarla.
+## Escala de Aldrete modificada
+Suma de 0 a 2 puntos en cinco aspectos: **movimiento, respiración, circulación, conciencia y saturación**. El máximo es 10. Con **9 o más** suele poder pasar a la sala.
+## Para volver a casa
+- Signos vitales estables y cerca de los suyos.
+- Orientada, camina como antes, sin mareos.
+- Dolor y náuseas controlados. Sin sangrado importante.
+- Orinó, si la cirugía o la anestesia lo requieren.
+- La acompaña un adulto responsable y no maneja.
+- Tiene por escrito los cuidados, los signos de alarma y un teléfono.
+? Llega a recuperación, ronca fuerte y tiene tiraje. ¿Qué hacés primero?
++ Abrirle la vía aérea y pedir ayuda
+- Dejarla dormir, porque descansa bien
+- Tomarle la temperatura
+- Leer completo el parte quirúrgico
+! El ronquido indica que la lengua tapa parte del paso.
+? Despierta agitada y se quiere sacar la vía. ¿Qué descartás antes que nada?
++ Falta de oxígeno
+- Mala educación
+- Hambre por el ayuno
+- Miedo a las agujas
+! Después se buscan dolor, vejiga llena y efectos de la medicación.
+? ¿Qué puntaje de Aldrete suele permitir el pase a la sala?
++ 9 o más
+- 3 o más
+- 5 o más
+- 7 o más
+! El máximo es 10. Cada servicio fija su criterio.
+? Tras una cirugía ambulatoria quiere irse sola manejando. ¿Qué corresponde?
++ No: necesita un acompañante y no debe manejar
+- Sí, si firma que se hace responsable
+- Sí, si vive a menos de diez cuadras
+- Sí, si tomó un café antes de salir
+! Los efectos de la anestesia duran más que la sensación de sueño.
+? ¿Qué mirás primero al recibir a la persona?
++ Vía aérea y respiración
+- El apósito y los drenajes
+- La historia clínica completa
+- El dolor, del 0 al 10
+! El pase es importante, pero el paso del aire va primero.
+
+# heridaquir | Herida quirúrgica, suturas y drenajes
+@ fuller17, nicesitio, osdrenajes, meddrenaje, medsuturas
+~ Los porcentajes de infección del libro no figuran porque son antiguos. Las fechas para retirar puntos las indica cirugía.
+Una herida quirúrgica limpia y suturada cierra por primera intención. El trabajo es protegerla y descubrir temprano si algo va mal.
+## Clasificación
+| Tipo | Qué es | Ejemplo |
+| Limpia | Sin infección, no entra en vías respiratorias, digestivas ni urinarias | Prótesis de cadera |
+| Limpia-contaminada | Entra en una de esas vías de forma controlada | Vesícula programada |
+| Contaminada | Herida accidental reciente o salida de contenido intestinal | Herida cortante reciente |
+| Sucia | Infección ya presente o herida vieja con tejido muerto | Absceso |
+## Suturas
+- **Absorbibles:** el cuerpo las degrada. Se usan en planos profundos.
+- **No absorbibles:** duran; en la piel hay que retirarlas. Nailon, polipropileno, seda.
+- **Un solo hilo** (monofilamento): arrastra menos gérmenes. **Trenzado:** se anuda mejor.
+- **Grosor:** cuantos más ceros, más fino. Un 6-0 es más fino que un 2-0.
+También se cierra con grapas, tiras adhesivas o pegamento para piel.
+## Drenajes
+| Drenaje | Cómo funciona | Cuidado |
+| Penrose | Abierto: sale al apósito | Cambiar la gasa mojada, cuidar la piel |
+| Jackson-Pratt (pera) | Cerrado, aspira | Vaciar y **apretar la pera antes de tapar** |
+| Hemovac (fuelle) | Cerrado, aspira | Vaciar y comprimir antes de tapar |
+| Tubo en T | Bilis, por gravedad | Bolsa por debajo, no tirar ni pinzar sin indicación |
+Registrar cantidad, color y aspecto. Fijarlo a la ropa, sin tironeos.
+## Cuidado de la incisión
+Manos limpias y técnica aséptica, sin tocar la herida. Hasta las 48 horas se limpia con solución fisiológica estéril. Después suele poder ducharse, si cirugía lo permite. No van antibióticos en crema de rutina en una herida que cierra bien.
+> **Avisar:** enrojecimiento que avanza, calor, pus, olor, fiebre, dolor que aumenta, bordes que se separan, sangre roja en el drenaje, o un drenaje que se frena de golpe.
+**Seroma** es líquido acumulado; **hematoma**, sangre. Los dos separan los bordes y demoran el cierre. Si de golpe el apósito se empapa de líquido rosado, pensar en una dehiscencia.
+? Vaciaste una pera de Jackson-Pratt. ¿Qué hacés antes de taparla?
++ La apretás para que vuelva a aspirar
+- La llenás con solución fisiológica
+- La dejás inflada con aire
+- La colgás por encima de la herida
+! Sin vacío, no aspira.
+? ¿Qué hilo es más fino?
++ 6-0
+- 4-0
+- 2-0
+- 0
+! Cuantos más ceros, más fino.
+? Una cirugía para drenar un absceso es una herida:
++ Sucia
+- Limpia
+- Limpia-contaminada
+- De primera intención
+! Ya hay infección.
+? Un drenaje que sacaba 80 ml por turno pasa a 0 y la zona se hincha. ¿Qué pensás?
++ Puede estar tapado: revisar y avisar
+- Ya se curó y se puede retirar
+- Es lo esperado al segundo día
+- Hay que elevar el frasco
+! El líquido puede estar juntándose adentro.
+? A las 24 horas hay que limpiar una incisión suturada. ¿Con qué?
++ Solución fisiológica estéril
+- Agua oxigenada
+- Alcohol puro
+- Crema con antibiótico de rutina
+! Es lo recomendado durante las primeras 48 horas.
+
 # tiroides | Tiroides, paratiroides y suprarrenal
 @ ostiroides, ossuprarrenal, levotiroxina
 ~ Los cuidados de la tiroidectomía se compararon en parte.
