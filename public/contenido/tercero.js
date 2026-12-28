@@ -17,8 +17,8 @@ Caídas, inmovilidad, incontinencia, deterioro cognitivo, fragilidad, polifarmac
 Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natural, levantarse pronto, revisar la medicación. No infantilizar.
 ? Una mujer de 82 años, lúcida ayer, hoy está confundida y desatenta. ¿Qué pensás?
 + Delirium: hay que buscar la causa ya
-- Demencia que empezó hoy
-- Cambio normal de la edad
+- Demencia que empezó hoy: pedir turno
+- Un cambio normal de la edad
 - Capricho por la internación
 ! Infección, dolor, retención de orina, medicamentos o deshidratación son causas comunes.
 ? ¿Qué mide el índice de Barthel?
@@ -29,7 +29,7 @@ Hablar de frente y sin gritar, anteojos y audífonos puestos, reloj y luz natura
 ! Las instrumentales se miden con Lawton.
 ? ¿Por qué una persona mayor suele necesitar dosis más bajas?
 + Porque elimina los medicamentos más lento
-- Porque los absorbe el doble
+- Porque absorbe el doble de cada dosis
 - Porque pesa más
 - Porque no siente los efectos
 ! Cambian la función renal y la hepática.
@@ -66,20 +66,20 @@ Vía aérea, respiración, circulación, conciencia, dolor, herida, drenajes, or
 ! Comprimir, avisar, acceso venoso, oxígeno y controles seguidos.
 ? ¿Cuándo se administra el antibiótico profiláctico?
 + Dentro de los 60 minutos previos a la incisión
-- La noche anterior
+- La noche anterior, junto con el ayuno
 - Al cerrar la herida
 - Al día siguiente
 ! Tiene que estar en el tejido al momento del corte.
 ? Se abre la herida abdominal y asoma el intestino. ¿Qué hacés?
 + Lo cubrís con compresas estériles húmedas y pedís ayuda
-- Lo empujás hacia adentro con guantes
+- Lo empujás hacia adentro con guantes estériles y vendás
 - Lo cubrís con algodón seco
 - Le das agua y lo sentás a 90 grados
 ! La humedad evita que se seque; reintroducirlo es del cirujano.
 ? ¿Qué ayuda más a prevenir la atelectasia?
 + Respirar profundo y movilizarse temprano
-- Reposo absoluto por una semana
-- Evitar los analgésicos
+- Reposo absoluto durante una semana
+- Evitar los analgésicos para que respire mejor
 - Beber poco líquido
 ! Con buen control del dolor respira y tose mejor.
 
@@ -201,7 +201,7 @@ Hepatitis A y E: por agua y alimentos. B, C y D: por sangre; B y C también pued
 ! Las causas más comunes son cálculos y alcohol.
 ? Una persona con cirrosis está confundida y con las manos temblorosas. ¿Qué complicación es?
 + Encefalopatía hepática
-- Ascitis
+- Hipertensión portal
 - Hipertiroidismo
 - Úlcera duodenal
 ! Se acumula amonio; la lactulosa ayuda a eliminarlo.
@@ -233,7 +233,7 @@ Albuminuria: A1 menos de 30 mg/g, A2 30–300, A3 más de 300.
 > Potasio alto: debilidad, ondas T picudas, arritmia. Es la urgencia más peligrosa.
 ? Filtrado de 38 ml/min durante seis meses. ¿Qué etapa es?
 + G3b
-- G2
+- G3a
 - G4
 - G5
 ! De 30 a 44.
@@ -257,22 +257,22 @@ Albuminuria: A1 menos de 30 mg/g, A2 30–300, A3 más de 300.
 ! La fiebre indica que la infección subió al riñón.
 
 # coronario | Enfermedad coronaria e infarto
-@ esc2023, infarto
-~ No encontramos el consenso argentino de infarto: la guía es europea.
+@ iamar, esc2023, infarto
+~ La guía nacional confirma el electrocardiograma, la aspirina y los síntomas atípicos. El límite de saturación para dar oxígeno sale de la guía europea.
 Las coronarias se estrechan por placas de grasa. Factores: tabaco, presión, colesterol, diabetes, sedentarismo, edad, antecedentes.
 - **Angina estable:** con el esfuerzo, cede en minutos con reposo.
 - **Angina inestable:** en reposo, nueva o cada vez peor.
 - **Infarto:** muerte del músculo; troponina alta.
 Dolor opresivo en el pecho, hacia el brazo o la mandíbula, con sudor, náuseas y falta de aire. En mujeres, personas mayores y con diabetes puede ser **atípico**: cansancio, indigestión, disnea.
 ## Primeros minutos
-Reposo, **electrocardiograma antes de los 10 minutos**, signos vitales, vía venosa, aspirina según indicación, oxígeno **solo si satura menos de 90 %**, desfibrilador cerca. Con elevación del ST: abrir la arteria cuanto antes.
+Reposo, **electrocardiograma antes de los 10 minutos**, signos vitales, vía venosa, **aspirina** según indicación (la guía nacional la pide de inmediato, aunque la persona consulte tarde), oxígeno **solo si satura menos de 90 %**, desfibrilador cerca. Con elevación del ST: abrir la arteria cuanto antes.
 ## Después
 Vigilar arritmias, dolor, sangrado y pulso del miembro si hubo cateterismo. Rehabilitación y dejar de fumar.
 ? Llega un hombre con dolor opresivo en el pecho. ¿Qué estudio va primero?
 + Electrocardiograma en menos de 10 minutos
-- Radiografía de rodilla
+- Radiografía de tórax en la primera hora
 - Ecografía abdominal
-- Análisis de orina
+- Análisis de colesterol en ayunas
 ! Define si necesita reperfusión urgente.
 ? Con dolor de pecho y saturación de 97 %, el oxígeno:
 + No se da de rutina
@@ -288,7 +288,7 @@ Vigilar arritmias, dolor, sangrado y pulso del miembro si hubo cateterismo. Reha
 ! Se repite en horas para ver si sube.
 ? Una mujer con diabetes tiene cansancio extremo, náuseas y disnea sin dolor de pecho. ¿Qué hacés?
 + Pensás en un infarto atípico y pedís electrocardiograma
-- Le das un antiácido y la mandás a su casa
+- Le das un antiácido y la mandás a su casa a descansar
 - Lo atribuís a la ansiedad
 - Esperás a que aparezca el dolor
 ! La neuropatía puede ocultar el dolor.
@@ -352,7 +352,7 @@ Cuidados: **peso diario** a la misma hora, balance, menos sal, semisentado. Cons
 Frasco por debajo del pecho. Oscila con la respiración. **Burbujeo continuo** en el sello: fuga. Si se desconecta, poner el extremo en agua estéril. Si se sale el tubo: gasa fijada por tres lados y avisar.
 ? Una persona con crisis de asma deja de silbar y se duerme. ¿Qué significa?
 + Que entra muy poco aire: emergencia
-- Que mejoró
+- Que mejoró y puede descansar
 - Que hizo efecto el placebo
 - Que necesita comer
 ! Sin flujo de aire no hay silbidos.
@@ -364,15 +364,15 @@ Frasco por debajo del pecho. Oscila con la respiración. **Burbujeo continuo** e
 ! La sangre es líquida; el aire suena hueco.
 ? Se desconecta el tubo de drenaje del frasco. ¿Qué hacés?
 + Sumergir el extremo en agua estéril y avisar
-- Clampearlo por varias horas
-- Sacar el tubo
+- Clampearlo hasta que llegue el médico
+- Sacar el tubo del tórax y tapar
 - Dejarlo abierto al aire
 ! Restablece el sello y evita que entre aire.
 ? Tres días después de una cirugía de cadera: disnea súbita, dolor de pecho y pulso 126. ¿Qué sospechás?
 + Tromboembolismo pulmonar
-- Asma alérgica
-- Gastritis
-- Resfrío
+- Neumonía aspirativa
+- Crisis de asma alérgica
+- Reflujo gastroesofágico
 ! La inmovilidad favorece la trombosis.
 
 # trauma | Traumatología y amputación
@@ -410,8 +410,8 @@ Vendaje en ocho, prevenir la contractura (no dejar almohada bajo el muñón de f
 ! El dolor fantasma es neuropático.
 ? ¿Qué controlás antes y después de inmovilizar un antebrazo?
 + Pulso, color, sensibilidad y movimiento distal
-- La glucemia
-- El reflejo de la pupila
+- Glucemia capilar, peso y temperatura
+- Reflejo de las pupilas
 - El peso
 ! Una férula apretada puede cortar la circulación.
 
@@ -438,31 +438,31 @@ Ojos (4) + verbal (5) + motor (6): de **3 a 15**. Leve 13–15, moderado 9–12,
 ! Ojos 3 + verbal 4 + motor 6 = 13.
 ? ¿Qué dato es indispensable para decidir la trombolisis?
 + La hora en que se lo vio bien por última vez
-- La obra social
-- La hora de la cena
+- El nombre de su obra social y el número
+- A qué hora comió por última vez
 - El grupo sanguíneo
 ! La ventana es de 4,5 horas.
 ? Una persona con sospecha de ACV pide agua. ¿Qué hacés?
 + No le das hasta evaluar la deglución
-- Le das un vaso chico
+- Le das un vaso chico, de a sorbos
 - Le das con sorbete
 - Le das gelatina
 ! Puede aspirar sin toser.
 ? TA 210/90, pulso 46 y respiración irregular tras un golpe en la cabeza:
 + Hipertensión endocraneana
-- Ansiedad
-- Shock hemorrágico
-- Hipoglucemia
+- Shock por hemorragia interna
+- Crisis de ansiedad
+- Hipoglucemia grave
 ! Es la tríada de Cushing.
 ? ¿Por qué se mide la glucemia en una sospecha de ACV?
 + Porque la hipoglucemia puede dar los mismos signos
-- Porque siempre está alta
+- Porque siempre está alta y hay que bajarla
 - Porque reemplaza a la tomografía
 - Porque define el lado de la lesión
 ! Es rápido y se corrige.
 
 # oncologia | Cuidados en oncología
-@ osoncologia, mamografia, colon, plancancer
+@ osoncologia, deteccion, testvph, mamografia, colon, plancancer
 ~ La extravasación, la radiodermitis y los cuidados con plaquetas bajas no se compararon. Las edades de detección cambian según la provincia y la sociedad médica.
 Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden combinarse.
 | Problema | Cuidado |
@@ -475,7 +475,7 @@ Quimioterapia, radioterapia, cirugía, inmunoterapia y hormonoterapia pueden com
 > **Neutropenia febril:** 38 °C o más con neutrófilos menores de 500 (o en descenso). Cultivos y antibiótico cuanto antes: es una emergencia.
 Citostáticos: preparación en cabina, guantes adecuados, camisolín y kit de derrame. Si se extravasa: cortar, no retirar la aguja, aspirar y seguir el protocolo.
 ## Detección
-Sin síntomas ni antecedentes: **mama**, mamografía cada 2 años entre los 50 y los 69; **colon**, sangre oculta en materia fecal cada 2 años entre los 50 y los 75; **cuello de útero**, test de VPH o Papanicolaou, en general entre los 30 y los 64. Con antecedentes se empieza antes. Algunas provincias y sociedades médicas indican la mamografía desde los 40.
+Sin síntomas ni antecedentes: **mama**, mamografía cada 1 o 2 años entre los 50 y los 69; **colon**, sangre oculta en materia fecal cada 2 años entre los 50 y los 75; **cuello de útero**, Papanicolaou desde los 25, cada 3 años después de dos resultados negativos anuales seguidos; donde hay **test de VPH**, se empieza a los 30 y se repite cada 5 años si da negativo. Con antecedentes se empieza antes. Algunas provincias y sociedades médicas indican la mamografía desde los 40.
 ? Una persona en quimioterapia llama porque tiene 38,2 °C. ¿Qué le indicás?
 + Que vaya enseguida a la guardia
 - Que tome paracetamol y llame el lunes
@@ -490,13 +490,13 @@ Sin síntomas ni antecedentes: **mama**, mamografía cada 2 años entre los 50 y
 ! Prevenir es más eficaz que tratar.
 ? Con plaquetas de 18.000 se evita:
 + Las inyecciones intramusculares
-- La hidratación
-- El reposo
-- La higiene bucal suave
+- La hidratación por boca
+- Caminar por la habitación
+- La higiene bucal con cepillo suave
 ! Hay riesgo de hematoma.
 ? Se extravasa un citostático vesicante. ¿Qué hacés primero?
 + Detener la infusión y dejar la aguja puesta
-- Retirar la aguja y apretar fuerte
+- Retirar la aguja y apretar fuerte la zona
 - Terminar de pasarlo rápido
 - Lavar la vena con más volumen
 ! Por esa aguja puede aspirarse el resto y seguir el protocolo.
@@ -539,7 +539,7 @@ Signos vitales al terminar y observación, al menos 30 minutos. Registrar númer
 ! Después crece el riesgo de contaminación.
 ? ¿Dónde se hace la última verificación de identidad?
 + Al lado de la persona, antes de conectar
-- En el banco de sangre
+- En el banco de sangre, al retirar la bolsa
 - En el office de enfermería
 - En la puerta de la sala
 ! Una transfusión con grupo ABO incompatible casi siempre viene de un error humano, y se puede evitar.
@@ -575,7 +575,7 @@ Un tercio de la profundidad del tórax (unos 5 cm en niños y 4 cm en lactantes)
 ! Cada pausa baja la sobrevida.
 ? Alguien no responde y hace ruidos de boqueo cada tanto. ¿Qué es?
 + Paro cardíaco: empezar RCP
-- Sueño profundo
+- Sueño profundo: dejar descansar
 - Respiración normal
 - Crisis de asma leve
 ! La respiración agónica no es respiración eficaz.
@@ -617,7 +617,7 @@ Primer grado: roja. Segundo: ampollas y dolor. Tercero: blanca o negra, sin dolo
 ! El silencio indica obstrucción completa.
 ? Quemadura reciente en la mano con una olla. ¿Qué hacés?
 + Agua fresca corriente durante 20 minutos
-- Hielo directo
+- Hielo directo durante 20 minutos
 - Manteca o pasta dental
 - Romper la ampolla
 ! El hielo agrava el daño.
@@ -629,7 +629,7 @@ Primer grado: roja. Segundo: ampollas y dolor. Tercero: blanca o negra, sin dolo
 ! 9 % del brazo + 18 % de la pierna.
 ? Le sangra la nariz. ¿Cómo lo ubicás?
 + Sentado, inclinado hacia adelante, apretando la nariz
-- Acostado boca arriba
+- Acostado boca arriba, con una almohada baja
 - Con la cabeza hacia atrás
 - De pie, sonándose fuerte
 ! Así no traga ni aspira sangre.
@@ -691,9 +691,9 @@ Camina: verde. No respira: abrir la vía aérea; si vuelve a respirar, rojo, y s
 Se movilizan en bloque la cabeza, el cuello y el tronco.
 ? En trauma, ¿qué significa la C?
 + Circulación y control de hemorragias
-- Conciencia
+- Conciencia y tamaño de las pupilas
 - Columna exclusivamente
-- Cirugía
+- Cirugía de urgencia
 ! La conciencia se evalúa en la D.
 ? En un accidente múltiple, una persona no obedece órdenes y respira 26 veces por minuto. ¿Qué color?
 + Rojo
@@ -703,7 +703,7 @@ Se movilizan en bloque la cabeza, el cuello y el tronco.
 ! No obedecer órdenes ya la clasifica en rojo.
 ? Un paciente politraumatizado respira con ruido de ronquido. ¿Qué va primero?
 + Abrir la vía aérea cuidando el cuello
-- Medir la presión
+- Medir la presión y colocar una vía
 - Revisar la pierna fracturada
 - Pedir radiografías
 ! La A va antes que todo lo demás, salvo hemorragia masiva.
@@ -728,8 +728,8 @@ La salud mental es más que no tener un trastorno: incluye poder manejar las ten
 ## Estigma
 Se dice «persona con esquizofrenia», no «esquizofrénico».
 ? ¿Cuándo permite la Ley 26.657 una internación involuntaria?
-+ Si hay riesgo cierto e inminente para la persona o terceros
-- Si la familia lo pide
++ Si hay riesgo cierto e inminente para la persona u otros
+- Si la familia lo pide por escrito y paga el traslado
 - Si la persona no tiene vivienda
 - Si consumió alcohol alguna vez
 ! Además hacen falta dos firmas de distintas disciplinas.
@@ -771,24 +771,24 @@ Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
 ? «No aguanto más», te dice llorando. ¿Qué respuesta ayuda más?
 + «Estoy acá. ¿Querés contarme qué está pasando?»
 - «No llore, hay gente peor»
-- «¿Por qué se pone así?»
+- «¿Por qué se pone así, si está todo bien?»
 - «Mañana va a estar mejor, seguro»
 ! Acompaña y abre la conversación.
 ? Una persona te dice que los médicos quieren envenenarla. ¿Qué hacés?
 + Reconocés su miedo sin discutir ni confirmar la idea
-- Le demostrás que está equivocada
+- Le demostrás con pruebas que está equivocada
 - Le decís que tiene razón
 - Te reís para distender
 ! «Debe ser muy angustiante sentir eso. Acá estás a salvo».
 ? Un paciente te pide tu teléfono para seguir siendo amigos. ¿Qué corresponde?
 + Poner un límite con respeto y recordar el rol
-- Dárselo, así confía
+- Dárselo, así confía más en el equipo
 - Ignorarlo
 - Retarlo delante de otros
 ! Los límites cuidan a los dos.
 ? Alguien levanta la voz y camina agitado. ¿Qué es lo primero?
 + Mantener distancia, hablar bajo y ofrecer opciones
-- Sujetarlo entre varios
+- Sujetarlo entre varios antes de que avance
 - Gritar más fuerte
 - Encerrarlo con llave
 ! La sujeción es el último recurso.
@@ -808,8 +808,8 @@ Agotamiento, cinismo y sentir que nada sirve son señales de **burnout**.
 ? Ve a alguien donde no hay nada. ¿Qué es?
 + Alucinación
 - Ilusión
-- Delirio
 - Obsesión
+- Desorientación
 ! En la ilusión hay un objeto real mal percibido.
 ? Una persona escucha voces. ¿Qué es importante preguntar?
 + Si le ordenan hacerse daño o dañar a otros
@@ -850,9 +850,9 @@ En la Argentina, el **0800-999-0091** es la línea nacional de urgencias de salu
 - Solo puede hacerlo un psiquiatra
 ! Es un mito que retrasa la ayuda.
 ? «Te cuento algo si jurás no decirlo». Sospechás riesgo. ¿Qué respondés?
-+ «No puedo guardar algo que ponga en riesgo tu vida, pero te acompaño»
-- «Te lo juro»
-- «Mejor no me cuentes»
++ «No puedo guardar algo que ponga en riesgo tu vida»
+- «Te lo juro, no se lo voy a contar a nadie»
+- «Mejor no me cuentes nada»
 - «Contale a otro»
 ! Es honesto y cuida el vínculo.
 ? ¿Cuál es el factor que más pesa para un nuevo intento?
@@ -903,7 +903,7 @@ Tratamiento médico con benzodiazepinas, líquidos y **tiamina**. Es una urgenci
 ! Ventilar, avisar y naloxona.
 ? La reducción de daños busca:
 + Disminuir riesgos aunque el consumo continúe
-- Exigir abstinencia para atender
+- Exigir abstinencia antes de empezar a atender
 - Castigar las recaídas
 - Aislar a la persona
 ! Mantiene el vínculo con el sistema de salud.
@@ -1028,7 +1028,7 @@ FODA: fortalezas y debilidades (de adentro), oportunidades y amenazas (de afuera
 ! Muestra el efecto final del cuidado.
 ? PAMI pertenece al subsistema:
 + De la seguridad social
-- Privado
+- De la medicina prepaga
 - Municipal
 - Informal
 ! Se financia con aportes.
@@ -1055,8 +1055,8 @@ Hablar en privado, del hecho y no de la persona: «Cuando…, me pasa…, necesi
 Ruido, siglas, jerarquía, apuro, dar por sabido, exceso de información.
 ? En un paro cardíaco, ¿qué estilo funciona mejor?
 + Directivo, con roles claros
-- Permisivo
-- Votar cada paso
+- Permisivo, cada uno hace lo suyo
+- Democrático, se vota cada paso
 - Sin líder
 ! Se decide rápido y se comunica con órdenes repetidas en voz alta.
 ? Delegaste un control en un auxiliar capacitado. ¿Quién responde por la supervisión?
@@ -1067,7 +1067,7 @@ Ruido, siglas, jerarquía, apuro, dar por sabido, exceso de información.
 ! La responsabilidad de supervisar no se delega.
 ? ¿Cuál es el mejor mensaje a un compañero que llega tarde?
 + «Cuando llegás tarde, el pase se corta. ¿Cómo lo resolvemos?»
-- «Siempre sos un irresponsable»
+- «Siempre sos un irresponsable y nos perjudicás a todos»
 - «Le voy a contar a todos»
 - No decir nada y enojarse
 ! Describe el hecho, el efecto y busca solución.
@@ -1089,19 +1089,19 @@ Hace falta **matrícula** (artículo 12). No es imputable quien no contó con lo
 Al profesional le corresponden, entre otras: consulta y diagnóstico de enfermería, planificar y supervisar, administrar medicación por orden **escrita, completa, firmada y actualizada**, punciones periféricas, sondas, diálisis. Al auxiliar: higiene, confort, signos vitales, enemas, curaciones simples.
 ? ¿Cuántos niveles de ejercicio reconoce la Ley 24.004?
 + Dos: profesional y auxiliar
-- Uno
-- Tres
+- Uno solo: profesional
+- Tres, según los años de estudio
 - Cinco
 ! Lo fija el artículo 3.
 ? Un cuidador sin título te ofrece colocar una sonda vesical para ayudarte. Delegarle esa tarea es:
 + Una falta: está prohibido delegar en no habilitados
-- Correcto si lo mirás
-- Correcto si tiene experiencia
+- Correcto, si te quedás mirando cómo lo hace
+- Correcto, si tiene muchos años de experiencia
 - Obligatorio si faltan manos
 ! La responsabilidad seguiría siendo tuya.
 ? ¿Cómo debe ser la orden de medicación según el decreto?
 + Escrita, completa, firmada y actualizada
-- Verbal, si hay confianza
+- Verbal, si hay confianza con el médico
 - Escrita, aunque no tenga fecha
 - Enviada por el familiar
 ! La verbal queda para emergencias y se escribe enseguida.
@@ -1180,7 +1180,7 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 ! La ultrafiltración retira agua.
 ? ¿Qué función tiene la heparina en el circuito?
 + Evitar que la sangre se coagule
-- Bajar el potasio
+- Bajar el potasio de la sangre
 - Subir la presión
 - Desinfectar la membrana
 ! Se ajusta o se evita si hay riesgo de sangrado.
@@ -1215,14 +1215,14 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 > Hemorragia de la fístula: compresión directa y firme, elevar y pedir ayuda.
 ? No sentís el frémito de una fístula que ayer funcionaba. ¿Qué hacés?
 + Avisar de urgencia: puede estar trombosada
-- Esperar a la próxima sesión
-- Masajear fuerte
+- Esperar a la próxima sesión y contarlo
+- Masajear fuerte hasta que vuelva
 - Medir la presión en ese brazo
 ! El tiempo define si se puede recuperar.
 ? ¿Cuál es el acceso de elección a largo plazo?
 + La fístula arteriovenosa propia
-- El catéter femoral
-- El catéter transitorio
+- El catéter venoso femoral
+- El catéter transitorio yugular
 - Una vía periférica
 ! Tiene menos infecciones y dura más.
 ? Antes de conectar el catéter, el sellado de heparina:
@@ -1252,7 +1252,7 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 > Potasio alto antes de la sesión, sobre todo tras el **intervalo largo** del fin de semana: debilidad o arritmia es una urgencia.
 ? En la segunda hora bosteza, transpira y tiene TA 82/48. ¿Qué hacés primero?
 + Acostarla con piernas elevadas y frenar la ultrafiltración
-- Aumentar la ultrafiltración
+- Aumentar la ultrafiltración para terminar antes
 - Sentarla y darle de comer
 - Desconectarla sin devolver la sangre
 ! Es la complicación más común.
@@ -1264,13 +1264,13 @@ Suele indicarse **no** tomar algunos antihipertensivos antes de la sesión: segu
 ! Los glóbulos rotos liberan potasio.
 ? En su primera diálisis tiene dolor de cabeza, vómitos y confusión:
 + Síndrome de desequilibrio
-- Hiperglucemia
+- Hiperglucemia por el líquido
 - Embolia gaseosa
 - Alergia alimentaria
 ! La urea baja más rápido en la sangre que en el cerebro.
 ? ¿Qué día suele haber más riesgo por potasio y líquido?
 + Después del intervalo más largo entre sesiones
-- Al terminar la sesión
+- El día siguiente a una sesión completa
 - El día después de dializarse
 - Es igual todos los días
 ! Se acumularon más horas.
@@ -1301,13 +1301,13 @@ Orificio de salida: limpio y seco, sin tirones.
 ! La glucosa atrae agua por ósmosis.
 ? El drenaje sale lento. ¿Qué revisás primero?
 + Acodaduras, posición y constipación
-- La función del corazón
+- La función del corazón, con un ecocardiograma
 - La vacunación
 - La glucemia
 ! Son las causas mecánicas más comunes.
 ? ¿Cuál es la medida clave para prevenir la peritonitis?
 + Lavado de manos y barbijo en cada conexión
-- Antibióticos todos los días
+- Tomar antibióticos todos los días
 - Hacer los cambios al aire libre
 - Usar bolsas más grandes
 ! La mayoría entra por contaminación al conectar.
@@ -1331,7 +1331,7 @@ Alarma de rechazo: fiebre, dolor en el injerto, menos orina, aumento de peso, cr
 Según la Ley 27.447 la donación es voluntaria, altruista y gratuita.
 ? Una persona en diálisis quiere usar sal «sin sodio». ¿Qué le decís?
 + Que la evite, porque suele tener potasio
-- Que la use sin límite
+- Que la use sin límite, porque no tiene sodio
 - Que la use solo de noche
 - Que la mezcle con caldo
 ! Puede provocar una arritmia.
@@ -1350,7 +1350,7 @@ Según la Ley 27.447 la donación es voluntaria, altruista y gratuita.
 ? ¿Qué debe controlarse al usar eritropoyetina?
 + La presión arterial
 - La temperatura
-- El olfato
+- El olfato y el gusto
 - La audición
 ! Puede subirla.
 `);

@@ -16,9 +16,9 @@ materia('farmaco', 'Farmacología y toxicología', 2, `
 Adverso (daño no buscado con dosis normal), tóxico (exceso), alérgico (inmunidad), tolerancia (hace falta más dosis) y dependencia.
 ? Un medicamento tiene una semivida de 6 horas. ¿Cuánto tarda en llegar a un nivel estable, aproximadamente?
 + De 24 a 30 horas
-- 6 horas
-- 12 horas
-- Una semana
+- Unas 6 horas
+- De 10 a 12 horas
+- Una semana entera
 ! Son 4 a 5 semividas.
 ? ¿Qué vía tiene una biodisponibilidad del 100 %?
 + Endovenosa
@@ -41,7 +41,7 @@ Adverso (daño no buscado con dosis normal), tóxico (exceso), alérgico (inmuni
 ? Un medicamento que ocupa el receptor sin activarlo es un:
 + Antagonista
 - Agonista
-- Cofactor
+- Coagonista
 - Placebo
 ! La naloxona, por ejemplo, bloquea los receptores de opioides.
 
@@ -84,7 +84,7 @@ Preguntar por alergias siempre, tomar cultivos antes si se puede, respetar horar
 ! Se frena o detiene, se avisa y se pasa más lento.
 ? Una persona con gripe pide antibióticos. ¿Qué le explicás?
 + Que la gripe es viral y el antibiótico no la mejora
-- Que tome solo dos días
+- Que lo tome solo dos días, hasta sentirse mejor
 - Que use los que le sobraron
 - Que lo tome junto con la vacuna
 ! El mal uso aumenta la resistencia.
@@ -112,8 +112,8 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 ? ¿Cuál es el antídoto del paracetamol?
 + N-acetilcisteína
 - Naloxona
-- Atropina
 - Vitamina K
+- Bicarbonato de sodio
 ! Rinde más dentro de las 8 horas de la toma, pero también se indica después.
 ? Un niño con varicela tiene fiebre. ¿Qué medicamento no se le da?
 + Aspirina
@@ -123,7 +123,7 @@ Los psicofármacos y opioides tienen guarda bajo llave, registro y control entre
 ! Se asocia al síndrome de Reye.
 ? Una persona toma prednisona hace meses y quiere dejarla. ¿Qué le explicás?
 + Que se baja de a poco, con indicación médica
-- Que puede cortarla ese mismo día
+- Que puede cortarla ese mismo día sin riesgo
 - Que la reemplace por ibuprofeno
 - Que tome dosis doble y corte
 ! La glándula suprarrenal está frenada y cortar de golpe es peligroso.
@@ -169,7 +169,7 @@ Regla práctica: antes de un medicamento que baja el pulso o la presión, **medi
 ! Puede cerrar la vía aérea.
 ? ¿Qué pregunta es clave antes de dar nitroglicerina?
 + Si tomó sildenafil o similares
-- Si comió frutas
+- Si comió frutas ácidas hoy
 - Si durmió bien
 - Si usa anteojos
 ! La combinación puede causar una caída grave de la presión.
@@ -207,8 +207,8 @@ Al aplicar enoxaparina no se quita la burbuja de la jeringa prellenada cuando se
 ! Puede tener un sangrado que se manifieste más tarde.
 ? ¿Qué recomendás sobre las verduras verdes a quien toma acenocumarol?
 + Mantener una cantidad parecida todas las semanas
-- No volver a comerlas
-- Comer el doble
+- No volver a comerlas mientras dure el tratamiento
+- Comer el doble para compensar
 - Comerlas solo crudas
 ! Los cambios bruscos de vitamina K modifican el RIN.
 
@@ -243,8 +243,8 @@ Los tiempos son aproximados y cambian según la marca y la persona.
 ! Así no se contamina el frasco transparente con la turbia.
 ? Se aplicó NPH a las 8 de la mañana. ¿Cuándo hay más riesgo de hipoglucemia?
 + Entre el mediodía y la noche
-- A los 10 minutos
-- A las 24 horas
+- A los 10 minutos de aplicarla
+- Recién a las 24 horas
 - No tiene pico
 ! El pico aparece entre 4 y 12 horas después.
 ? ¿Cuál de estos antidiabéticos provoca hipoglucemia con más frecuencia?
@@ -277,14 +277,14 @@ La **ranitidina** se retiró del mercado argentino en 2020 por una impureza; pue
 ! Se avisa enseguida; tiene tratamiento.
 ? ¿Cuándo se toma el omeprazol?
 + En ayunas, media hora antes del desayuno
-- Al acostarse, con leche
-- Después de almorzar
+- A la noche, con un vaso de leche tibia
+- Una hora después de almorzar
 - Solo cuando hay dolor
 ! Actúa mejor sobre las bombas que activa la comida.
 ? ¿Qué efecto esperás después de nebulizar con salbutamol?
 + Temblor leve y aumento del pulso
-- Sueño profundo
-- Pulso lento
+- Sueño profundo y relajación
+- Pulso lento y palidez
 - Fiebre
 ! Estimula receptores beta.
 ? A una persona con diarrea con sangre y fiebre no se le da:
@@ -411,7 +411,7 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 ! Es bastante más rápida que la del adulto.
 ? ¿Para qué se indica ácido fólico antes y al inicio del embarazo?
 + Para prevenir defectos del tubo neural
-- Para evitar las náuseas
+- Para evitar las náuseas y los vómitos
 - Para subir la presión
 - Para madurar el pulmón
 ! El tubo neural se cierra en las primeras semanas.
@@ -423,8 +423,8 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 ! Pueden ser signos de preeclampsia grave.
 
 # complicaciones | Complicaciones del embarazo
-@ htaemb, cima
-~ Se cotejaron la preeclampsia, la eclampsia y el sulfato de magnesio; los otros cuadros son contenido general. La guía nacional es de una edición anterior a 2016 y pide una diuresis alta; otros protocolos aceptan menos: seguí el de tu institución.
+@ htapba, htaemb, cima
+~ Se cotejaron la preeclampsia, la eclampsia y el sulfato de magnesio; los otros cuadros son contenido general. Las guías no coinciden en la diuresis ni en qué hacer si el reflejo está disminuido: seguí el protocolo de tu institución.
 | Cuadro | Claves |
 | Preeclampsia | Presión ≥140/90 después de la semana 20 con proteinuria o daño de órganos |
 | Eclampsia | Se suman convulsiones |
@@ -435,7 +435,7 @@ Al menos **8 visitas** en un embarazo de bajo riesgo. Peso, presión, altura ute
 | Embarazo ectópico | Dolor abdominal y sangrado en el primer trimestre |
 | Amenaza de parto prematuro | Contracciones antes de la semana 37 |
 ## Sulfato de magnesio
-Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 16 por minuto) y diuresis (más de 100 ml/h, según la guía nacional). Reflejo y respiración, **cada 30 minutos**. Se elimina por la orina: si orina poco, se acumula; avisar. Antídoto: **gluconato de calcio**.
+Previene y trata las convulsiones. Se controla: **reflejo rotuliano**, respiración (más de 16 por minuto) y **diuresis cada hora**. Reflejo y respiración, **cada 30 minutos**. La guía bonaerense, más nueva, alerta si orina **menos de 100 ml en 4 horas**; la nacional, anterior, pide más de 100 ml por hora. Se elimina por la orina: si orina poco, se acumula; avisar. Antídoto: **gluconato de calcio**.
 > No se hace tacto vaginal si hay sangrado y no se descartó placenta previa.
 En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar duración.
 ? Embarazada de 34 semanas con sangrado rojo abundante, sin dolor. ¿Qué cuadro es más probable?
@@ -446,8 +446,8 @@ En una convulsión: de costado, proteger, oxígeno, pedir ayuda, registrar durac
 ! El desprendimiento suele doler y el útero está duro.
 ? Recibe sulfato de magnesio y perdió el reflejo rotuliano. ¿Qué significa?
 + Toxicidad: detener, avisar y preparar gluconato de calcio
-- Que la dosis es la correcta
-- Que hay que subir la dosis
+- Que la dosis es la correcta y hay que seguir igual
+- Que hay que subir la dosis y controlar en una hora
 - Que empieza el trabajo de parto
 ! Es el primer signo, antes de la depresión respiratoria.
 ? ¿Qué diferencia a la eclampsia de la preeclampsia?
@@ -476,14 +476,14 @@ Libre movimiento, líquidos, alivio del dolor, contacto piel con piel, clampeo o
 Rotura de bolsa: mirar **color** (verde: meconio), olor, cantidad y controlar los latidos. Si asoma el cordón: elevar la presentación, posición de rodillas y pecho, y pedir ayuda urgente.
 ? Una clínica no deja entrar a la pareja al parto «por norma interna». Según la Ley 25.929:
 + Tiene derecho a estar acompañada por quien elija
-- Es decisión exclusiva de la clínica
+- Es una decisión exclusiva de cada clínica
 - Solo vale en hospitales públicos
-- Solo si el parto es vaginal
+- Solo tiene ese derecho si el parto es vaginal
 ! La ley alcanza al trabajo de parto, parto y posparto, en ambos ámbitos.
 ? Se rompe la bolsa y el líquido es verdoso. ¿Qué indica?
 + Presencia de meconio: controlar latidos y avisar
-- Líquido normal a término
-- Infección urinaria
+- Líquido normal en un embarazo a término
+- Infección urinaria: pedir un urocultivo
 - Que el bebé ya nació a la pelvis
 ! Puede ser signo de sufrimiento fetal.
 ? ¿Qué período del parto termina con la salida de la placenta?
@@ -526,15 +526,15 @@ Tristeza leve los primeros días es común. Si dura **más de dos semanas** o ha
 ! Ayudarla a orinar y volver a controlar.
 ? Con 350 ml de sangrado, TA 88/50 y FC 118 después del parto, según la OMS 2025:
 + Hay que actuar ya, sin esperar a los 500 ml
-- Es normal hasta los 500 ml
-- Se controla en 4 horas
+- Es normal: se espera hasta los 500 ml
+- Se la vuelve a controlar en 4 horas
 - Solo se registra
 ! Los signos vitales alterados desde 300 ml activan la respuesta.
 ? Tres semanas después del parto llora todo el día y dice que no puede cuidar al bebé. ¿Qué corresponde?
 + Evaluación urgente por posible depresión posparto
-- Tranquilizarla: les pasa a todas
+- Tranquilizarla: les pasa a todas y se va solo
 - Sugerirle que duerma más
-- Esperar a los seis meses
+- Esperar a que cumpla los seis meses de puerperio
 ! Pasadas las dos semanas ya no es una tristeza pasajera.
 
 # recien | Recién nacido
@@ -623,22 +623,26 @@ Son pocas: VIH de la madre (en la Argentina **no se recomienda** amamantar; si l
 ! Los chasquidos y el dolor indican que hay que corregirla.
 
 # nino | Crecimiento, desarrollo y niño enfermo
-@ irab, febril
-~ Se cotejaron la bronquiolitis y la convulsión febril. Las pautas del desarrollo, la deshidratación y los valores por edad son contenido general y cambian según la tabla.
+@ irab, febril, iodi, pulsoedad
+~ Se cotejaron la bronquiolitis, la convulsión febril, las pautas del desarrollo y el pulso. La pinza, el aumento de peso, la respiración por edad y la deshidratación son contenido general. No encontramos una tabla argentina de signos vitales por edad.
 ## Pautas del desarrollo (aproximadas)
 | Edad | Hito |
 | 2 meses | Sonrisa social |
 | 4 meses | Sostiene la cabeza |
 | 6 meses | Se sienta con apoyo |
-| 9 meses | Gatea, pinza inferior |
-| 12 meses | Primeros pasos, primeras palabras |
-| 2 años | Frases de dos palabras |
+| 8 meses | Se sienta sin apoyo |
+| 9 a 12 meses | Gatea o repta, se para agarrado, usa la pinza |
+| 12 meses | Primeras palabras; algunos ya dan pasos |
+| 14 a 15 meses | Camina solo |
+| 18 a 24 meses | Frases de dos palabras |
+Cada chico tiene su ritmo: si se atrasa, se avisa al equipo, no se diagnostica por un solo dato.
 Peso: se duplica a los 5–6 meses y se triplica al año.
 | Edad | Pulso | Respiración |
 | Recién nacido | 120–160 | 40–60 |
 | 1 año | 100–150 | 25–40 |
 | 5 años | 80–120 | 20–25 |
 | 12 años | 60–100 | 15–20 |
+Las tablas no coinciden. MedlinePlus da para el pulso en reposo 80–130 entre 1 y 2 años, y 75–115 entre 5 y 6.
 ## Dificultad respiratoria
 Aleteo nasal, tiraje, quejido, respiración rápida. **Bronquiolitis:** menores de 2 años, sobre todo por virus sincicial respiratorio. Oxígeno si lo necesita, hidratación, semisentado, solución salina y aspirar la nariz. Comer poco y seguido; con **60 respiraciones por minuto o más**, no darle de comer por boca y avisar.
 ## Deshidratación
@@ -647,21 +651,21 @@ Ojos hundidos, llanto sin lágrimas, pliegue, boca seca, menos pañales, fontane
 En el piso, de costado, nada en la boca, aflojar la ropa, medir el tiempo. Si dura más de 5 minutos: emergencia. Es más común entre los 6 meses y los 5 años.
 ? Un bebé de 5 meses tiene tiraje, aleteo nasal y 68 respiraciones por minuto. ¿Qué hacés?
 + Avisar ya: tiene dificultad respiratoria importante
-- Darle el biberón acostado
+- Darle el biberón acostado para que se calme
 - Esperar a que duerma
 - Darle un jarabe para la tos
 ! Alimentarlo así puede hacer que aspire.
 ? ¿Cuál es la primera opción para un niño con deshidratación leve que tolera líquidos?
 + Sales de rehidratación oral en pequeños sorbos
-- Gaseosa cola
-- Suero endovenoso siempre
+- Gaseosa cola sin gas, en vasos grandes
+- Suero endovenoso, siempre
 - Jugo con azúcar
 ! Las bebidas azucaradas pueden empeorar la diarrea.
 ? Un niño convulsiona con fiebre. ¿Qué no hacés?
 + Ponerle algo entre los dientes
 - Ubicarlo de costado
-- Medir cuánto dura
-- Alejar objetos
+- Medir cuánto dura la crisis
+- Alejar los objetos duros
 ! Puede lastimarlo u obstruir la vía aérea.
 ? ¿A qué edad un bebé suele triplicar el peso de nacimiento?
 + Cerca del año
@@ -701,8 +705,8 @@ Señales: lesiones en distintas etapas, relato que no coincide, miedo, regresion
 ! Es un deber legal; no hace falta certeza.
 ? Una adolescente de 15 años consulta sola por anticoncepción. ¿Qué hacés?
 + Le das información y atención confidencial
-- Le pedís que vuelva con su madre
-- Llamás a la escuela
+- Le pedís que vuelva acompañada por su madre
+- Llamás a la escuela para avisar
 - Le decís que es muy chica
 ! Tiene derecho a la información y a decidir según su autonomía progresiva.
 ? ¿Entre qué edades ubica la OMS la adolescencia?
@@ -786,10 +790,10 @@ La B12 está solo en alimentos de origen animal: quien sigue una dieta vegana ne
 - A, B, C y D
 ! Se guardan en la grasa y pueden ser tóxicas en exceso.
 ? ¿Qué vitamina debe suplementar una persona vegana?
-+ B12
-- C
-- K
-- A
++ Vitamina B12
+- Vitamina C
+- Vitamina K
+- Vitamina A
 ! Su falta causa anemia y daño nervioso.
 ? Una persona con alcoholismo, confusión y marcha inestable puede tener falta de:
 + Vitamina B1
@@ -817,13 +821,13 @@ Es de por vida. La contaminación cruzada importa: utensilios, tostadora y aceit
 Tos al tragar, voz húmeda, babeo. Sentado a 90°, bocados chicos, espesante según indicación, 30 minutos sentado después. No usar sorbete sin evaluación.
 ? ¿Qué puede comer una persona celíaca?
 + Arroz y maíz certificados sin TACC
-- Pan de centeno
+- Pan de centeno casero
 - Galletitas de avena común
-- Sémola de trigo
+- Sémola de trigo bien cocida
 ! Trigo, avena, cebada y centeno están excluidos.
 ? Una persona tose cada vez que toma agua. ¿Qué hacés?
 + Suspendés la vía oral y pedís que evalúen la deglución
-- Le das agua con sorbete
+- Le das agua con sorbete y la cabeza hacia atrás
 - Le das comida más seca
 - La acostás para que trague mejor
 ! Hay riesgo de neumonía por aspiración.
@@ -858,9 +862,9 @@ Por vena, cuando el intestino no puede usarse. Suele ir por vía **central** y e
 **Síndrome de realimentación:** al volver a comer después de un ayuno largo bajan fósforo, potasio y magnesio. Se empieza de a poco.
 ? ¿Cuál es la principal ventaja de la nutrición enteral sobre la parenteral?
 + Mantiene activo el intestino, con menos riesgo de infección
-- No necesita controles
+- Aporta siempre más calorías y más proteínas por día
 - Puede darse sin sonda ni ostomía
-- Aporta más calorías siempre
+- No necesita controles
 ! Si el intestino funciona, se usa.
 ? Se terminó la bolsa de nutrición parenteral y no hay otra. ¿Qué riesgo hay si se corta de golpe?
 + Hipoglucemia
@@ -913,8 +917,8 @@ Preguntá: ¿qué cree que causó su problema?, ¿qué hizo para aliviarlo?, ¿h
 ! Juzga sin conocer condiciones ni motivos.
 ? Una familia usa un té inofensivo junto con el tratamiento. Según Leininger, conviene:
 + Preservar la práctica y verificar que no interfiera
-- Prohibirla
-- Reemplazar el tratamiento por el té
+- Prohibirla mientras dure el tratamiento
+- Reemplazar el tratamiento por el té de la familia
 - Ignorar el dato
 ! Hay que preguntar qué hierba es, porque algunas interactúan con medicamentos.
 ? Una persona trans figura con otro nombre en su DNI. ¿Cómo la llamás?

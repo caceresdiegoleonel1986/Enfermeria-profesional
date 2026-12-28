@@ -217,7 +217,7 @@ Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyu
 ? ¿Dónde se absorben la mayoría de los nutrientes?
 + En el intestino delgado
 - En el estómago
-- En el colon
+- En el intestino grueso
 - En el esófago
 ! Sus vellosidades multiplican la superficie.
 ? ¿Qué función cumple la bilis?
@@ -227,10 +227,10 @@ Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyu
 - Baja la glucemia
 ! La fabrica el hígado y la guarda la vesícula.
 ? A una persona le extirparon el estómago. ¿Qué vitamina puede faltarle?
-+ B12
-- C
-- D
-- K
++ Vitamina B12
+- Vitamina C
+- Vitamina D
+- Vitamina K
 ! Sin factor intrínseco, el íleon no la absorbe.
 ? ¿Qué hormona del páncreas sube la glucemia?
 + El glucagón
@@ -261,9 +261,9 @@ pH arterial normal: **7,35 a 7,45**. PaCO2 35–45 mmHg (la maneja el pulmón, r
 ! Hay cerca de un millón en cada riñón.
 ? ¿Qué no debería aparecer en la orina normal?
 + Proteínas en cantidad
-- Urea
-- Creatinina
-- Agua
+- Restos de urea
+- Creatinina filtrada
+- Agua y sales
 ! El glomérulo sano las retiene.
 ? pH 7,28, PaCO2 58 mmHg y bicarbonato 25. ¿Qué alteración es?
 + Acidosis respiratoria
@@ -392,9 +392,9 @@ Agente → reservorio → puerta de salida → transmisión → puerta de entrad
 ! Las manos son el vehículo más frecuente.
 ? ¿Cuál de estos sitios es normalmente estéril?
 + El líquido cefalorraquídeo
-- La boca
-- El colon
-- La piel
+- La mucosa de la boca
+- El interior del colon
+- La piel de las manos
 ! Encontrar bacterias allí siempre es importante.
 
 # bacterias | Bacterias y tinción de Gram
@@ -460,7 +460,7 @@ Antibiograma: indica a qué antibióticos es sensible (S), intermedia (I) o resi
 ! El antibiótico puede impedir que la bacteria crezca. No hay que demorar el tratamiento si la persona está grave.
 ? Paciente con sonda vesical. ¿De dónde se toma el urocultivo?
 + Del puerto de muestras, previamente desinfectado
-- De la bolsa colectora
+- De la bolsa colectora, con jeringa estéril
 - Desconectando la sonda de la bolsa
 - De la punta de la sonda al retirarla
 ! La orina de la bolsa lleva horas a temperatura ambiente.
@@ -500,8 +500,8 @@ SAMR, BLEE, KPC, VRE son siglas de bacterias resistentes. Se previene usando bie
 ! Llega desde el intestino a la uretra.
 ? Fiebre, rigidez de nuca y petequias en un adolescente. ¿Qué hacés?
 + Avisar de inmediato y aplicar precauciones por gotas
-- Dar un antitérmico y controlar mañana
-- Indicar reposo en su casa
+- Dar un antitérmico y volver a controlar mañana
+- Indicar reposo en su casa y mucho líquido
 - Esperar el cultivo para avisar
 ! Puede ser una infección por meningococo, que avanza en horas.
 ? Una bacteria KPC preocupa porque:
@@ -512,7 +512,7 @@ SAMR, BLEE, KPC, VRE son siglas de bacterias resistentes. Se previene usando bie
 ! Requiere precauciones de contacto.
 ? Una neumonía que empieza al quinto día de internación se considera:
 + Asociada al cuidado de la salud
-- De la comunidad
+- Adquirida en la comunidad
 - Congénita
 - Alérgica
 ! El corte habitual son 48 horas desde el ingreso.
@@ -534,7 +534,7 @@ SAMR, BLEE, KPC, VRE son siglas de bacterias resistentes. Se previene usando bie
 Superficiales (tiñas, uñas), candidiasis (muguet, vaginal, del pañal) y sistémicos (histoplasmosis). La cándida aprovecha antibióticos, diabetes e inmunosupresión.
 ? ¿Cómo transmite el Chagas la vinchuca?
 + Por sus heces, que entran por la picadura o las mucosas
-- Por la saliva al picar
+- Por la saliva que inyecta en la piel cuando pica
 - Por contacto con su cuerpo seco
 - Por el aire de la habitación
 ! La persona se rasca y arrastra las heces hacia la herida.
@@ -552,19 +552,19 @@ Superficiales (tiñas, uñas), candidiasis (muguet, vaginal, del pañal) y sist�
 ! La hembra sale de noche a poner huevos.
 ? ¿Qué debe evitar una embarazada sin anticuerpos contra toxoplasma?
 + Carne poco cocida y la limpieza de la bandeja del gato
-- El contacto con otras embarazadas
+- El contacto con otras embarazadas y con niños
 - Los lácteos pasteurizados
 - Las frutas bien lavadas
 ! La infección en el embarazo puede afectar al bebé.
 
 # dengue | Dengue, zika, chikungunya y otras de la región
-@ dengue, hanta, lepto
+@ dengue2024, dengue, hanta, lepto
 ~ Zika y chikungunya no se compararon. La definición de caso y la vacuna del dengue cambian: consultá el boletín vigente.
 El mosquito ***Aedes aegypti*** pica de día y se cría en agua limpia quieta. La prevención más efectiva es **eliminar recipientes con agua**.
 ## Dengue
 Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. Hay cuatro serotipos; una segunda infección con otro puede ser más grave.
-> Signos de alarma, sobre todo al **bajar la fiebre**: dolor abdominal intenso y sostenido, vómitos persistentes, sangrado de mucosas, somnolencia o irritabilidad, mareos, hinchazón.
-- Tratamiento: hidratación y **paracetamol**. No dar aspirina, ibuprofeno ni inyecciones intramusculares, por el riesgo de sangrado.
+> Signos de alarma, sobre todo al **bajar la fiebre**: dolor abdominal intenso y sostenido, vómitos persistentes (tres o más en una hora, o cuatro en seis horas), sangrado de mucosas, somnolencia o irritabilidad, líquido acumulado en el abdomen o el pulmón, hígado que crece de golpe y hematocrito en aumento. **Uno solo alcanza** para avisar: la guía nacional indica internar e hidratar por vena.
+- Tratamiento: hidratación por boca, mejor con sales de rehidratación, y **paracetamol** o dipirona según indicación. No dar aspirina, ibuprofeno ni inyecciones intramusculares, por el riesgo de sangrado.
 ## Otras
 - **Zika:** riesgo de malformaciones en el embarazo; también se transmite por vía sexual.
 - **Chikungunya:** dolor articular intenso y a veces prolongado.
@@ -590,8 +590,8 @@ Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. H
 ! El insecticida mata al mosquito adulto, no a los huevos.
 ? Vas a limpiar un galpón cerrado en zona de hantavirus. ¿Qué hacés?
 + Ventilar y humedecer con lavandina diluida antes de limpiar
-- Barrer en seco lo más rápido posible
-- Usar un ventilador para sacar el polvo
+- Barrer en seco lo más rápido posible y salir
+- Prender un ventilador para sacar todo el polvo
 - Entrar y quemar los papeles
 ! Barrer en seco levanta partículas infectadas.
 `);
@@ -707,9 +707,9 @@ Anafilaxia a una dosis previa o a un componente. Las vacunas vivas (triple viral
 ! Se simplificó a dosis única.
 ? Una embarazada de 24 semanas recibió triple bacteriana acelular en su embarazo anterior. ¿Se la aplicás?
 + Sí, corresponde en cada embarazo desde la semana 20
-- No, protege de por vida
+- No, la dosis anterior la protege de por vida
 - No, está contraindicada en el embarazo
-- Solo si trabaja en salud
+- Solo si trabaja en un equipo de salud
 ! Le pasa anticuerpos contra la tos convulsa al bebé.
 ? Un bebé llega a vacunarse con mocos y 37,3 °C. ¿Qué hacés?
 + Lo vacunás: un cuadro leve no lo impide
@@ -753,9 +753,9 @@ Un evento adverso se notifica como **ESAVI**.
 ! La puerta tiene los mayores cambios de temperatura.
 ? Se cortó la luz toda la noche. ¿Qué hacés con las vacunas?
 + Las separás en frío, las rotulás y consultás antes de usarlas
-- Las tirás todas a la basura
+- Las usás todas ese mismo día, antes de que se arruinen
 - Las usás ese mismo día
-- Las congelás para recuperarlas
+- Las congelás para que recuperen la potencia
 ! Puede que algunas sirvan, según la temperatura y el tiempo.
 ? ¿Cuánto tiempo se observa a la persona después de vacunarla?
 + De 15 a 30 minutos
@@ -823,10 +823,10 @@ No se da a menores de 1 año, por el riesgo de **botulismo**.
 - Infección por oxiuros
 ! Necesita atención urgente por el daño renal.
 ? ¿Cómo se previene el síndrome urémico hemolítico?
-+ Cocinando bien la carne picada y lavándose las manos
-- Dando antibióticos ante toda diarrea
++ Cocinando bien la carne y lavándose las manos
+- Dando antibióticos ante cualquier diarrea
 - Evitando los lácteos pasteurizados
-- Vacunando a los 2 meses
+- Vacunando a todos a los 2 meses de vida
 ! La carne picada debe perder el color rosado en todo su interior.
 ? ¿Por qué no se da miel a un bebé de 8 meses?
 + Por el riesgo de botulismo
@@ -907,15 +907,15 @@ Hechos → personas afectadas → valores en conflicto → opciones → marco le
 ! Después solo en las situaciones que prevé la ley.
 ? Un profesional objetor de conciencia recibe a una persona con una complicación posaborto. ¿Qué corresponde?
 + Atenderla: la objeción no permite negar ese cuidado
-- Derivarla a otra ciudad sin atenderla
+- Derivarla a otra ciudad sin haberla atendido
 - Pedirle que explique sus motivos
 - Hacer la denuncia antes de atender
 ! La atención postaborto siempre debe garantizarse.
 ? Según la Ley 27.447, ¿se puede informar al receptor quién fue su donante?
 + No, se protege la confidencialidad de ambos
-- Sí, siempre que lo pida
+- Sí, siempre que el receptor lo pida por escrito
 - Sí, si paga los gastos
-- Solo si lo autoriza enfermería
+- Solo si lo autoriza la enfermera a cargo
 ! La ley exceptúa a quienes se manifiestan pública y voluntariamente.
 
 # limites | Limitación del esfuerzo terapéutico
@@ -932,14 +932,14 @@ Toda persona capaz mayor de edad puede dejar por escrito qué tratamientos acept
 Escuchar, aliviar, cuidar boca y piel, evitar controles sin sentido, acompañar a la familia y aportar la mirada de quien está 24 horas.
 ? Retirar una medida que solo prolonga la agonía, con acuerdo y registro, es:
 + Adecuación del esfuerzo terapéutico
-- Eutanasia
+- Eutanasia, aunque haya acuerdo
 - Abandono de persona
 - Obstinación terapéutica
 ! La muerte se produce por la enfermedad, no por la decisión.
 ? ¿Qué diferencia a la sedación paliativa de la eutanasia?
 + Busca aliviar un síntoma que no cede, no causar la muerte
-- Usa siempre el mismo medicamento
-- No necesita consentimiento
+- Usa siempre el mismo medicamento y la misma dosis
+- No necesita el consentimiento de nadie
 - Solo se hace en el domicilio
 ! Cambian la intención, la dosis y el resultado que se busca.
 ? Las directivas anticipadas:
@@ -950,8 +950,8 @@ Escuchar, aliviar, cuidar boca y piel, evitar controles sin sentido, acompañar 
 ! Expresan la voluntad de la persona capaz.
 ? Se decidió no reanimar a una persona. ¿Qué pasa con sus cuidados?
 + Se mantienen higiene, confort, analgesia y compañía
-- Se suspende toda atención de enfermería
-- Se retira la analgesia
+- Se suspende toda la atención de enfermería
+- Se retira la analgesia, porque ya no sirve
 - Se prohíben las visitas
 ! No reanimar no significa no cuidar.
 `);

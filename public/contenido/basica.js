@@ -98,8 +98,8 @@ Se hacen y registran los cuidados, y se compara el resultado con el objetivo. Si
 ! Lo subjetivo lo cuenta la persona; lo demás se mide o se observa.
 ? ¿Cuál es un diagnóstico de enfermería y no un diagnóstico médico?
 + Limpieza ineficaz de las vías aéreas
-- Neumonía de la comunidad
-- Insuficiencia cardíaca
+- Neumonía adquirida en la comunidad
+- Insuficiencia cardíaca descompensada
 - Diabetes tipo 2
 ! El diagnóstico de enfermería describe la respuesta de la persona, no la enfermedad.
 ? ¿Qué objetivo está mejor formulado?
@@ -149,16 +149,16 @@ Presioná unos segundos sobre la tibia. Si queda una marca (fóvea), hay edema. 
 - ¿Es alérgico a la penicilina?
 ! Las abiertas dejan contar; las cerradas se contestan con sí o no.
 ? Percutís el tórax y suena mate en una base pulmonar. ¿Qué sugiere?
-+ Líquido o tejido sólido donde debería haber aire
-- Aire en exceso en el pulmón
-- Pulmón con ventilación normal
++ Líquido o tejido sólido en lugar de aire
+- Aire en exceso atrapado en el pulmón
+- Pulmón sano, con ventilación normal
 - Ruidos intestinales aumentados
 ! El pulmón con aire suena sonoro; el derrame o la condensación suenan mate.
 ? En la regla ALICIA, ¿qué se pregunta con «carácter»?
-+ Cómo es el dolor: opresivo, punzante, quemante
-- Cuánto duele de 0 a 10
-- Hacia dónde se corre
-- Con qué se calma
++ Cómo es: opresivo, punzante, quemante
+- Cuánto duele en una escala de 0 a 10
+- Hacia qué parte del cuerpo se corre
+- Con qué se calma o empeora
 ! Las otras son intensidad, irradiación y alivio.
 
 # temperatura | Temperatura corporal
@@ -312,9 +312,9 @@ El diagnóstico no se hace con una sola toma: se necesitan al menos dos lecturas
 ! Comprimir el brazo de la fístula puede trombosarla.
 ? ¿Qué ruido de Korotkoff marca la presión diastólica en el adulto?
 + La desaparición de los ruidos
-- El primer ruido claro
-- El ruido más fuerte
-- El segundo ruido
+- El primer ruido claro que se oye
+- El momento del ruido más fuerte
+- El segundo ruido que se oye
 ! El primero marca la sistólica.
 
 # manos | Higiene de manos
@@ -357,7 +357,7 @@ Uñas cortas, sin esmalte ni anillos. Los guantes **no** reemplazan la higiene: 
 ! Los guantes pueden tener microperforaciones y las manos se contaminan al retirarlos.
 
 # bioseguridad | Bioseguridad y aislamientos
-@ aislamiento, res134
+@ aislamiento, res134, rescovid, resmendoza
 ~ Los colores de bolsas y los plazos de aislamiento dependen de la provincia y de la institución.
 ## Precauciones estándar
 Con **todas** las personas, siempre: higiene de manos, guantes si puede haber contacto con fluidos, protección ocular y barbijo si puede salpicar, camisolín, manejo seguro de cortopunzantes e higiene respiratoria.
@@ -369,7 +369,7 @@ Con **todas** las personas, siempre: higiene de manos, guantes si puede haber co
 La varicela suma contacto y vía aérea.
 ## Cortopunzantes
 - No reencapuchar. Descartar en el momento, en recipiente rígido, y cambiarlo al llegar a las tres cuartas partes.
-- La bolsa roja se usa para los residuos biopatogénicos y la negra para los comunes en la mayoría de las jurisdicciones.
+- La bolsa roja se usa para los residuos biopatogénicos y la negra para los comunes en la mayoría de las jurisdicciones. La roja se llena hasta las tres cuartas partes y se cierra con precinto.
 ## Si te pinchás
 Lavar con agua y jabón sin exprimir ni usar lavandina, avisar enseguida, registrar el accidente y consultar: la profilaxis para VIH se inicia cuanto antes, idealmente en las primeras horas.
 ? ¿Con qué pacientes se aplican las precauciones estándar?
@@ -534,8 +534,8 @@ Cambios de posición con un plan individual (en general cada 2 a 4 horas), talon
 ! El masaje daña los capilares y el aro corta la circulación alrededor.
 ? La lesión del sacro está cubierta por una placa negra que no deja ver el fondo:
 + Es no clasificable hasta que se vea el fondo
-- Es estadio 2, porque no sangra
-- Es estadio 4, porque es negra
+- Es estadio 2, porque no sangra al tocarla
+- Es estadio 4, porque el tejido es negro
 - Es estadio 1, porque está seca
 ! Sin ver la profundidad no se puede asignar estadio.
 ? Una persona sentada en silla de ruedas todo el día tiene más riesgo en:
@@ -578,8 +578,8 @@ Solución fisiológica a baja presión, de lo limpio a lo sucio, y un apósito q
 ! En la primera se unen los bordes con sutura.
 ? Ves tejido rojo, brillante y con pequeños granos. ¿Qué es?
 + Tejido de granulación
-- Esfacelo
-- Necrosis
+- Esfacelo húmedo
+- Necrosis reciente
 - Infección segura
 ! Es tejido nuevo con vasos: hay que protegerlo.
 ? Una herida limpia que granula bien se lava preferentemente con:
@@ -614,10 +614,10 @@ Insulina, heparina y otros anticoagulantes, opioides, potasio endovenoso, citost
 ## Si hay un error
 Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para mejorar el sistema, no para castigar.
 ? ¿Cuál es la mejor forma de identificar a una persona antes de medicarla?
-+ Pedirle nombre completo y otro dato, y compararlo con la pulsera
++ Pedirle nombre y otro dato, y compararlo con la pulsera
 - Preguntarle «¿usted es Gómez?» y esperar el sí
 - Mirar el número de cama en la planilla
-- Consultar al paciente de la cama de al lado
+- Preguntarle a la persona de la cama de al lado
 ! Una persona confundida puede decir que sí a cualquier nombre.
 ? Un compañero te pide que administres una medicación que cargó él y no está rotulada. ¿Qué hacés?
 + No la administrás y preparás una nueva
@@ -669,9 +669,9 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! Está lejos del nervio ciático y de los vasos grandes.
 ? ¿Con qué ángulo se coloca la prueba de tuberculina (PPD)?
 + De 5 a 15 grados
-- A 45 grados
+- De 45 a 60 grados
 - A 90 grados
-- A 30 grados
+- De 25 a 30 grados
 ! Es intradérmica y debe formar una pápula.
 ? Después de aplicar heparina subcutánea en el abdomen:
 + No se frota la zona
@@ -681,9 +681,9 @@ Valorar a la persona, avisar, tratar, registrar y notificar. Se notifica para me
 ! Frotar favorece el hematoma.
 ? Un lactante de 4 meses necesita una inyección intramuscular. ¿Dónde?
 + En el vasto lateral del muslo
-- En el dorsoglúteo
-- En el deltoides
-- En el abdomen
+- En el dorsoglúteo, arriba y afuera
+- En el deltoides del brazo
+- En el abdomen, lejos del ombligo
 ! Es el músculo más desarrollado a esa edad.
 ? Un comprimido de liberación prolongada no pasa por la sonda. ¿Qué hacés?
 + Consultás para cambiar la forma farmacéutica
@@ -767,8 +767,8 @@ Anotar cantidad, color y aspecto. En el drenaje de tórax, el frasco va por deba
 - En el piso, para favorecer la gravedad
 ! Si queda alta, la orina vuelve a la vejiga.
 ? Según el CDC, ¿cuándo se cambia una sonda vesical permanente?
-+ Por indicación clínica: infección, obstrucción o circuito abierto
-- Cada 7 días, sin excepción
++ Por indicación clínica, como infección u obstrucción
+- Cada 7 días, sin excepción, aunque funcione bien
 - Todos los días junto con la bolsa
 - Cada vez que se higieniza a la persona
 ! El cambio de rutina a fecha fija no está recomendado.
@@ -910,8 +910,8 @@ Posición, frío o calor, respiración, masaje, música, presencia y buen descan
 ? Dolor en los pies «como quemazón y electricidad» en una persona con diabetes:
 + Neuropático
 - Somático
+- Psicógeno
 - Visceral
-- Fantasma
 ! Se debe a daño de los nervios.
 
 # registros | Registros y pase de guardia
@@ -927,14 +927,14 @@ Lo que no está escrito no se puede demostrar. Según la Ley 26.529, las planill
 **S**ituación, **B**ackground o antecedentes, **A**valoración y **R**ecomendación. Ejemplo: «Llamo por Ana, cama 4, tiene TA 85/50. Operada ayer de cadera. Creo que está sangrando: apósito empapado y FC 122. Necesito que venga ahora».
 ? ¿Cuál es el mejor registro?
 + «14:10 h. Refiere dolor 7/10 en herida. Se administra analgésico indicado»
-- «Paciente molesto toda la tarde, se queja mucho»
+- «Paciente molesto toda la tarde, se queja mucho y pide que lo atiendan»
 - «Pasó buena guardia, sin novedades»
-- «Se le da un calmante porque lo pidió»
+- «Se le da un calmante porque lo pidió varias veces»
 ! Tiene hora, dato medible y acción concreta.
 ? Escribiste un dato equivocado en papel. ¿Qué corresponde?
 + Marcarlo con una línea legible, corregir y firmar
-- Taparlo con corrector
-- Arrancar la hoja y hacer otra
+- Taparlo con corrector y escribir encima
+- Arrancar la hoja y volver a escribirla
 - Dejarlo así y aclararlo de palabra
 ! El registro original debe poder leerse.
 ? ¿De quién es la historia clínica, según la Ley 26.529?
@@ -965,7 +965,7 @@ No la levantes de golpe. Valorá conciencia, dolor, deformidad y golpe en la cab
 Último recurso, con indicación, consentimiento informado o a la familia, el menor tiempo posible y control frecuente de piel, circulación y conciencia.
 ? Encontrás a una persona en el piso. ¿Qué hacés primero?
 + Valorar conciencia, dolor y lesiones antes de moverla
-- Sentarla rápido en la silla
+- Sentarla rápido en la silla para que descanse
 - Buscar la planilla de incidentes
 - Preguntarle por qué se levantó sola
 ! Moverla sin valorar puede agravar una fractura.
@@ -983,8 +983,8 @@ No la levantes de golpe. Valorá conciencia, dolor, deformidad y golpe en la cab
 ! Pueden causar lesiones, agitación y muerte.
 ? ¿Para qué sirve notificar un incidente sin daño?
 + Para corregir la causa antes de que lastime a alguien
-- Para sancionar a quien lo cometió
-- Para sumar puntos en la evaluación
+- Para saber a quién hay que sancionar por el error
+- Para sumar puntos en la evaluación anual
 - No sirve si no hubo daño
 ! La cultura de seguridad aprende de los casi errores.
 
@@ -1001,8 +1001,8 @@ Más sueño, piel fría y moteada, pausas al respirar, estertores, menos orina. 
 Con el fallecimiento certificado por un médico: respeto, privacidad para la familia, higiene, retirar o clampear dispositivos según norma, identificar y entregar pertenencias con registro. Si hay causa judicial, no se retira nada.
 ? ¿Cuándo se pueden iniciar los cuidados paliativos?
 + Desde el diagnóstico, junto con el tratamiento
-- Solo en las últimas 48 horas
-- Cuando la familia deja de visitar
+- Solo en las últimas 48 horas de vida
+- Cuando ya no queda ningún tratamiento
 - Solo si la persona tiene cáncer
 ! Se dirigen a cualquier enfermedad que amenaza o limita la vida.
 ? Una persona con enfermedad terminal rechaza un respirador. Según la Ley 26.742:

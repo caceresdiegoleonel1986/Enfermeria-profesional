@@ -20,8 +20,9 @@ for (const e of ESCALAS) { const min = e.i.reduce((a, [, o]) => a + Math.min(...
 for (const l of LAMINAS) { const [, , w, h] = l.vb.split(' ').map(Number); for (const [x, y, n, q] of l.p) ve(x > 8 && y > 8 && x < w - 8 && y < h - 8 && n && q, `${l.id}: punto ${n}`); }
 const sw = readFileSync(new URL('../public/sw.js', import.meta.url), 'utf8'); for (const f of archivos) ve(sw.includes(`'${f}'`), `sw.js no guarda ${f}`);
 const usadas = new Set([...CLASES.flatMap((c) => c.f), ...ESCALAS.map((e) => e.f), ...PASOS.flatMap((p) => p.f), 'vac2026']); unicos([...readFileSync(new URL('../public/contenido/consulta.js', import.meta.url), 'utf8').split('ESCALAS')[0].matchAll(/^ {2}(\w+): \[/gm)].map((m) => m[1]), 'clave de fuente');
-for (const l of LABORATORIO) ve(l.length === 3 || (/^\d{6}$/.test(l[3]) && l[4]), `laboratorio: ${l[0]}`); for (const f of Object.keys(FUENTES)) ve(usadas.has(f), `fuente sin usar: ${f}`);
+for (const l of LABORATORIO) ve(l.length === 3 || (/^(\d{6}|[a-z-]+\/[a-z-]+\/)$/.test(l[3]) && l[4]), `laboratorio: ${l[0]}`); for (const f of Object.keys(FUENTES)) ve(usadas.has(f), `fuente sin usar: ${f}`);
 // La respuesta correcta no debería delatarse por ser la más larga.
 const qs = CLASES.flatMap((c) => c.q), larga = qs.filter((q) => q.no.every((n) => q.ok.length > n.length * 1.3)).length;
+ve(!larga, `la correcta se delata por larga en ${larga} preguntas`);
 console.log(`${MATERIAS.length} materias, ${CLASES.length} clases, ${qs.length} preguntas, ${CASOS.length} casos, ${PASOS.length} procedimientos, ${LAMINAS.length} láminas, ${MEDICAMENTOS.length} medicamentos, ${GLOSARIO.length} términos. Correcta notoriamente más larga: ${larga}. Con fuente: ${CLASES.filter((c) => c.f.length).length}.`);
 if (fallas.length) { console.error(fallas.join('\n')); process.exit(1); }
