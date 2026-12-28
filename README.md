@@ -40,4 +40,4 @@ La última necesita Playwright (`npm i playwright`).
 
 ## Publicar
 
-Cloudflare Pages: sin comando de compilación, carpeta de salida `public`.
+Está en https://tres-turnos.pages.dev (Cloudflare Pages, por carga directa). Subir a GitHub **no** actualiza el sitio: hay que entrar al proyecto `tres-turnos` en Cloudflare, crear una implementación nueva y cargar el contenido de `public/`.

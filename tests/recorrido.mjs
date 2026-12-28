@@ -1,7 +1,8 @@
 // Recorre la app en un navegador, en teléfono y en computadora. Necesita playwright.
 import assert from 'node:assert/strict'; import { createRequire } from 'node:module'; import { mkdirSync } from 'node:fs'; import { abrir } from './servidor.mjs';
 const { chromium } = createRequire(process.env.PLAYWRIGHT_DESDE || import.meta.url)('playwright');
-const s = await abrir(0), U = `http://localhost:${s.address().port}/`, dir = process.env.CAPTURAS; if (dir) mkdirSync(dir, { recursive: true });
+const s = await abrir(0), U = process.env.SITIO || `http://localhost:${s.address().port}/` // SITIO prueba la versión publicada
+  , dir = process.env.CAPTURAS; if (dir) mkdirSync(dir, { recursive: true });
 const b = await chromium.launch(process.env.NAVEGADOR ? { channel: process.env.NAVEGADOR } : {});
 async function recorre(nombre, viewport, colorScheme) {
   const x = await b.newContext({ viewport, colorScheme, serviceWorkers: 'block', reducedMotion: 'reduce' }), p = await x.newPage(), mal = [];
