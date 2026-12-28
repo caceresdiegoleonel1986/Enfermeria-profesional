@@ -3,7 +3,7 @@
 ## Antes de recomendarla a otras personas
 - [ ] Que un docente o un profesional de enfermería revise el contenido. Hoy no lo revisó nadie.
 - [ ] Completar el cotejo de las clases: las 103 ya citan una fuente (28/12/2026), pero casi todas en parte. Cada una dice qué quedó afuera.
-- [ ] Reemplazar fuentes de otros países por argentinas: muchas clases de ciencias básicas y clínica citan OpenStax, en inglés.
+- [ ] Reemplazar fuentes de otros países por argentinas: muchas clases de ciencias básicas y clínica citan OpenStax, en inglés. Las 9 de Morfofisiología ya se cotejaron también con el Tortora, en español.
 - [ ] Buscar una tabla argentina de signos vitales por edad: no apareció. El pulso se comparó con MedlinePlus; la respiración sigue sin cotejar.
 - [ ] Conseguir el anexo de la Resolución 134/2016. Los colores se compararon con un procedimiento nacional de 2020 y un manual de Mendoza.
 - [ ] Confirmar la regla de las 60 pulsaciones para la digoxina: la ficha y MedlinePlus piden controlar el pulso, sin dar ese número.

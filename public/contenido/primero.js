@@ -1,6 +1,6 @@
 materia('morfo', 'Morfofisiología', 1, `
 # celula | Célula, tejidos y planos del cuerpo
-@ oscelula
+@ tocelula, oscelula
 La célula es la unidad de la vida. Se agrupa en tejidos, los tejidos forman órganos y los órganos, sistemas.
 | Parte | Función |
 | Membrana | Deja pasar sustancias de forma selectiva |
@@ -43,8 +43,7 @@ Homeostasis: mantener estable el medio interno aunque cambie el de afuera.
 ! Tiene células dentro de una matriz líquida, el plasma.
 
 # locomotor | Huesos, músculos y piel
-@ oscolumna, ospiel
-~ La cantidad de huesos y los tipos de articulación son contenido general.
+@ tolocomotor, oscolumna, ospiel
 El esqueleto adulto tiene unos **206 huesos**. Sostiene, protege, mueve, guarda calcio y fabrica células de la sangre en la médula ósea roja.
 - **Columna:** 7 cervicales, 12 dorsales, 5 lumbares, sacro (5 fusionadas) y coxis.
 - **Hueso más largo:** fémur.
@@ -80,9 +79,9 @@ Epidermis (sin vasos), dermis (vasos, nervios, glándulas) e hipodermis (grasa).
 ! El liso es involuntario, pero no estriado.
 
 # sangre | Sangre e inmunidad
-@ osgrupos, rojos
-~ La inmunidad es contenido general.
-Un adulto tiene cerca de 5 litros de sangre. El 55 % es plasma y el 45 %, células.
+@ tosangre, osgrupos, rojos
+~ Los valores cambian según el laboratorio. Tortora da 5.000 a 10.000 glóbulos blancos y, de rojos, unos 4,8 millones en la mujer y 5,4 en el varón.
+Una mujer adulta tiene entre 4 y 5 litros de sangre y un varón, entre 5 y 6. El 55 % es plasma y el 45 %, células.
 | Célula | Función | Valor orientativo |
 | Glóbulos rojos | Llevan oxígeno con la hemoglobina | Mujeres 3,8–5,1 y varones 4,2–5,7 millones/mm³ |
 | Glóbulos blancos | Defensa | 4.000–10.000/mm³ |
@@ -91,6 +90,7 @@ Los rojos viven unos 120 días. La **eritropoyetina**, hormona del riñón, esti
 ## Grupos ABO y Rh
 - **O negativo:** donante universal de glóbulos rojos. **AB positivo:** receptor universal.
 - El plasma funciona al revés: el AB se puede dar a todos.
+- «Universal» es una simplificación: hay otros antígenos. Fuera de una emergencia, siempre se hacen las pruebas de compatibilidad.
 ## Inmunidad
 - **Innata:** piel, mucosas, fagocitos. Rápida y no específica.
 - **Adaptativa:** linfocitos B (anticuerpos) y T (células). Lenta la primera vez, con memoria.
@@ -121,10 +121,10 @@ Los rojos viven unos 120 días. La **eritropoyetina**, hormona del riñón, esti
 ! Después actúan los factores de la coagulación.
 
 # cardio | Corazón y circulación
-@ oscorazon
+@ tocorazon, oscorazon
 El corazón tiene cuatro cavidades: dos aurículas que reciben y dos ventrículos que expulsan.
 ## Recorrido
-Venas cavas → aurícula derecha → **tricúspide** → ventrículo derecho → arteria pulmonar → pulmones → venas pulmonares → aurícula izquierda → **mitral** → ventrículo izquierdo → aorta → cuerpo.
+Venas cavas → aurícula derecha → **tricúspide** → ventrículo derecho → arteria pulmonar → pulmones → venas pulmonares → aurícula izquierda → **mitral** (o bicúspide) → ventrículo izquierdo → aorta → cuerpo.
 La arteria pulmonar lleva sangre **pobre** en oxígeno, y las venas pulmonares, **rica**.
 ## Sistema eléctrico
 Nódulo sinusal (marcapasos natural) → nódulo auriculoventricular → haz de His → ramas → fibras de Purkinje.
@@ -144,7 +144,7 @@ En el electrocardiograma: **P** aurículas, **QRS** ventrículos, **T** repolari
 - El nódulo auriculoventricular
 - El haz de His
 - Las fibras de Purkinje
-! Está en la aurícula derecha y descarga de 60 a 100 veces por minuto.
+! Está en la aurícula derecha. Solo, dispararía unas 100 veces por minuto; en reposo, el parasimpático lo frena a unas 75.
 ? ¿Qué representa el complejo QRS?
 + La activación de los ventrículos
 - La activación de las aurículas
@@ -165,14 +165,14 @@ En el electrocardiograma: **P** aurículas, **QRS** ventrículos, **T** repolari
 ! 80 × 70 = 5.600 ml por minuto.
 
 # respiratorio | Aparato respiratorio
-@ ospulmon
+@ topulmon, ospulmon
 Nariz → faringe → laringe → tráquea → bronquios → bronquiolos → **alvéolos**, donde se hace el intercambio de gases por difusión.
 - Pulmón derecho: 3 lóbulos. Izquierdo: 2, para dejar lugar al corazón.
 - El bronquio derecho es más ancho y vertical: ahí van más los cuerpos extraños.
 - La **pleura** tiene dos hojas y presión negativa entre ellas. Si entra aire, el pulmón colapsa (neumotórax).
 - El **surfactante** evita que los alvéolos se cierren; falta en el prematuro.
 ## Mecánica
-Inspirar es activo: el **diafragma** baja. Espirar en reposo es pasivo.
+Inspirar es activo: el **diafragma** baja y hace entrar cerca del 75 % del aire. Espirar en reposo es pasivo.
 ## Control
 El bulbo responde sobre todo al dióxido de carbono en sangre.
 Volumen corriente: unos 500 ml por respiración.
@@ -202,14 +202,14 @@ Volumen corriente: unos 500 ml por respiración.
 ! Baja la tensión superficial.
 
 # digestivo | Aparato digestivo
-@ osintestino
+@ todigestivo, osintestino
 Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyuno, íleon) → intestino grueso → recto → ano.
 | Órgano | Qué hace |
 | Boca | La amilasa inicia la digestión del almidón |
 | Estómago | Ácido y pepsina: proteínas. Factor intrínseco para la vitamina B12 |
 | Duodeno | Recibe bilis y jugo pancreático |
 | Yeyuno e íleon | Absorben nutrientes; el íleon, la B12 |
-| Colon | Absorbe agua y forma la materia fecal |
+| Colon | Absorbe parte del agua que queda y forma la materia fecal |
 ## Glándulas anexas
 - **Hígado:** fabrica bilis, albúmina y factores de coagulación; guarda glucógeno, desintoxica.
 - **Vesícula:** guarda la bilis, que emulsiona las grasas.
@@ -240,9 +240,8 @@ Boca → faringe → esófago → estómago → intestino delgado (duodeno, yeyu
 ! La insulina la baja.
 
 # urinario | Riñón y medio interno
-@ osrinon, osacido
-~ La acción de cada hormona en el túbulo es contenido general.
-Los riñones filtran unos 180 litros por día y eliminan entre 1 y 2 litros de orina. La unidad funcional es la **nefrona**.
+@ torinon, osrinon, osacido
+Los riñones filtran unos 150 litros por día en la mujer y 180 en el varón, y eliminan entre 1 y 2 litros de orina. La unidad funcional es la **nefrona**.
 ## La nefrona
 1. **Glomérulo:** filtra. No deberían pasar proteínas ni células. 2. **Túbulo proximal:** recupera agua, glucosa y sodio. 3. **Asa de Henle:** concentra. 4. **Túbulo distal y colector:** ajuste final con aldosterona y hormona antidiurética.
 ## Funciones
@@ -279,11 +278,10 @@ pH arterial normal: **7,35 a 7,45**. PaCO2 35–45 mmHg (la maneja el pulmón, r
 ! Actúa en el túbulo colector.
 
 # nervioso | Sistema nervioso y sentidos
-@ osauto
-~ Se comparó el sistema autónomo. Las funciones de cada lóbulo son contenido general.
+@ tonervioso, osauto
 **Central:** encéfalo y médula. **Periférico:** 12 pares craneales y 31 pares de nervios espinales.
 | Zona | Función |
-| Lóbulo frontal | Movimiento voluntario, conducta, habla (Broca) |
+| Lóbulo frontal | Movimiento voluntario, conducta, habla (Broca, casi siempre a la izquierda) |
 | Parietal | Sensibilidad |
 | Temporal | Audición, memoria, comprensión (Wernicke) |
 | Occipital | Visión |
@@ -320,7 +318,7 @@ La neurona recibe por las **dendritas** y envía por el **axón**. En la sinapsi
 ! Por eso una lesión del tronco puede causar un paro respiratorio.
 
 # endocrino | Sistema endocrino y reproductor
-@ oshipof, osovario
+@ toendocrino, oshipof, osovario
 Las hormonas son mensajeros que viajan por la sangre. La **hipófisis**, dirigida por el hipotálamo, ordena a otras glándulas. Muchas se regulan por retroalimentación negativa: si hay suficiente, se frena.
 | Glándula | Hormona | Efecto |
 | Tiroides | T3, T4 | Aceleran el metabolismo |
@@ -329,7 +327,8 @@ Las hormonas son mensajeros que viajan por la sangre. La **hipófisis**, dirigid
 | Suprarrenal (médula) | Adrenalina | Alarma |
 | Páncreas | Insulina, glucagón | Glucemia |
 | Ovario / testículo | Estrógeno y progesterona / testosterona | Reproducción |
-## Ciclo menstrual (28 días de promedio)
+## Ciclo menstrual
+Suele durar entre 24 y 35 días. Los ejemplos usan uno de 28.
 Menstruación, fase folicular (estrógeno), **ovulación** cerca del día 14 por el pico de LH, y fase lútea (progesterona). La fecundación suele ocurrir en la **trompa** y el embrión se implanta en el endometrio.
 ? ¿Qué hormona sube el calcio en sangre?
 + La paratohormona
