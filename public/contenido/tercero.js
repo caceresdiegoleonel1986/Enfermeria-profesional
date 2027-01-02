@@ -1,4 +1,4 @@
-materia('adulto', 'Adulto y anciano', 3, `
+materia('adulto', 'Adulto y anciano', `
 # anciano | Envejecimiento y valoración geriátrica
 @ osdelirium, barthel
 ~ El corte de polifarmacia y la escala de Lawton son contenido general.
@@ -961,7 +961,7 @@ Signos vitales al terminar y observación, al menos 30 minutos. Registrar númer
 ! Una transfusión con grupo ABO incompatible casi siempre viene de un error humano, y se puede evitar.
 `);
 
-materia('urgencias', 'Urgencias y primeros auxilios', 3, `
+materia('urgencias', 'Urgencias y primeros auxilios', `
 # rcp | Reanimación cardiopulmonar
 @ erc2025
 Adulto que no responde y **no respira o boquea**: es un paro.
@@ -1131,7 +1131,7 @@ Se movilizan en bloque la cabeza, el cuello y el tronco.
 ! Se destapa para revisar y enseguida se abriga.
 `);
 
-materia('mental', 'Salud mental', 3, `
+materia('mental', 'Salud mental', `
 # conceptos | Salud mental, ley y derechos
 @ ley26657
 La salud mental es más que no tener un trastorno: incluye poder manejar las tensiones, trabajar y vincularse. Está atravesada por lo social, lo económico y lo cultural.
@@ -1326,7 +1326,7 @@ Tratamiento médico con benzodiazepinas, líquidos y **tiamina**. Es una urgenci
 ! Mantiene el vínculo con el sistema de salud.
 `);
 
-materia('investigacion', 'Investigación y bioestadística', 3, `
+materia('investigacion', 'Investigación y bioestadística', `
 # metodo | Diseño de una investigación
 @ mopece, osmuestreo
 ~ El enfoque cualitativo y PICO son contenido general.
@@ -1412,10 +1412,10 @@ Gráficos: barras (categorías), histograma (continua), torta (partes de un todo
 ! El tamaño del incendio explica las dos cosas.
 `);
 
-materia('gestion', 'Organización y gestión', 3, `
+materia('gestion', 'Organización y gestión', `
 # sistema | Sistema de salud y gestión de servicios
 @ sistemasalud
-~ Administración, modelos de asignación, dotación y FODA son de los apuntes de la carrera.
+~ Administración, modelos de asignación, dotación y FODA son de los apuntes de enfermería.
 ## Tres subsistemas en la Argentina
 - **Público:** nacional, provincial y municipal, para toda la población.
 - **Seguridad social:** obras sociales y PAMI, con aportes del trabajo.
@@ -1490,7 +1490,7 @@ Ruido, siglas, jerarquía, apuro, dar por sabido, exceso de información.
 ! Describe el hecho, el efecto y busca solución.
 `);
 
-materia('legales', 'Aspectos legales', 3, `
+materia('legales', 'Aspectos legales', `
 # ejercicio | Ley 24.004 y su decreto
 @ ley24004, dec2497
 Regula el ejercicio de la enfermería en la jurisdicción nacional. **Las provincias tienen sus propias leyes**: consultá la de donde trabajes.
@@ -1531,7 +1531,7 @@ Al profesional le corresponden, entre otras: consulta y diagnóstico de enfermer
 
 # responsabilidad | Derechos del paciente y responsabilidad
 @ ley26529, ley26061
-~ Los tipos de responsabilidad son contenido general de la materia.
+~ Los tipos de responsabilidad son contenido general del tema.
 ## Ley 26.529: derechos
 Asistencia, trato digno, intimidad, confidencialidad, autonomía de la voluntad, información sanitaria e interconsulta.
 La **historia clínica** es obligatoria, cronológica, foliada y completa; su titular es el paciente.
@@ -1572,7 +1572,7 @@ Lo que mejor te protege: cumplir la norma, comunicar y **registrar**.
 ! También la intimidad.
 `);
 
-materia('dialisis', 'Nefrología y diálisis', 4, `
+materia('dialisis', 'Nefrología y diálisis', `
 # hemodialisis | Hemodiálisis
 @ hdmsd, hdenf, hdganancia
 ~ La frecuencia de los controles y las partes del circuito son contenido general: seguí la norma del centro.

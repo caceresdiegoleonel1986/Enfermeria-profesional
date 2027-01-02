@@ -1,4 +1,4 @@
-materia('farmaco', 'Farmacología y toxicología', 2, `
+materia('farmaco', 'Farmacología y toxicología', `
 # basico | Qué le pasa al medicamento en el cuerpo
 @ osfarma
 ~ El cálculo del índice terapéutico, la dosis de carga y la clasificación de efectos son contenido general.
@@ -381,7 +381,7 @@ Reposo, sacar anillos y ropa ajustada, inmovilizar y elevar el miembro, y trasla
 ! Desplaza al monóxido de la hemoglobina. El oxímetro común puede mostrar un valor falsamente normal.
 `);
 
-materia('materno', 'Materno infantil y del adolescente', 2, `
+materia('materno', 'Materno infantil y del adolescente', `
 # embarazo | Control del embarazo
 @ ley25929, vac2026, prenatal
 ~ Se cotejaron los derechos, las vacunas, la prueba de glucosa, el hierro con ácido fólico y la anti-D. El resto de los controles es contenido general.
@@ -784,7 +784,7 @@ Señales: lesiones en distintas etapas, relato que no coincide, miedo, regresion
 ! Es la definición más usada en salud pública.
 `);
 
-materia('nutricion', 'Nutrición humana', 2, `
+materia('nutricion', 'Nutrición humana', `
 # nutrientes | Nutrientes y energía
 @ gapa
 ~ De las Guías Alimentarias se confirmaron el agua, la actividad física y los grupos; las recomendaciones de porcentajes son generales.
@@ -953,7 +953,7 @@ Por vena, cuando el intestino no puede usarse. Suele ir por vía **central** y e
 ! Perdió casi 12 % de su peso.
 `);
 
-materia('antropologia', 'Antropología social y cultural', 2, `
+materia('antropologia', 'Antropología social y cultural', `
 # cultura | Cultura, salud y cuidado
 @ ley26743
 ~ Solo la identidad de género está cotejada con la ley; el resto es contenido general.
@@ -996,7 +996,7 @@ Preguntá: ¿qué cree que causó su problema?, ¿qué hizo para aliviarlo?, ¿h
 ! El trato digno según la identidad de género es un derecho.
 `);
 
-materia('ingles', 'Inglés técnico', 2, `
+materia('ingles', 'Inglés técnico', `
 # lectura | Leer inglés de salud
 @ prefijos, siglas
 ~ NPO y las palabras engañosas son contenido general.

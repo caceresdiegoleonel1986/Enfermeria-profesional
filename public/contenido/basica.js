@@ -1,4 +1,4 @@
-materia('basica', 'Enfermería básica', 1, `
+materia('basica', 'Enfermería básica', `
 # cuidado | El cuidado y la historia de la profesión
 @ oshist, grierson, osteorias, ley24004
 ~ El cuidado humanizado es contenido general.
@@ -163,7 +163,7 @@ Presioná unos segundos sobre la tibia. Si queda una marca (fóvea), hay edema. 
 
 # temperatura | Temperatura corporal
 @ ostemp
-~ Se compararon la fiebre desde 38 °C, la hipotermia por debajo de 35 °C y las formas de perder calor. Los rangos axilares, las curvas y las fases son de los apuntes de la carrera.
+~ Se compararon la fiebre desde 38 °C, la hipotermia por debajo de 35 °C y las formas de perder calor. Los rangos axilares, las curvas y las fases son de los apuntes de enfermería.
 La temperatura es el equilibrio entre el calor que el cuerpo produce y el que pierde. La regula el **hipotálamo**.
 | Término | Valor de referencia (axilar) |
 | Hipotermia | menos de 35 °C (central) |

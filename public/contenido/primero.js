@@ -1,4 +1,4 @@
-materia('morfo', 'Morfofisiología', 1, `
+materia('morfo', 'Morfofisiología', `
 # celula | Célula, tejidos y planos del cuerpo
 @ tocelula, oscelula
 La célula es la unidad de la vida. Se agrupa en tejidos, los tejidos forman órganos y los órganos, sistemas.
@@ -356,7 +356,7 @@ Menstruación, fase folicular (estrógeno), **ovulación** cerca del día 14 por
 ! Lo hace bajo el control del hipotálamo.
 `);
 
-materia('micro', 'Microbiología y parasitología', 1, `
+materia('micro', 'Microbiología y parasitología', `
 # intro | Microorganismos y defensa
 @ osmicrob, oscadena
 | Grupo | Qué es | Ejemplo |
@@ -595,7 +595,7 @@ Fiebre, dolor detrás de los ojos, de cabeza, muscular y articular, erupción. H
 ! Barrer en seco levanta partículas infectadas.
 `);
 
-materia('comunitaria', 'Enfermería de la comunidad', 1, `
+materia('comunitaria', 'Enfermería de la comunidad', `
 # aps | Atención primaria de la salud
 @ omsaps, mopece6
 ~ El 70–80 % que resuelve el primer nivel es una cifra muy repetida que no pudimos confirmar.
@@ -841,7 +841,7 @@ No se da a menores de 1 año, por el riesgo de **botulismo**.
 ! Verificá en el envase que sea apta para desinfectar agua.
 `);
 
-materia('bioetica', 'Bioética', 1, `
+materia('bioetica', 'Bioética', `
 # principios | Principios y consentimiento informado
 @ ley26529, ley26742
 La bioética reflexiona sobre las decisiones que afectan la vida y la salud.

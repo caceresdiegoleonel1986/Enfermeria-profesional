@@ -1,4 +1,4 @@
-materia('morfo', 'Morfofisiología', 1, `
+materia('morfo', 'Morfofisiología', `
 # hemostasia | Cómo se frena una hemorragia
 @ tohemostasia, medwarfarina
 ~ Los datos del cuerpo salen del libro. Qué vigilar con anticoagulantes sale de MedlinePlus.
@@ -351,7 +351,7 @@ La **sed disminuye** con la edad: aumenta el riesgo de deshidratación.
 ! La aorta pierde elasticidad.
 `);
 
-materia('morfo', 'Morfofisiología', 1, `
+materia('morfo', 'Morfofisiología', `
 # defensas | Sistema linfático y defensas
 @ todefensas, medganglios, mskbrazo
 ~ Los datos del cuerpo salen del libro. Cuándo consultar por un ganglio sale de MedlinePlus. Sobre qué brazo usar hay normas distintas: seguí la de la institución.

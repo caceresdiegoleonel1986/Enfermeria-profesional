@@ -142,6 +142,15 @@ const ciclo = (d) => d <= 5 ? { f: 'Menstrual', o: 'Empiezan a crecer folículos
   : { f: 'Final del ciclo', o: 'El cuerpo lúteo se achica', u: 'Se prepara para desprenderse', l: 'Si no hay embarazo, bajan la progesterona y los estrógenos. Si lo hay, la hCG mantiene el cuerpo lúteo.' };
 globalThis.Core = { sobran, ciclo, circulacion, filtrado, ventila, acidoBase, DIAS, baraja, dia, pct, repaso, toca, elegir, cuota, plano, huella, leer, red, goteo, enMl, imc, pam, nf, numero, acierta, CUENTAS, cuenta, rangoImc, parto, news, controles, alterados, vacio, une, racha };
 globalThis.MATERIAS = []; globalThis.CLASES = [];
+/* Cómo se agrupan y ordenan los temas en pantalla */
+globalThis.SECCIONES = [
+  ['Cuidados de todos los días', ['basica', 'farmaco']],
+  ['Conocer el cuerpo', ['morfo', 'micro', 'nutricion']],
+  ['Cuidar en cada edad', ['materno', 'adulto']],
+  ['Urgencias y cuidados especiales', ['urgencias', 'dialisis']],
+  ['Salud mental y comunidad', ['mental', 'comunitaria', 'antropologia']],
+  ['La profesión', ['bioetica', 'legales', 'gestion', 'investigacion', 'ingles']],
+];
 /* Lo llaman los archivos de contenido/ */
-globalThis.materia = (id, n, anio, texto) => { if (!MATERIAS.some((x) => x.id === id)) MATERIAS.push({ id, n, anio }); CLASES.push(...leer(id, texto)); };
+globalThis.materia = (id, n, texto) => { if (!MATERIAS.some((x) => x.id === id)) MATERIAS.push({ id, n }); CLASES.push(...leer(id, texto)); };
 }
